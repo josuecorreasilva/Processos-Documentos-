@@ -26,7 +26,7 @@ def main():
             builder.add_slide_spec(slide_spec)
         out_path = SLIDES_DIR / deck["filename"]
         builder.build(out_path)
-        print(f"Generated: {out_path.name} ({len(deck['slides'])} slides)")
+        print(f"Generated: {out_path.name} ({len(builder.prs.slides)} slides · tema: {builder.theme['theme_name']})")
 
 
 if __name__ == "__main__":

@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""Motor de geração de apresentações PPTX reproduzindo fielmente o padrão visual
-da apresentação-modelo de Júlia Celestino Luçardo (16:9, Navy #0F2A44, Teal #007A8C,
-Gold #B88C3A, Ice #E8F4F6, fonte Calibri).
+"""Motor de geração de apresentações PPTX com identidade visual temática própria
+para cada Ponto (01 a 09), combinando o rigor acadêmico do modelo de Júlia Celestino
+Luçardo (16:9 widescreen, Calibri, hierarquia limpa) com paletas inclinadas a cada
+tema, ilustrações editoriais autorais e diagramas científicos em alta resolução.
 """
 
+from io import BytesIO
 from pathlib import Path
+from PIL import Image
 from pptx import Presentation
 from pptx.util import Inches, Pt
 from pptx.dml.color import RGBColor
@@ -13,18 +16,12 @@ from pptx.enum.shapes import MSO_SHAPE
 from pptx.oxml import parse_xml
 from pptx.oxml.ns import nsdecls
 
-# Paleta oficial extraída do modelo (Leitor de PDF.pptx)
-C_NAVY = RGBColor(0x0F, 0x2A, 0x44)
-C_TEAL = RGBColor(0x00, 0x7A, 0x8C)
-C_DARK_TEAL = RGBColor(0x00, 0x5A, 0x68)
-C_GOLD = RGBColor(0xB8, 0x8C, 0x3A)
-C_ICE = RGBColor(0xE8, 0xF4, 0xF6)
-C_PALE = RGBColor(0xF8, 0xFA, 0xFB)
-C_TABLE_HI = RGBColor(0xD6, 0xE8, 0xEC)
-C_DIVIDER = RGBColor(0xD2, 0xDC, 0xE0)
+from temas_visuais import get_theme
+
 C_TEXT = RGBColor(0x1C, 0x24, 0x2C)
 C_MUTED = RGBColor(0x5A, 0x62, 0x6A)
 C_WHITE = RGBColor(0xFF, 0xFF, 0xFF)
+C_DIVIDER = RGBColor(0xD2, 0xDC, 0xE0)
 
 FONT_FAMILY = "Calibri"
 FOOTER_LEFT = "Júlia Celestino Luçardo  |  Prova Didática — IO / FURG  |  Edital nº 21/2026"
@@ -38,6 +35,50 @@ def _add_rect(slide, left, top, width, height, fill_color):
     shape.fill.fore_color.rgb = fill_color
     shape.line.fill.background()
     return shape
+
+
+def _add_picture_cover(slide, img_path: Path, left: float, top: float, width: float, height: float):
+    """Insere imagem recortada proporcionalmente (center-crop) sem distorção."""
+    if not img_path.exists():
+        return None
+    with Image.open(img_path) as im:
+        im = im.convert("RGB")
+        iw, ih = im.size
+        target_ratio = width / height
+        src_ratio = iw / ih
+        if src_ratio > target_ratio:
+            new_w = int(ih * target_ratio)
+            x0 = (iw - new_w) // 2
+            im = im.crop((x0, 0, x0 + new_w, ih))
+        else:
+            new_h = int(iw / target_ratio)
+            y0 = (ih - new_h) // 2
+            im = im.crop((0, y0, iw, y0 + new_h))
+        buf = BytesIO()
+        im.save(buf, format="JPEG", quality=92)
+        buf.seek(0)
+        return slide.shapes.add_picture(
+            buf, Inches(left), Inches(top), width=Inches(width), height=Inches(height)
+        )
+
+
+def _add_picture_contain(slide, img_path: Path, left: float, top: float, max_w: float, max_h: float):
+    """Insere imagem mantendo integralmente sua proporção original, centralizada na área."""
+    if not img_path.exists():
+        return None
+    with Image.open(img_path) as im:
+        iw, ih = im.size
+    ratio = iw / ih
+    box_ratio = max_w / max_h
+    if ratio > box_ratio:
+        w = max_w
+        h = max_w / ratio
+    else:
+        h = max_h
+        w = max_h * ratio
+    x = left + (max_w - w) / 2
+    y = top + (max_h - h) / 2
+    return slide.shapes.add_picture(str(img_path), Inches(x), Inches(y), width=Inches(w), height=Inches(h))
 
 
 def _add_textbox(
@@ -86,7 +127,7 @@ def _add_bullet_list(
     items,
     font_size=15.5,
     color=C_TEXT,
-    bullet_color=C_TEAL,
+    bullet_color=C_TEXT,
     space_after=8,
     line_spacing=1.18,
     bullet_char="▪  ",
@@ -109,7 +150,6 @@ def _add_bullet_list(
             rb.font.size = Pt(font_size - 1)
             rb.font.bold = True
             rb.font.color.rgb = bullet_color
-        # Support "Lead bold: rest" syntax with "**"
         if isinstance(item, tuple):
             lead, body = item
             rl = p.add_run()
@@ -140,45 +180,6 @@ def _set_notes(slide, notes_text: str):
     tf.text = notes_text
 
 
-def _add_chrome(slide, section: str, title: str, slide_num: int, total_slides: int):
-    # Top teal header bar
-    _add_rect(slide, 0.0, 0.0, 13.333, 0.64, C_TEAL)
-    _add_textbox(
-        slide, 0.39, 0.16, 10.2, 0.32, section.upper(), font_size=12, bold=True, color=C_WHITE
-    )
-    _add_textbox(
-        slide,
-        11.50,
-        0.16,
-        1.44,
-        0.32,
-        f"{slide_num:02d}",
-        font_size=12,
-        bold=True,
-        color=C_WHITE,
-        align=PP_ALIGN.RIGHT,
-    )
-
-    # Slide title + gold accent bar
-    _add_textbox(slide, 0.39, 0.78, 12.56, 0.56, title, font_size=23, bold=True, color=C_NAVY)
-    _add_rect(slide, 0.39, 1.43, 1.11, 0.045, C_GOLD)
-
-    # Bottom navy footer bar
-    _add_rect(slide, 0.0, 7.22, 13.333, 0.28, C_NAVY)
-    _add_textbox(slide, 0.39, 7.24, 10.5, 0.22, FOOTER_LEFT, font_size=10, color=C_WHITE)
-    _add_textbox(
-        slide,
-        11.75,
-        7.24,
-        1.20,
-        0.22,
-        f"{slide_num} / {total_slides}",
-        font_size=10,
-        color=C_WHITE,
-        align=PP_ALIGN.RIGHT,
-    )
-
-
 def _set_cell_border_thin(cell, color_hex="D2DCE0"):
     tcPr = cell._tc.get_or_add_tcPr()
     for side in ("lnL", "lnR", "lnT", "lnB"):
@@ -201,18 +202,99 @@ class SlideDeckBuilder:
         self.disciplina = disciplina
         self.slides_spec = []
 
+        # Tema visual exclusivo deste Ponto
+        self.theme = get_theme(ponto_num)
+        self.c_primary = self.theme["primary"]
+        self.c_secondary = self.theme["secondary"]
+        self.c_secondary_dark = self.theme["secondary_dark"]
+        self.c_accent = self.theme["accent"]
+        self.c_soft = self.theme["soft"]
+        self.c_pale = self.theme["pale"]
+        self.c_table_hi = self.theme["table_hi"]
+
     def add_slide_spec(self, spec: dict):
         self.slides_spec.append(spec)
 
+    def _with_injected_diagram(self) -> list:
+        specs = list(self.slides_spec)
+        if any(s.get("kind") == "diagram_visual" for s in specs):
+            return specs
+        insert_idx = min(self.theme["diagram_insert_after"], len(specs) - 1)
+        specs.insert(insert_idx, self.theme["diagram_slide"])
+        return specs
+
+    def _add_chrome(self, slide, section: str, title: str, slide_num: int, total_slides: int):
+        # Clean subtle pale canvas
+        _add_rect(slide, 0.0, 0.0, 13.333, 7.50, C_WHITE)
+
+        # Top thematic header bar + accent underline
+        _add_rect(slide, 0.0, 0.0, 13.333, 0.60, self.c_secondary)
+        _add_rect(slide, 0.0, 0.60, 13.333, 0.045, self.c_accent)
+
+        _add_textbox(
+            slide, 0.39, 0.14, 7.2, 0.32, section.upper(), font_size=12, bold=True, color=C_WHITE
+        )
+
+        # Thematic identity pill right-side of top bar
+        _add_rect(slide, 8.20, 0.12, 3.85, 0.36, self.c_secondary_dark)
+        _add_textbox(
+            slide,
+            8.30,
+            0.15,
+            3.65,
+            0.30,
+            f"PONTO {self.ponto_num:02d}  ·  {self.theme['theme_name'].upper()}",
+            font_size=10,
+            bold=True,
+            color=self.c_soft,
+            align=PP_ALIGN.CENTER,
+            valign=MSO_ANCHOR.MIDDLE,
+        )
+
+        _add_textbox(
+            slide,
+            12.15,
+            0.14,
+            0.82,
+            0.32,
+            f"{slide_num:02d}",
+            font_size=12,
+            bold=True,
+            color=C_WHITE,
+            align=PP_ALIGN.RIGHT,
+        )
+
+        # Slide title + thematic accent rule
+        _add_textbox(
+            slide, 0.39, 0.78, 12.56, 0.56, title, font_size=22.5, bold=True, color=self.c_primary
+        )
+        _add_rect(slide, 0.39, 1.43, 1.25, 0.048, self.c_accent)
+
+        # Bottom primary footer bar
+        _add_rect(slide, 0.0, 7.22, 13.333, 0.28, self.c_primary)
+        _add_textbox(slide, 0.39, 7.24, 10.5, 0.22, FOOTER_LEFT, font_size=10, color=C_WHITE)
+        _add_textbox(
+            slide,
+            11.75,
+            7.24,
+            1.20,
+            0.22,
+            f"{slide_num} / {total_slides}",
+            font_size=10,
+            color=C_WHITE,
+            align=PP_ALIGN.RIGHT,
+        )
+
     def build(self, output_path: Path):
-        total = len(self.slides_spec)
-        for idx, spec in enumerate(self.slides_spec, start=1):
+        all_specs = self._with_injected_diagram()
+        total = len(all_specs)
+        for idx, spec in enumerate(all_specs, start=1):
             kind = spec["kind"]
             slide = self.prs.slides.add_slide(self.blank_layout)
             if kind == "cover":
                 self._render_cover(slide, spec)
             else:
-                _add_chrome(slide, spec["section"], spec["title"], idx, total)
+                self._add_chrome(slide, spec["section"], spec["title"], idx, total)
                 if kind == "objectives":
                     self._render_objectives(slide, spec)
                 elif kind == "bullets_kpi":
@@ -231,6 +313,8 @@ class SlideDeckBuilder:
                     self._render_table_slide(slide, spec)
                 elif kind == "case_activity":
                     self._render_case_activity(slide, spec)
+                elif kind == "diagram_visual":
+                    self._render_diagram_visual(slide, spec)
                 elif kind == "refs_closing":
                     self._render_refs_closing(slide, spec)
                 else:
@@ -243,122 +327,158 @@ class SlideDeckBuilder:
     # --- Layout Renderers ---
 
     def _render_cover(self, slide, spec):
-        _add_rect(slide, 0.0, 0.0, 13.333, 7.50, C_NAVY)
-        _add_rect(slide, 0.0, 0.0, 0.19, 7.50, C_TEAL)
-        _add_rect(slide, 0.0, 6.94, 13.333, 0.56, C_DARK_TEAL)
+        # Split editorial cover: Left 62% deep thematic canvas, Right 38% custom editorial illustration
+        split_x = 8.28
+        _add_rect(slide, 0.0, 0.0, split_x, 7.50, self.c_primary)
+        _add_rect(slide, 0.0, 0.0, 0.20, 7.50, self.c_secondary)
 
-        # Clean vector institutional badge top-right
-        _add_rect(slide, 10.15, 0.42, 2.78, 0.92, C_DARK_TEAL)
-        _add_rect(slide, 10.15, 0.42, 0.08, 0.92, C_GOLD)
-        _add_textbox(
-            slide, 10.35, 0.50, 2.50, 0.34, "FURG  ·  IO", font_size=15, bold=True, color=C_WHITE
-        )
+        # Full-bleed bespoke editorial illustration on right side
+        _add_picture_cover(slide, self.theme["illustration"], split_x + 0.08, 0.0, 13.333 - (split_x + 0.08), 6.94)
+        # Sleek vertical thematic divider bar framing the illustration
+        _add_rect(slide, split_x, 0.0, 0.09, 6.94, self.c_accent)
+
+        # Bottom institutional strip across full width
+        _add_rect(slide, 0.0, 6.94, 13.333, 0.56, self.c_secondary_dark)
+
+        # Top thematic eyebrow badge on left canvas
+        _add_rect(slide, 0.54, 0.52, 4.45, 0.36, self.c_secondary)
         _add_textbox(
             slide,
-            10.35,
-            0.85,
-            2.50,
-            0.40,
-            "CST Gestão Ambiental\nCampus Carreiros",
-            font_size=10,
-            color=C_ICE,
-            line_spacing=1.1,
+            0.66,
+            0.55,
+            4.25,
+            0.30,
+            f"PONTO {self.ponto_num:02d}  ·  {self.theme['theme_name'].upper()}",
+            font_size=10.5,
+            bold=True,
+            color=C_WHITE,
+            valign=MSO_ANCHOR.MIDDLE,
         )
 
         _add_textbox(
             slide,
-            0.56,
-            1.18,
-            9.30,
+            0.54,
+            1.12,
+            7.45,
             0.30,
             "UNIVERSIDADE FEDERAL DO RIO GRANDE  ·  INSTITUTO DE OCEANOGRAFIA (IO)",
-            font_size=12.5,
+            font_size=11.5,
             bold=True,
-            color=C_GOLD,
+            color=self.c_accent,
         )
         _add_textbox(
             slide,
-            0.56,
-            1.58,
-            12.10,
-            0.34,
-            f"PROVA DIDÁTICA  ·  PONTO {self.ponto_num:02d}  ·  PROFESSOR SUBSTITUTO (EDITAL Nº 21/2026)",
-            font_size=13.5,
-            color=C_WHITE,
+            0.54,
+            1.46,
+            7.45,
+            0.32,
+            "PROVA DIDÁTICA  ·  PROFESSOR SUBSTITUTO (EDITAL Nº 21/2026)",
+            font_size=12,
+            color=self.c_soft,
         )
+
+        # Main title
+        title_size = 24.5 if len(self.ponto_title) > 90 else 26.5
         _add_textbox(
             slide,
-            0.56,
-            2.22,
-            12.15,
-            2.05,
+            0.54,
+            2.02,
+            7.42,
+            2.30,
             self.ponto_title,
-            font_size=27,
+            font_size=title_size,
             bold=True,
             color=C_WHITE,
             line_spacing=1.18,
         )
-        _add_rect(slide, 0.56, 4.46, 1.67, 0.05, C_GOLD)
+        _add_rect(slide, 0.54, 4.48, 1.85, 0.055, self.c_accent)
 
+        # Candidate credentials
         _add_textbox(
             slide,
-            0.56,
+            0.54,
             4.72,
-            11.8,
-            0.36,
+            7.42,
+            0.34,
             "Candidata: Júlia Celestino Luçardo",
-            font_size=16.5,
+            font_size=16,
             bold=True,
             color=C_WHITE,
         )
         _add_textbox(
             slide,
-            0.56,
-            5.14,
-            11.8,
-            0.34,
-            "Tecnóloga em Saneamento Ambiental  ·  Mestre em Ciências Ambientais  ·  Doutoranda PPG MACSA / UFPel",
-            font_size=13.5,
-            color=C_ICE,
+            0.54,
+            5.10,
+            7.42,
+            0.44,
+            "Tecnóloga em Saneamento Ambiental  ·  Me. em Ciências Ambientais\nDoutoranda PPG MACSA / UFPel",
+            font_size=12.2,
+            color=self.c_soft,
+            line_spacing=1.18,
         )
         _add_textbox(
             slide,
-            0.56,
-            5.56,
-            11.8,
-            0.55,
-            f"Disciplina(s) vinculada(s): {self.disciplina}",
-            font_size=13,
+            0.54,
+            5.74,
+            7.42,
+            0.85,
+            f"Disciplina(s): {self.disciplina}",
+            font_size=12.0,
             bold=True,
-            color=C_GOLD,
+            color=self.c_accent,
+            line_spacing=1.18,
         )
+
+        # Footer text
         _add_textbox(
             slide,
-            0.56,
-            7.06,
-            6.5,
+            0.54,
+            7.07,
+            6.8,
             0.30,
             "Rio Grande – RS, 2026  ·  Processo nº 23116.016203/2026-63",
-            font_size=12,
+            font_size=11.5,
             color=C_WHITE,
         )
         _add_textbox(
             slide,
-            7.2,
-            7.06,
-            5.7,
+            7.4,
+            7.07,
+            5.5,
             0.30,
-            "Banca Examinadora — IO/FURG  ·  Aula de 45 min",
-            font_size=12,
-            color=C_ICE,
+            "Banca Examinadora — IO/FURG  ·  CST Gestão Ambiental  ·  45 min",
+            font_size=11.5,
+            color=self.c_soft,
             align=PP_ALIGN.RIGHT,
         )
 
-    def _render_objectives(self, slide, spec):
-        # Navy banner for Objetivo Geral (exact geometry of template slide 6)
-        _add_rect(slide, 0.39, 1.66, 12.56, 1.24, C_NAVY)
+    def _render_diagram_visual(self, slide, spec):
+        # Framed card showcasing the custom 300-DPI scientific diagram
+        _add_rect(slide, 0.39, 1.62, 12.56, 4.72, self.c_pale)
+        _add_rect(slide, 0.39, 1.62, 12.56, 0.06, self.c_secondary)
+        _add_picture_contain(slide, self.theme["diagram"], 0.55, 1.74, 12.24, 4.50)
+
+        # Bottom thematic synthesis bar
+        _add_rect(slide, 0.39, 6.42, 12.56, 0.66, self.c_soft)
+        _add_rect(slide, 0.39, 6.42, 0.10, 0.66, self.c_accent)
         _add_textbox(
-            slide, 0.61, 1.76, 12.11, 0.26, "OBJETIVO GERAL", font_size=11.5, bold=True, color=C_GOLD
+            slide,
+            0.62,
+            6.46,
+            12.18,
+            0.58,
+            spec.get("caption", ""),
+            font_size=12.0,
+            bold=True,
+            color=self.c_primary,
+            valign=MSO_ANCHOR.MIDDLE,
+            line_spacing=1.15,
+        )
+
+    def _render_objectives(self, slide, spec):
+        _add_rect(slide, 0.39, 1.66, 12.56, 1.24, self.c_primary)
+        _add_textbox(
+            slide, 0.61, 1.76, 12.11, 0.26, "OBJETIVO GERAL", font_size=11.5, bold=True, color=self.c_accent
         )
         _add_textbox(
             slide,
@@ -372,9 +492,8 @@ class SlideDeckBuilder:
             line_spacing=1.18,
         )
 
-        # Specific objectives numbered list
         _add_textbox(
-            slide, 0.39, 3.06, 12.56, 0.28, "OBJETIVOS ESPECÍFICOS", font_size=11.5, bold=True, color=C_TEAL
+            slide, 0.39, 3.06, 12.56, 0.28, "OBJETIVOS ESPECÍFICOS", font_size=11.5, bold=True, color=self.c_secondary
         )
         items = [f"{i+1}.  {txt}" for i, txt in enumerate(spec["specifics"])]
         _add_bullet_list(
@@ -386,15 +505,15 @@ class SlideDeckBuilder:
             items,
             font_size=14.5,
             color=C_TEXT,
+            bullet_color=self.c_secondary,
             bullet_char="",
             space_after=8,
             line_spacing=1.16,
         )
 
-        # Bottom 45-min roadmap strip
         if spec.get("roadmap"):
-            _add_rect(slide, 0.39, 6.02, 12.56, 0.96, C_ICE)
-            _add_rect(slide, 0.39, 6.02, 0.10, 0.96, C_TEAL)
+            _add_rect(slide, 0.39, 6.02, 12.56, 0.96, self.c_soft)
+            _add_rect(slide, 0.39, 6.02, 0.10, 0.96, self.c_secondary)
             _add_textbox(
                 slide,
                 0.61,
@@ -404,7 +523,7 @@ class SlideDeckBuilder:
                 "ROTEIRO DA AULA (45 MINUTOS)",
                 font_size=11,
                 bold=True,
-                color=C_TEAL,
+                color=self.c_secondary,
             )
             _add_textbox(
                 slide,
@@ -415,12 +534,11 @@ class SlideDeckBuilder:
                 spec["roadmap"],
                 font_size=12.5,
                 bold=True,
-                color=C_NAVY,
+                color=self.c_primary,
                 line_spacing=1.15,
             )
 
     def _render_bullets_kpi(self, slide, spec):
-        # Left bullets (template slide 2)
         _add_bullet_list(
             slide,
             0.39,
@@ -428,15 +546,14 @@ class SlideDeckBuilder:
             7.00,
             5.15,
             spec["bullets"],
-            font_size=15.5,
+            font_size=15.2,
             color=C_TEXT,
-            bullet_color=C_TEAL,
-            space_after=11,
+            bullet_color=self.c_secondary,
+            space_after=10,
             line_spacing=1.20,
         )
-        # Right Ice KPI/Anchor card
-        _add_rect(slide, 7.72, 1.72, 5.22, 5.10, C_ICE)
-        _add_rect(slide, 7.72, 1.72, 5.22, 0.08, C_TEAL)
+        _add_rect(slide, 7.72, 1.72, 5.22, 5.10, self.c_soft)
+        _add_rect(slide, 7.72, 1.72, 5.22, 0.08, self.c_secondary)
         _add_textbox(
             slide,
             8.02,
@@ -446,7 +563,7 @@ class SlideDeckBuilder:
             spec["kpi_label"].upper(),
             font_size=12,
             bold=True,
-            color=C_TEAL,
+            color=self.c_secondary,
         )
         _add_textbox(
             slide,
@@ -457,7 +574,7 @@ class SlideDeckBuilder:
             spec["kpi_value"],
             font_size=30 if len(spec["kpi_value"]) <= 18 else 24,
             bold=True,
-            color=C_NAVY,
+            color=self.c_primary,
             line_spacing=1.1,
         )
         _add_textbox(
@@ -471,7 +588,7 @@ class SlideDeckBuilder:
             color=C_TEXT,
             line_spacing=1.18,
         )
-        _add_rect(slide, 8.02, 4.65, 4.62, 0.02, C_DIVIDER)
+        _add_rect(slide, 8.02, 4.65, 4.62, 0.03, self.c_accent)
         _add_textbox(
             slide,
             8.02,
@@ -481,7 +598,7 @@ class SlideDeckBuilder:
             spec["kpi_source"],
             font_size=13.5,
             bold=True,
-            color=C_TEAL,
+            color=self.c_secondary,
         )
         _add_textbox(
             slide,
@@ -496,127 +613,125 @@ class SlideDeckBuilder:
         )
 
     def _render_callout_bullets(self, slide, spec):
-        # Top Ice callout box (template slide 4)
-        _add_rect(slide, 0.39, 1.68, 12.56, 1.32, C_ICE)
-        _add_rect(slide, 0.39, 1.68, 0.10, 1.32, C_GOLD)
+        _add_rect(slide, 0.39, 1.66, 12.56, 1.18, self.c_soft)
+        _add_rect(slide, 0.39, 1.66, 0.10, 1.18, self.c_accent)
         _add_textbox(
             slide,
-            0.64,
-            1.80,
-            12.10,
+            0.66,
+            1.74,
+            12.05,
             0.26,
-            spec["callout_label"].upper(),
-            font_size=11.5,
+            spec.get("callout_label", "CONCEITO CENTRAL").upper(),
+            font_size=11,
             bold=True,
-            color=C_TEAL,
+            color=self.c_secondary,
         )
         _add_textbox(
             slide,
-            0.64,
-            2.10,
-            12.10,
-            0.82,
+            0.66,
+            2.02,
+            12.05,
+            0.76,
             spec["callout_text"],
-            font_size=15,
+            font_size=14.8,
             bold=True,
-            color=C_NAVY,
+            color=self.c_primary,
             line_spacing=1.18,
         )
         _add_bullet_list(
             slide,
             0.39,
-            3.22,
+            3.08,
             12.56,
-            3.70,
+            3.90,
             spec["bullets"],
-            font_size=15.5,
+            font_size=15,
             color=C_TEXT,
-            bullet_color=C_TEAL,
+            bullet_color=self.c_secondary,
             space_after=10,
-            line_spacing=1.18,
+            line_spacing=1.20,
         )
 
     def _render_two_cols_contrast(self, slide, spec):
-        # Left Ice Panel (template slide 5)
-        _add_rect(slide, 0.39, 1.68, 6.14, 5.18, C_ICE)
-        _add_rect(slide, 0.39, 1.68, 6.14, 0.08, C_TEAL)
+        _add_rect(slide, 0.39, 1.70, 6.10, 5.15, self.c_soft)
+        _add_rect(slide, 0.39, 1.70, 6.10, 0.56, self.c_secondary)
         _add_textbox(
             slide,
-            0.66,
-            1.92,
-            5.60,
+            0.60,
+            1.80,
+            5.70,
             0.36,
-            spec["left_title"].upper(),
-            font_size=14,
+            spec["left_title"],
+            font_size=15,
             bold=True,
-            color=C_TEAL,
+            color=C_WHITE,
         )
         _add_bullet_list(
             slide,
-            0.66,
-            2.38,
-            5.60,
+            0.60,
+            2.42,
+            5.70,
             4.25,
             spec["left_items"],
             font_size=14.2,
-            color=C_NAVY,
-            bullet_color=C_TEAL,
+            color=self.c_primary,
+            bullet_color=self.c_secondary,
             space_after=9,
             line_spacing=1.18,
         )
 
-        # Right Navy Panel
-        _add_rect(slide, 6.80, 1.68, 6.14, 5.18, C_NAVY)
-        _add_rect(slide, 6.80, 1.68, 6.14, 0.08, C_GOLD)
+        _add_rect(slide, 6.85, 1.70, 6.10, 5.15, self.c_primary)
+        _add_rect(slide, 6.85, 1.70, 6.10, 0.56, self.c_secondary_dark)
         _add_textbox(
             slide,
-            7.07,
-            1.92,
-            5.60,
+            7.06,
+            1.80,
+            5.70,
             0.36,
-            spec["right_title"].upper(),
-            font_size=14,
+            spec["right_title"],
+            font_size=15,
             bold=True,
-            color=C_GOLD,
+            color=self.c_accent,
         )
         _add_bullet_list(
             slide,
-            7.07,
-            2.38,
-            5.60,
+            7.06,
+            2.42,
+            5.70,
             4.25,
             spec["right_items"],
             font_size=14.2,
             color=C_WHITE,
-            bullet_color=C_GOLD,
+            bullet_color=self.c_accent,
             space_after=9,
             line_spacing=1.18,
         )
 
     def _render_four_cols(self, slide, spec):
-        cols = spec["cols"]  # 3 or 4 dicts: {title, items, dark (optional)}
+        cols = spec["cols"]
         n = len(cols)
-        gap = 0.20
+        gap = 0.22
         total_w = 12.56
         col_w = (total_w - gap * (n - 1)) / n
         for idx, col in enumerate(cols):
             x = 0.39 + idx * (col_w + gap)
             is_dark = col.get("dark", idx == n - 1)
-            bg = C_NAVY if is_dark else C_ICE
-            t_col = C_GOLD if is_dark else C_TEAL
+            bg = self.c_primary if is_dark else self.c_soft
+            top_bar = self.c_accent if is_dark else self.c_secondary
+            t_col = self.c_accent if is_dark else self.c_primary
             body_col = C_WHITE if is_dark else C_TEXT
-            bul_col = C_GOLD if is_dark else C_TEAL
+            bul_col = self.c_accent if is_dark else self.c_secondary
 
-            _add_rect(slide, x, 1.68, col_w, 5.18, bg)
-            _add_rect(slide, x, 1.68, col_w, 0.08, C_GOLD if is_dark else C_TEAL)
+            _add_rect(slide, x, 1.72, col_w, 5.12, bg)
+            _add_rect(slide, x, 1.72, col_w, 0.08, top_bar)
             _add_textbox(
                 slide,
                 x + 0.18,
-                1.90,
+                1.92,
                 col_w - 0.36,
-                0.50,
-                col["title"].upper(),
-                font_size=13,
+                0.48,
+                col["title"],
+                font_size=14.5 if n == 4 else 15.5,
                 bold=True,
                 color=t_col,
                 line_spacing=1.1,
@@ -636,8 +751,7 @@ class SlideDeckBuilder:
             )
 
     def _render_four_cards_header(self, slide, spec):
-        # Template slide 15: 4 cards with teal header + ice body + bottom synthesis
-        cards = spec["cards"]  # 4 dicts: {header, body}
+        cards = spec["cards"]
         n = len(cards)
         gap = 0.20
         total_w = 12.56
@@ -645,8 +759,8 @@ class SlideDeckBuilder:
         card_h = 3.85
         for idx, card in enumerate(cards):
             x = 0.39 + idx * (card_w + gap)
-            _add_rect(slide, x, 1.74, card_w, card_h, C_ICE)
-            _add_rect(slide, x, 1.74, card_w, 0.66, C_TEAL if idx < n - 1 else C_NAVY)
+            _add_rect(slide, x, 1.74, card_w, card_h, self.c_soft)
+            _add_rect(slide, x, 1.74, card_w, 0.66, self.c_secondary if idx < n - 1 else self.c_primary)
             _add_textbox(
                 slide,
                 x + 0.14,
@@ -656,7 +770,7 @@ class SlideDeckBuilder:
                 card["header"],
                 font_size=14.5 if len(card["header"]) > 10 else 17,
                 bold=True,
-                color=C_WHITE if idx < n - 1 else C_GOLD,
+                color=C_WHITE if idx < n - 1 else self.c_accent,
                 valign=MSO_ANCHOR.MIDDLE,
             )
             _add_bullet_list(
@@ -668,15 +782,14 @@ class SlideDeckBuilder:
                 card["items"],
                 font_size=13.0,
                 color=C_TEXT,
-                bullet_color=C_TEAL,
+                bullet_color=self.c_secondary,
                 space_after=7,
                 line_spacing=1.14,
             )
 
-        # Bottom takeaway box
         if spec.get("footer_note"):
-            _add_rect(slide, 0.39, 5.82, 12.56, 1.04, C_PALE)
-            _add_rect(slide, 0.39, 5.82, 0.10, 1.04, C_GOLD)
+            _add_rect(slide, 0.39, 5.82, 12.56, 1.04, self.c_pale)
+            _add_rect(slide, 0.39, 5.82, 0.10, 1.04, self.c_accent)
             _add_textbox(
                 slide,
                 0.62,
@@ -686,14 +799,13 @@ class SlideDeckBuilder:
                 spec["footer_note"],
                 font_size=14,
                 bold=True,
-                color=C_NAVY,
+                color=self.c_primary,
                 valign=MSO_ANCHOR.MIDDLE,
                 line_spacing=1.18,
             )
 
     def _render_horizontal_bands(self, slide, spec):
-        # Template slide 16: 4 or 5 horizontal bands (left teal badge + right ice content)
-        rows = spec["rows"]  # list of (label, text)
+        rows = spec["rows"]
         n = len(rows)
         top_y = 1.68
         avail_h = 5.20
@@ -702,20 +814,20 @@ class SlideDeckBuilder:
         for idx, (label, text) in enumerate(rows):
             y = top_y + idx * (row_h + gap)
             is_last = idx == n - 1 and spec.get("highlight_last", False)
-            _add_rect(slide, 0.39, y, 2.55, row_h, C_NAVY if is_last else C_TEAL)
+            _add_rect(slide, 0.39, y, 2.55, row_h, self.c_primary if is_last else self.c_secondary)
             _add_textbox(
                 slide,
                 0.52,
-                y + 0.08,
+                y + 0.06,
                 2.30,
-                row_h - 0.16,
+                row_h - 0.12,
                 label.upper(),
                 font_size=12,
                 bold=True,
-                color=C_GOLD if is_last else C_WHITE,
+                color=self.c_accent if is_last else C_WHITE,
                 valign=MSO_ANCHOR.MIDDLE,
             )
-            _add_rect(slide, 2.94, y, 10.01, row_h, C_ICE)
+            _add_rect(slide, 2.94, y, 10.01, row_h, self.c_soft)
             _add_textbox(
                 slide,
                 3.16,
@@ -724,32 +836,34 @@ class SlideDeckBuilder:
                 row_h - 0.12,
                 text,
                 font_size=14.0 if n <= 4 else 12.6,
-                color=C_NAVY,
+                color=self.c_primary,
                 valign=MSO_ANCHOR.MIDDLE,
                 line_spacing=1.12,
             )
 
     def _render_table_slide(self, slide, spec):
-        # Template slide 17: styled comparison table
         headers = spec["headers"]
         rows = spec["rows"]
         nrows = len(rows) + 1
         ncols = len(headers)
         top_y = 1.68
         tbl_h = 4.65 if spec.get("caption") else 5.22
-        shape = slide.shapes.add_table(nrows, ncols, Inches(0.39), Inches(top_y), Inches(12.56), Inches(tbl_h))
+        shape = slide.shapes.add_table(
+            nrows, ncols, Inches(0.39), Inches(top_y), Inches(12.56), Inches(tbl_h)
+        )
         table = shape.table
 
         if spec.get("col_widths"):
             for i, w in enumerate(spec["col_widths"]):
                 table.columns[i].width = Inches(w)
 
+        primary_hex_clean = self.theme["primary_hex"].lstrip("#")
         for c_idx, h in enumerate(headers):
             cell = table.cell(0, c_idx)
             cell.fill.solid()
-            cell.fill.fore_color.rgb = C_NAVY
+            cell.fill.fore_color.rgb = self.c_primary
             cell.vertical_anchor = MSO_ANCHOR.MIDDLE
-            _set_cell_border_thin(cell, "0F2A44")
+            _set_cell_border_thin(cell, primary_hex_clean)
             p = cell.text_frame.paragraphs[0]
             p.alignment = PP_ALIGN.LEFT
             r = p.add_run()
@@ -760,11 +874,11 @@ class SlideDeckBuilder:
             r.font.color.rgb = C_WHITE
 
         for r_idx, row in enumerate(rows, start=1):
-            bg = C_PALE if r_idx % 2 == 1 else C_ICE
+            bg = self.c_pale if r_idx % 2 == 1 else self.c_soft
             for c_idx, val in enumerate(row):
                 cell = table.cell(r_idx, c_idx)
                 cell.fill.solid()
-                cell.fill.fore_color.rgb = C_TABLE_HI if c_idx == 0 else bg
+                cell.fill.fore_color.rgb = self.c_table_hi if c_idx == 0 else bg
                 cell.vertical_anchor = MSO_ANCHOR.MIDDLE
                 _set_cell_border_thin(cell, "D2DCE0")
                 p = cell.text_frame.paragraphs[0]
@@ -774,8 +888,8 @@ class SlideDeckBuilder:
                 r.text = val
                 r.font.name = FONT_FAMILY
                 r.font.size = Pt(11.8)
-                r.font.bold = (c_idx == 0)
-                r.font.color.rgb = C_NAVY if c_idx == 0 else C_TEXT
+                r.font.bold = c_idx == 0
+                r.font.color.rgb = self.c_primary if c_idx == 0 else C_TEXT
 
         if spec.get("caption"):
             _add_textbox(
@@ -791,9 +905,8 @@ class SlideDeckBuilder:
             )
 
     def _render_case_activity(self, slide, spec):
-        # Left: Regional Case Study (Ice card), Right: Active Learning Activity (Navy card)
-        _add_rect(slide, 0.39, 1.68, 7.15, 5.18, C_ICE)
-        _add_rect(slide, 0.39, 1.68, 7.15, 0.56, C_TEAL)
+        _add_rect(slide, 0.39, 1.68, 7.15, 5.18, self.c_soft)
+        _add_rect(slide, 0.39, 1.68, 7.15, 0.56, self.c_secondary)
         _add_textbox(
             slide,
             0.58,
@@ -813,14 +926,14 @@ class SlideDeckBuilder:
             4.35,
             spec["case_items"],
             font_size=13.2,
-            color=C_NAVY,
-            bullet_color=C_TEAL,
+            color=self.c_primary,
+            bullet_color=self.c_secondary,
             space_after=6,
             line_spacing=1.14,
         )
 
-        _add_rect(slide, 7.78, 1.68, 5.17, 5.18, C_NAVY)
-        _add_rect(slide, 7.78, 1.68, 5.17, 0.56, C_DARK_TEAL)
+        _add_rect(slide, 7.78, 1.68, 5.17, 5.18, self.c_primary)
+        _add_rect(slide, 7.78, 1.68, 5.17, 0.56, self.c_secondary_dark)
         _add_textbox(
             slide,
             7.98,
@@ -830,7 +943,7 @@ class SlideDeckBuilder:
             spec["activity_header"].upper(),
             font_size=13,
             bold=True,
-            color=C_GOLD,
+            color=self.c_accent,
         )
         _add_bullet_list(
             slide,
@@ -841,12 +954,12 @@ class SlideDeckBuilder:
             spec["activity_items"],
             font_size=12.8,
             color=C_WHITE,
-            bullet_color=C_GOLD,
+            bullet_color=self.c_accent,
             space_after=6,
             line_spacing=1.14,
         )
         if spec.get("eval_note"):
-            _add_rect(slide, 7.98, 5.88, 4.77, 0.78, C_DARK_TEAL)
+            _add_rect(slide, 7.98, 5.88, 4.77, 0.78, self.c_secondary_dark)
             _add_textbox(
                 slide,
                 8.10,
@@ -855,36 +968,37 @@ class SlideDeckBuilder:
                 0.66,
                 spec["eval_note"],
                 font_size=11.5,
-                color=C_ICE,
+                color=self.c_soft,
                 valign=MSO_ANCHOR.MIDDLE,
                 line_spacing=1.12,
             )
 
     def _render_refs_closing(self, slide, spec):
-        # Top: Key takeaways strip, Bottom: References in 2 columns or clean list
+        # Left 9.45": Key takeaways + ABNT References | Right 2.85": Framed bespoke visual anchor
+        content_w = 9.45
         if spec.get("takeaways"):
-            _add_rect(slide, 0.39, 1.66, 12.56, 1.38, C_NAVY)
+            _add_rect(slide, 0.39, 1.66, content_w, 1.48, self.c_primary)
             _add_textbox(
                 slide,
-                0.60,
+                0.58,
                 1.74,
-                12.14,
+                content_w - 0.36,
                 0.24,
                 "SÍNTESE FINAL · MENSAGENS-CHAVE DA AULA",
                 font_size=11,
                 bold=True,
-                color=C_GOLD,
+                color=self.c_accent,
             )
             _add_bullet_list(
                 slide,
-                0.60,
+                0.58,
                 2.02,
-                12.14,
-                0.96,
+                content_w - 0.36,
+                1.06,
                 spec["takeaways"],
-                font_size=12.2,
+                font_size=11.6,
                 color=C_WHITE,
-                bullet_color=C_GOLD,
+                bullet_color=self.c_accent,
                 space_after=3,
                 line_spacing=1.10,
             )
@@ -892,24 +1006,44 @@ class SlideDeckBuilder:
         _add_textbox(
             slide,
             0.39,
-            3.18,
-            12.56,
+            3.28,
+            content_w,
             0.26,
             "REFERÊNCIAS BIBLIOGRÁFICAS (PPC IO/FURG E MARCOS COMPLEMENTARES)",
-            font_size=11.5,
+            font_size=11.2,
             bold=True,
-            color=C_TEAL,
+            color=self.c_secondary,
         )
         _add_bullet_list(
             slide,
             0.39,
-            3.48,
-            12.56,
-            3.45,
+            3.58,
+            content_w,
+            3.42,
             spec["references"],
-            font_size=11.2,
+            font_size=10.6,
             color=C_TEXT,
-            bullet_color=C_GOLD,
-            space_after=4,
-            line_spacing=1.12,
+            bullet_color=self.c_accent,
+            space_after=3.5,
+            line_spacing=1.10,
+        )
+
+        # Right thematic visual anchor card
+        _add_rect(slide, 10.08, 1.66, 2.87, 5.26, self.c_soft)
+        _add_rect(slide, 10.08, 1.66, 2.87, 0.08, self.c_accent)
+        _add_picture_cover(slide, self.theme["illustration"], 10.18, 1.84, 2.67, 3.72)
+        _add_rect(slide, 10.18, 5.66, 2.67, 1.14, self.c_primary)
+        _add_textbox(
+            slide,
+            10.28,
+            5.74,
+            2.47,
+            0.98,
+            f"Obrigada pela atenção!\n\nPonto {self.ponto_num:02d} · IO/FURG\nÀ disposição da Banca.",
+            font_size=11.0,
+            bold=True,
+            color=C_WHITE,
+            align=PP_ALIGN.CENTER,
+            valign=MSO_ANCHOR.MIDDLE,
+            line_spacing=1.18,
         )
