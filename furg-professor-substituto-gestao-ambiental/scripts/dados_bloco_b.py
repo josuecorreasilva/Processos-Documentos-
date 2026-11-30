@@ -1,0 +1,620 @@
+"""Dados estruturados dos Slides — Bloco B (Pontos 4, 5 e 6): Gestão Ambiental, Ferramentas e Conflitos."""
+
+DECKS_BLOCO_B = [
+    # =========================================================================
+    # PONTO 04
+    # =========================================================================
+    {
+        "ponto_num": 4,
+        "filename": "Slide-Ponto-04-Gestao-Ambiental-Setores.pptx",
+        "title": "Gestão ambiental nos processos de gestão ambiental pública, privada e terceiro setor",
+        "disciplina": "Introdução à Gestão Ambiental (11242 — 30h / 2 créditos · 1º semestre)",
+        "slides": [
+            {
+                "kind": "cover",
+                "notes": "[00–01 min] Cumprimentar a banca e apresentar o Ponto 4, eixo estruturante de Introdução à Gestão Ambiental (1º semestre do CST em Gestão Ambiental).",
+            },
+            {
+                "kind": "objectives",
+                "section": "OBJETIVOS E ROTEIRO",
+                "title": "Objetivos de aprendizagem e estrutura da aula",
+                "general": "Compreender os princípios, objetivos e arranjos institucionais da Gestão Ambiental, diferenciando e articulando seus processos e responsabilidades nos setores público, privado e no terceiro setor.",
+                "specifics": [
+                    "Conceituar Gestão Ambiental e seus princípios basilares (prevenção, precaução, poluidor-pagador, participação e melhoria contínua).",
+                    "Analisar a arquitetura da Gestão Ambiental Pública no Brasil (CF/88, PNMA, SISNAMA e LC nº 140/2011).",
+                    "Caracterizar os estágios evolutivos da Gestão Ambiental Privada (controle, prevenção e estratégia — Barbieri; agropecuária).",
+                    "Identificar o papel do Terceiro Setor e demonstrar a necessidade de governança ambiental integrada no território de Rio Grande/RS.",
+                ],
+                "roadmap": "00–05 min Problematização  ·  05–13 min Conceitos & Princípios  ·  13–31 min As 3 Esferas & Quadro  ·  31–40 min Caso Regional  ·  40–45 min Síntese & Referências",
+                "notes": "[01–04 min] Apresentar os objetivos com clareza didática adequada a ingressantes de 1º semestre, sem perder rigor acadêmico.",
+            },
+            {
+                "kind": "callout_bullets",
+                "section": "CONCEITOS E PRINCÍPIOS",
+                "title": "O que é Gestão Ambiental e quais são seus princípios?",
+                "callout_label": "PERGUNTA NORTEADORA",
+                "callout_text": "Quem é responsável por gerir um recurso compartilhado como o Estuário da Lagoa dos Patos: o Estado, as empresas ou a sociedade civil?",
+                "bullets": [
+                    ("Conceito (Barbieri; Bursztyn & Bursztyn; Philippi Jr.):", "Conjunto articulado de diretrizes, políticas, práticas e decisões voltadas ao uso sustentável dos recursos naturais, prevenção/mitigação de impactos e qualidade socioambiental."),
+                    ("Princípios estruturantes:", "Prevenção (risco conhecido) · Precaução (incerteza científica) · Poluidor-Pagador e Protetor-Recebedor · Participação Social · Melhoria Contínua (PDCA)."),
+                    ("Mudança de paradigma:", "Da visão reativa de 'consertar estragos' à governança preventiva, integrada e multiatores."),
+                ],
+                "notes": "[04–11 min] Definir Gestão Ambiental citando os autores clássicos do PPC (Barbieri, Bursztyn & Bursztyn, Philippi Jr., Seiffert).",
+            },
+            {
+                "kind": "bullets_kpi",
+                "section": "ESFERA 1 · GESTÃO AMBIENTAL PÚBLICA",
+                "title": "Estado, federalismo cooperativo e estrutura do SISNAMA",
+                "bullets": [
+                    ("Base constitucional (Arts. 23 e 225, CF/88):", "Meio ambiente ecologicamente equilibrado como bem de uso comum e dever conjunto do Poder Público e da coletividade."),
+                    ("PNMA (Lei nº 6.938/1981) e SISNAMA:", "Órgão Superior; Consultivo/Deliberativo (CONAMA); Central (MMA); Executores (IBAMA e ICMBio); Seccionais (SEMA/FEPAM no RS); Locais (SMMAs)."),
+                    ("LC nº 140/2011:", "Cooperação e repartição clara de competências entre União, Estados e Municípios no licenciamento e fiscalização."),
+                    ("Atuação territorial:", "Políticas de saneamento, recursos hídricos (Comitês de Bacia), resíduos sólidos, zoneamento costeiro e Unidades de Conservação."),
+                ],
+                "kpi_label": "ARQUITETURA PÚBLICA NO RS",
+                "kpi_value": "SISNAMA",
+                "kpi_sub": "IBAMA/ICMBio (Federal) · SEMA/FEPAM (RS) · SMMA (Rio Grande)",
+                "kpi_source": "Lei 6.938/81 · LC 140/11",
+                "kpi_note": "Desafios públicos: capacidade técnica municipal, continuidade de políticas, orçamento de fiscalização e articulação intersetorial.",
+                "notes": "[11–17 min] Explicar o SISNAMA trazendo os órgãos concretos do RS (SEMA, FEPAM e SMMA de Rio Grande) para aproximar da prática local.",
+            },
+            {
+                "kind": "four_cards_header",
+                "section": "ESFERA 2 · GESTÃO AMBIENTAL PRIVADA",
+                "title": "Evolução da gestão ambiental empresarial (Barbieri, 2011) e agropecuária",
+                "cards": [
+                    {
+                        "header": "1. Controle (Reativa)",
+                        "items": [
+                            "Foco em atender a lei sob pressão fiscalizatória.",
+                            "Soluções 'fim de tubo' (filtros, tratamento após gerar poluição).",
+                            "Meio ambiente visto apenas como custo adicional.",
+                        ],
+                    },
+                    {
+                        "header": "2. Prevenção (P+L)",
+                        "items": [
+                            "Redução de desperdícios na fonte (água, energia, insumos).",
+                            "Produção mais Limpa (P+L) e ecoeficiência.",
+                            "Gera economia operacional e reduz passivos.",
+                        ],
+                    },
+                    {
+                        "header": "3. Estratégica (SGA)",
+                        "items": [
+                            "ISO 14001 (PDCA), ACV, economia circular e ESG.",
+                            "Diferencial competitivo, acesso a crédito verde e reputação.",
+                            "Integração à governança corporativa.",
+                        ],
+                    },
+                    {
+                        "header": "4. Agropecuária",
+                        "items": [
+                            "Gebler & Palhares (Embrapa, 2007).",
+                            "Conservação do solo e da água, manejo integrado e CAR/PRA.",
+                            "Essencial na matriz produtiva da Zona Sul do RS.",
+                        ],
+                    },
+                ],
+                "footer_note": "Alerta crítico: na esfera privada, o gestor ambiental garante que a agenda ESG seja real e auditável — e não discurso superficial.",
+                "notes": "[17–23 min] Apresentar os 3 estágios de Barbieri (2011) e incluir a gestão ambiental agropecuária (Gebler & Palhares — EMBRAPA, que está no PPC e conecta com a especialidade da Júlia em solos!).",
+            },
+            {
+                "kind": "horizontal_bands",
+                "section": "ESFERA 3 · TERCEIRO SETOR",
+                "title": "O papel estratégico do Terceiro Setor na Gestão Ambiental",
+                "rows": [
+                    ("Quem compõe?", "ONGs ambientalistas, OSCIPs, fundações sem fins lucrativos, associações de pescadores e moradores, cooperativas de catadores e redes socioambientais (MROSC — Lei nº 13.019/2014)."),
+                    ("Controle Social & Incidência", "Assento em conselhos (CONAMA, CONSEMA, COMDEMA) e Comitês de Bacia; monitoramento independente de políticas públicas e grandes obras."),
+                    ("Cogestão e Conservação", "Execução de projetos de restauração ecológica, manejo comunitário, coleta seletiva solidária, educação ambiental e apoio técnico a comunidades."),
+                    ("Tensões e Desafios", "Sustentabilidade financeira, preservação da independência técnica frente a financiadores e profissionalização da gestão de projetos."),
+                ],
+                "highlight_last": True,
+                "notes": "[23–27 min] Explicar com precisão a natureza e as funções do Terceiro Setor na governança ambiental moderna.",
+            },
+            {
+                "kind": "table_slide",
+                "section": "VISÃO COMPARADA · QUADRO BRANCO",
+                "title": "Comparativo das Três Esferas da Gestão Ambiental",
+                "headers": ["Critério", "Setor Público", "Setor Privado", "Terceiro Setor"],
+                "col_widths": [2.2, 3.45, 3.45, 3.46],
+                "rows": [
+                    ["Finalidade", "Interesse público e tutela de bens difusos", "Atividade econômica sustentável e conformidade", "Interesse coletivo, conservação e justiça socioambiental"],
+                    ["Lógica de Ação", "Regulação, fiscalização, planejamento e fomento", "Eficiência produtiva, gestão de riscos e mercado", "Mobilização social, cogestão e controle independente"],
+                    ["Decisão", "Político-administrativa e colegiada (conselhos)", "Gerencial / corporativa (diretoria e SGA)", "Associativa, em rede e comunitária"],
+                    ["Atuação do Tecnólogo", "Órgãos ambientais, prefeituras, saneamento, UCs", "Consultorias, indústrias, portos, agronegócio, SGA", "ONGs, cooperativas, projetos socioambientais"],
+                ],
+                "caption": "NO QUADRO BRANCO: Desenhar o Triângulo da Governança Ambiental (Estado ↔ Mercado ↔ Sociedade Civil) destacando que nenhuma esfera resolve sozinha a crise socioambiental.",
+                "notes": "[27–31 min] MOMENTO DO QUADRO BRANCO: Desenhar o triângulo Estado–Mercado–Terceiro Setor e destacar as oportunidades profissionais para os estudantes do 1º semestre.",
+            },
+            {
+                "kind": "two_cols_contrast",
+                "section": "GOVERNANÇA MULTIATORES",
+                "title": "Da gestão fragmentada à governança ambiental integrada",
+                "left_title": "Falhas da Gestão Fragmentada",
+                "left_items": [
+                    "Estado legisla sem fiscalização nem diálogo territorial.",
+                    "Empresas cumprem o mínimo formal e transferem externalidades à sociedade.",
+                    "Comunidades e ONGs atuam apenas de modo reativo e judicializado.",
+                    "Resultado: degradação contínua, insegurança jurídica e conflitos crônicos.",
+                ],
+                "right_title": "Princípios da Governança Integrada",
+                "right_items": [
+                    "Arranjos institucionais claros: Comitês de Bacia, Conselhos Gestores, pactos territoriais.",
+                    "Compartilhamento transparente de dados científicos e monitoramento contínuo.",
+                    "Corresponsabilidade diferenciada respeitando atribuições de cada esfera.",
+                    "Mediação qualificada com participação ativa da universidade pública (FURG).",
+                ],
+                "notes": "[31–35 min] Mostrar por que o conceito de governança ambiental articula as três esferas sem apagar o papel regulador insubstituível do Estado.",
+            },
+            {
+                "kind": "case_activity",
+                "section": "ESTUDO DE CASO TERRITORIAL — RIO GRANDE / RS",
+                "title": "As 3 esferas na Bacia da Lagoa dos Patos e Porto de Rio Grande",
+                "case_header": "Estudo de Caso · Governança Integrada em Rio Grande",
+                "case_items": [
+                    ("Gestão Pública:", "IBAMA, FEPAM, SMMA, Comitê de Bacia São Gonçalo/Mirim, gestão de saneamento e defesa civil (drenagem pós-2024)."),
+                    ("Gestão Privada:", "Terminais portuários, indústrias de fertilizantes/logística e cadeias agropecuárias (arroz/pecuária) operando com licenças, SGA e controle de efluentes/solos."),
+                    ("Terceiro Setor & Universidade:", "Associações de pescadores artesanais, cooperativas de reciclagem, ONGs costeiras e pesquisa/extensão do IO/FURG."),
+                ],
+                "activity_header": "Atividade: Mapa de Atores (Turma)",
+                "activity_items": [
+                    "Grupos escolhem 1 tema local (resíduos urbanos, qualidade da água no Canal São Gonçalo ou proteção de dunas).",
+                    "Preenchem matriz: atores das 3 esferas, responsabilidade legal, mecanismo de governança e papel do Tecnólogo em GA.",
+                    "Apresentação relâmpago de 3 minutos.",
+                ],
+                "eval_note": "Avaliação Formativa: distinção das esferas (40%) + identificação correta do SISNAMA/atores locais (30%) + articulação integrada (30%).",
+                "notes": "[35–41 min] Fechar o raciocínio com um retrato vivo do território onde os alunos estudam e atuarão como profissionais!",
+            },
+            {
+                "kind": "refs_closing",
+                "section": "SÍNTESE E REFERÊNCIAS",
+                "title": "Fechamento da aula e referências bibliográficas",
+                "takeaways": [
+                    "Gestão Ambiental é processo contínuo de decisão baseada em princípios preventivos, base técnica/legal e participação social.",
+                    "Setor Público (SISNAMA), Setor Privado (da prevenção à estratégia) e Terceiro Setor (controle social e cogestão) formam um ecossistema interdependente.",
+                    "O Tecnólogo em Gestão Ambiental da FURG é formado para atuar com competência técnica e ética nas três esferas e em suas interfaces.",
+                ],
+                "references": [
+                    "ABNT. NBR ISO 14001:2015 — Sistemas de gestão ambiental: requisitos com orientações para uso. Rio de Janeiro: ABNT, 2015.",
+                    "BARBIERI, J. C. Gestão ambiental empresarial: conceitos, modelos e instrumentos. 3. ed. São Paulo: Saraiva, 2011.",
+                    "BRASIL. Constituição Federal (Arts. 23 e 225); Lei nº 6.938/1981 (PNMA); Lei Complementar nº 140/2011; Lei nº 13.019/2014 (MROSC).",
+                    "BURSZTYN, M.; BURSZTYN, M. A. Fundamentos de política e gestão ambiental. Rio de Janeiro: Garamond, 2013.",
+                    "GEBLER, L.; PALHARES, J. C. P. (ed.). Gestão ambiental na agropecuária. Brasília: Embrapa Informação Tecnológica, 2007.",
+                    "PHILIPPI JR., A.; ROMÉRO, M. A.; BRUNA, G. C. (ed.). Curso de gestão ambiental. 2. ed. Barueri: Manole, 2014.",
+                    "SEIFFERT, M. E. B. Gestão ambiental: instrumentos, esferas de ação e educação ambiental. São Paulo: Atlas, 2007.",
+                ],
+                "notes": "[41–45 min] Retomar os objetivos, agradecer à banca e encerrar com segurança temporal (44–46 min).",
+            },
+        ],
+    },
+    # =========================================================================
+    # PONTO 05
+    # =========================================================================
+    {
+        "ponto_num": 5,
+        "filename": "Slide-Ponto-05-Ferramentas-Tecnicas-Legais.pptx",
+        "title": "Ferramentas técnicas e legais de suporte à gestão ambiental nos processos de gestão ambiental pública, privada e terceiro setor",
+        "disciplina": "Introdução à Gestão Ambiental (11242 — interface com Legislação, Licenciamento e Auditoria)",
+        "slides": [
+            {
+                "kind": "cover",
+                "notes": "[00–01 min] Cumprimentar a banca (lembrar que a Prof.ª Roberta Pohren leciona Licenciamento e Auditoria!) e apresentar o Ponto 5.",
+            },
+            {
+                "kind": "objectives",
+                "section": "OBJETIVOS E ROTEIRO",
+                "title": "Objetivos de aprendizagem e estrutura da aula",
+                "general": "Identificar, classificar e articular as principais ferramentas técnicas e legais de suporte à gestão ambiental nos âmbitos público, privado e do terceiro setor, compreendendo sua aplicação integrada.",
+                "specifics": [
+                    "Classificar os instrumentos de gestão ambiental (comando e controle, econômicos, técnicos/gerenciais e voluntários/participativos).",
+                    "Analisar os instrumentos legais e técnicos da Gestão Pública (Art. 9º PNMA, licenciamento, CONAMA, ZEE/PNGC, PNRH, PNRS, CAR).",
+                    "Explicar as ferramentas técnicas e voluntárias da Gestão Privada (ISO 14001, Auditoria, ACV, P+L, PGRS, PRAD e ESG).",
+                    "Reconhecer os instrumentos jurídicos e técnico-participativos do Terceiro Setor e aplicá-los a caso real na Zona Sul do RS.",
+                ],
+                "roadmap": "00–05 min Problematização  ·  05–12 min Taxonomia  ·  12–21 min Ferramentas Públicas  ·  21–32 min Privadas, 3º Setor & Quadro  ·  32–40 min Caso Aplicado  ·  40–45 min Síntese",
+                "notes": "[01–04 min] Apresentar o roteiro e destacar a complementaridade entre ferramentas jurídicas e técnico-científicas.",
+            },
+            {
+                "kind": "four_cols",
+                "section": "TAXONOMIA DOS INSTRUMENTOS",
+                "title": "Quatro famílias complementares de ferramentas de gestão",
+                "cols": [
+                    {
+                        "title": "Comando e Controle",
+                        "items": [
+                            "Normas obrigatórias com sanção legal.",
+                            "Padrões de emissão e qualidade (CONAMA).",
+                            "Licenciamento, zoneamento e fiscalização.",
+                            "Base irrenunciável de proteção ambiental.",
+                        ],
+                        "dark": False,
+                    },
+                    {
+                        "title": "Econômicos",
+                        "items": [
+                            "Induzem comportamentos por incentivos/preços.",
+                            "Cobrança pelo uso da água (PNRH).",
+                            "PSA, ICMS Ecológico e crédito verde.",
+                            "Princípio poluidor-pagador e protetor-recebedor.",
+                        ],
+                        "dark": False,
+                    },
+                    {
+                        "title": "Técnico-Gerenciais",
+                        "items": [
+                            "Diagnóstico, monitoramento e padronização.",
+                            "SIG, sensoriamento remoto e análises laboratoriais.",
+                            "ISO 14001, Auditoria, ACV, PGRS e PRAD.",
+                            "Suporte científico à decisão.",
+                        ],
+                        "dark": False,
+                    },
+                    {
+                        "title": "Participativos",
+                        "items": [
+                            "Transparência, controle social e tutela coletiva.",
+                            "Audiências, LAI, Ação Civil Pública e TAC.",
+                            "Ciência cidadã e cartografia social.",
+                            "Legitimidade e justiça ambiental.",
+                        ],
+                        "dark": True,
+                    },
+                ],
+                "notes": "[04–11 min] Pergunta disparadora rápida (lei sozinha basta?) e apresentação da taxonomia clássica (Bursztyn & Bursztyn; Barbieri; Seiffert).",
+            },
+            {
+                "kind": "horizontal_bands",
+                "section": "GESTÃO PÚBLICA · INSTRUMENTOS LEGAIS",
+                "title": "Instrumentos da PNMA (Art. 9º, Lei nº 6.938/81) e leis setoriais",
+                "rows": [
+                    ("Padrões de Qualidade", "Limites técnicos vinculantes: CONAMA 357/05 e 430/11 (águas/efluentes), 420/09 (qualidade do solo e áreas contaminadas), 491/18 (ar)."),
+                    ("Ordenamento Territorial", "Zoneamento Ecológico-Econômico (ZEE), Plano Nacional de Gerenciamento Costeiro (Lei 7.661/88), SNUC (Lei 9.985/00) e Código Florestal/CAR (Lei 12.651/12)."),
+                    ("AIA e Licenciamento", "Avaliação de Impacto Ambiental (EIA/RIMA — CONAMA 001/86) e Licenciamento Trifásico (LP, LI, LO — CONAMA 237/97; LC 140/11)."),
+                    ("Políticas Setoriais", "PNRH (Lei 9.433/97: plano de bacia, outorga, enquadramento, cobrança) e PNRS (Lei 12.305/10: planos de resíduos, logística reversa)."),
+                    ("Responsabilização", "Lei de Crimes Ambientais (Lei 9.605/98 — tríplice responsabilidade: administrativa, civil e penal) e Termo de Ajustamento de Conduta (TAC)."),
+                ],
+                "highlight_last": False,
+                "notes": "[11–18 min] Mostrar domínio seguro da legislação ambiental brasileira — citando inclusive CONAMA 420/09 (solos) e PNGC (zona costeira), super pertinentes à Júlia e ao IO/FURG!",
+            },
+            {
+                "kind": "bullets_kpi",
+                "section": "GESTÃO PÚBLICA · SUPORTE TÉCNICO",
+                "title": "Licenciamento trifásico e ferramentas técnicas do Estado",
+                "bullets": [
+                    ("Licença Prévia (LP):", "Aprova localização e concepção na fase de planejamento (viabilidade ambiental — EIA/RIMA quando há impacto significativo)."),
+                    ("Licença de Instalação (LI):", "Autoriza a implantação da obra conforme planos, programas de controle e condicionantes aprovadas."),
+                    ("Licença de Operação (LO):", "Autoriza o funcionamento após verificação do efetivo cumprimento das condicionantes da LP e LI."),
+                    ("Ferramentas técnicas públicas:", "Geoprocessamento/SIG, sensoriamento remoto, redes de monitoramento hidrometeorológico e laboratórios de água, solo e efluentes."),
+                ],
+                "kpi_label": "TRÍPLICE RESPONSABILIDADE",
+                "kpi_value": "LP → LI → LO",
+                "kpi_sub": "Fluxo preventivo do licenciamento ambiental brasileiro (CONAMA 237/97)",
+                "kpi_source": "Sánchez (2020) · Lei 9.605/98",
+                "kpi_note": "O licenciamento é mais eficaz quando articulado previamente ao ZEE/PNGC e acompanhado de monitoramento pós-licença.",
+                "notes": "[18–22 min] Consolidar o fluxo técnico-legal público com precisão conceitual (Sánchez, 2020).",
+            },
+            {
+                "kind": "four_cards_header",
+                "section": "GESTÃO PRIVADA · FERRAMENTAS TÉCNICAS",
+                "title": "Ferramentas técnicas e voluntárias no Setor Privado",
+                "cards": [
+                    {
+                        "header": "SGA · ISO 14001",
+                        "items": [
+                            "Ciclo PDCA e melhoria contínua.",
+                            "Levantamento de aspectos e impactos.",
+                            "Requisitos legais e gestão de riscos.",
+                            "Perspectiva de ciclo de vida.",
+                        ],
+                    },
+                    {
+                        "header": "Auditoria & Due Diligence",
+                        "items": [
+                            "ABNT NBR ISO 19011.",
+                            "Auditoria interna, certificação e conformidade legal.",
+                            "Investigação de passivos de solo e água subterrânea.",
+                        ],
+                    },
+                    {
+                        "header": "ACV · P+L · PGRS",
+                        "items": [
+                            "Avaliação do Ciclo de Vida (ISO 14040): 'do berço ao túmulo'.",
+                            "Produção mais Limpa (P+L).",
+                            "PGRS obrigatório (PNRS) e PRAD para áreas degradadas.",
+                        ],
+                    },
+                    {
+                        "header": "Selos & ESG",
+                        "items": [
+                            "Rotulagem ambiental (ISO 14020), FSC, MSC.",
+                            "Inventário de emissões (GHG Protocol).",
+                            "Relatórios de sustentabilidade (GRI / IFRS S2).",
+                        ],
+                    },
+                ],
+                "footer_note": "Conexão técnica: as ferramentas privadas voluntárias não substituem a lei — elas organizam a conformidade e permitem ir além dela.",
+                "notes": "[22–27 min] Apresentar com clareza o ecossistema técnico empresarial (ISO 14001, 19011, 14040, P+L, PGRS, PRAD, ESG).",
+            },
+            {
+                "kind": "two_cols_contrast",
+                "section": "TERCEIRO SETOR · FERRAMENTAS JURÍDICAS E TÉCNICAS",
+                "title": "Como o Terceiro Setor mobiliza ferramentas legais e técnicas",
+                "left_title": "Ferramentas Jurídicas e Institucionais",
+                "left_items": [
+                    "Ação Civil Pública — ACP (Lei nº 7.347/1985): associações constituídas há ≥ 1 ano têm legitimidade ativa para defesa do meio ambiente.",
+                    "Lei de Acesso à Informação — LAI (Lei nº 12.527/2011): obtenção de processos de licenciamento e dados públicos.",
+                    "Representações ao Ministério Público e acompanhamento de TACs.",
+                    "Participação qualificada em audiências públicas, conselhos e comitês.",
+                ],
+                "right_title": "Ferramentas Técnico-Participativas",
+                "right_items": [
+                    "Ciência cidadã e monitoramento ambiental comunitário (água, resíduos, biodiversidade costeira).",
+                    "Cartografia social e mapeamento participativo de vulnerabilidades.",
+                    "Plataformas abertas de transparência (MapBiomas, SEEG, observatórios socioambientais).",
+                    "Auditorias sociais independentes e certificações socioambientais participativas.",
+                ],
+                "notes": "[27–31 min] Mostrar que o Terceiro Setor também possui instrumentos jurídicos poderosos (ACP, LAI) e técnicos de alto nível!",
+            },
+            {
+                "kind": "table_slide",
+                "section": "MATRIZ INTEGRADORA · QUADRO BRANCO",
+                "title": "Combinação de Ferramentas por Esfera de Atuação",
+                "headers": ["Esfera", "Ferramentas Legais", "Ferramentas Técnicas", "Função Principal"],
+                "col_widths": [2.0, 3.6, 3.8, 3.16],
+                "rows": [
+                    ["Pública", "PNMA, CONAMA, LC 140/11, PNRH, PNRS, PNGC, Lei 9.605/98", "ZEE, EIA/RIMA, SIG, redes de monitoramento, fiscalização", "Prevenção, ordenamento, licenciamento e sanção"],
+                    ["Privada", "Cumprimento de condicionantes, PGRS legal, CAR/PRA, TAC", "ISO 14001, ISO 19011, ACV, P+L, PRAD, GHG Protocol", "Conformidade contínua, ecoeficiência e mitigação"],
+                    ["Terceiro Setor", "ACP (Lei 7.347/85), LAI (Lei 12.527/11), audiências, conselhos", "Ciência cidadã, cartografia social, observatórios abertos", "Controle social, transparência e defesa coletiva"],
+                ],
+                "caption": "NO QUADRO BRANCO: Desenhar o ciclo de integração (Diagnóstico Técnico → Norma Legal → Gestão/Monitoramento → Controle Social).",
+                "notes": "[31–34 min] MOMENTO DO QUADRO BRANCO: Esquematizar o ciclo integrador das ferramentas técnicas, legais e sociais.",
+            },
+            {
+                "kind": "case_activity",
+                "section": "APLICAÇÃO REGIONAL — PLANÍCIE COSTEIRA / RIO GRANDE",
+                "title": "Estudo de caso integrado e atividade prática",
+                "case_header": "Estudo de Caso · Risco de Contaminação de Solo e Água Pós-Inundação",
+                "case_items": [
+                    ("Cenário real (Zona Portuária/Urbana — Rio Grande e Canal São Gonçalo):", "Áreas industriais/urbanas em planície costeira inundável apresentam risco de mobilização de contaminantes (metais, hidrocarbonetos, esgoto)."),
+                    ("Ferramentas Públicas:", "Resoluções CONAMA 420/09 (gerenciamento de áreas contaminadas) e 357/05 (águas), licenciamento FEPAM/IBAMA e ZEE/Plano Diretor."),
+                    ("Ferramentas Privadas:", "SGA (ISO 14001), PGRS, planos de emergência ambiental, monitoramento de solo/água subterrânea e PRAD."),
+                    ("Terceiro Setor & Universidade:", "LAI, ciência cidadã, monitoramento científico (FURG/UFPel) e acompanhamento junto ao MP/Conselho Municipal."),
+                ],
+                "activity_header": "Atividade: 'Caixa de Ferramentas'",
+                "activity_items": [
+                    "Grupos recebem 1 cenário (logística portuária, passivo de resíduos ou banhado/APP rural).",
+                    "Selecionam pacote de 6 ferramentas: 2 públicas, 2 privadas e 2 do terceiro setor.",
+                    "Justificam base legal/normativa e finalidade técnica de cada escolha.",
+                ],
+                "eval_note": "Avaliação Formativa: parecer técnico em grupo — adequação legal (40%) + pertinência técnica (35%) + integração das 3 esferas (25%).",
+                "notes": "[34–41 min] Aqui a experiência de doutorado da Júlia em CONAMA 420/09, solos inundados e risco sanitário brilha naturalmente sem fugir da disciplina!",
+            },
+            {
+                "kind": "refs_closing",
+                "section": "SÍNTESE E REFERÊNCIAS",
+                "title": "Fechamento da aula e referências bibliográficas",
+                "takeaways": [
+                    "Nenhuma ferramenta isolada resolve problemas socioambientais complexos: é preciso combinar regulação, técnica, incentivos e controle social.",
+                    "A Gestão Pública estabelece limites e ordenamento; a Privada organiza processos preventivos; o Terceiro Setor assegura transparência e tutela coletiva.",
+                    "Dominar a 'caixa de ferramentas' técnica e legal é o núcleo operativo da profissão de Tecnólogo em Gestão Ambiental.",
+                ],
+                "references": [
+                    "ABNT. NBR ISO 14001:2015 (SGA); NBR ISO 14040 (ACV); NBR ISO 19011 (Auditoria).",
+                    "BARBIERI, J. C. Gestão ambiental empresarial: conceitos, modelos e instrumentos. 3. ed. São Paulo: Saraiva, 2011.",
+                    "BRASIL. Leis nº 6.938/81 (PNMA), 7.347/85 (ACP), 7.661/88 (PNGC), 9.433/97 (PNRH), 9.605/98 (Crimes), 9.985/00 (SNUC), 12.305/10 (PNRS), 12.527/11 (LAI), 12.651/12 (Cód. Florestal) e LC 140/11.",
+                    "BRASIL. CONAMA. Resoluções nº 001/1986, nº 237/1997, nº 357/2005 e nº 420/2009.",
+                    "BURSZTYN, M.; BURSZTYN, M. A. Fundamentos de política e gestão ambiental. Rio de Janeiro: Garamond, 2013.",
+                    "PHILIPPI JR., A.; ROMÉRO, M. A.; BRUNA, G. C. (ed.). Curso de gestão ambiental. 2. ed. Barueri: Manole, 2014.",
+                    "SÁNCHEZ, L. E. Avaliação de impacto ambiental: conceitos e métodos. 3. ed. São Paulo: Oficina de Textos, 2020.",
+                    "SEIFFERT, M. E. B. Gestão ambiental: instrumentos, esferas de ação e educação ambiental. São Paulo: Atlas, 2007.",
+                ],
+                "notes": "[41–45 min] Retomar os 4 objetivos, reforçar a visão integrada e encerrar com elegância no tempo planejado.",
+            },
+        ],
+    },
+    # =========================================================================
+    # PONTO 06
+    # =========================================================================
+    {
+        "ponto_num": 6,
+        "filename": "Slide-Ponto-06-Gestao-Conflitos-Socioambientais.pptx",
+        "title": "Gestão de conflitos socioambientais na gestão ambiental pública, privada e terceiro setor",
+        "disciplina": "Introdução à Gestão Ambiental (11242) e Educação na Gestão Ambiental (11113)",
+        "slides": [
+            {
+                "kind": "cover",
+                "notes": "[00–01 min] Cumprimentar a banca e apresentar o Ponto 6, articulando Introdução à Gestão Ambiental e Educação na Gestão Ambiental.",
+            },
+            {
+                "kind": "objectives",
+                "section": "OBJETIVOS E ROTEIRO",
+                "title": "Objetivos de aprendizagem e estrutura da aula",
+                "general": "Compreender a natureza e as dinâmicas dos conflitos socioambientais, analisando criticamente abordagens, arenas institucionais e estratégias de gestão e mediação nos setores público, privado e no terceiro setor.",
+                "specifics": [
+                    "Conceituar conflitos socioambientais e injustiça ambiental (Acselrad; Little; Zhouri; Quintas), identificando suas tipologias.",
+                    "Analisar o ciclo de evolução de um conflito e a diferença entre resolução pontual, gestão contínua e transformação estrutural.",
+                    "Comparar papéis, mecanismos e limites da gestão de conflitos nas esferas pública, privada e do terceiro setor.",
+                    "Aplicar uma matriz de mapeamento de conflitos a um caso socioambiental costeiro do Estuário da Lagoa dos Patos (Rio Grande/RS).",
+                ],
+                "roadmap": "00–05 min Problematização  ·  05–14 min Conceitos & Ciclo  ·  14–31 min Gestão nas 3 Esferas & Quadro  ·  31–40 min Caso Costeiro  ·  40–45 min Síntese & Referências",
+                "notes": "[01–04 min] Apresentar os objetivos e o percurso de 45 minutos da aula.",
+            },
+            {
+                "kind": "callout_bullets",
+                "section": "FUNDAMENTOS CONCEITUAIS",
+                "title": "O que são conflitos socioambientais e por que eles ocorrem?",
+                "callout_label": "PERGUNTA NORTEADORA",
+                "callout_text": "O conflito socioambiental é uma falha que precisa ser escondida ou a expressão legítima de disputas democráticas pelo território e pelos bens naturais?",
+                "bullets": [
+                    ("Conceito (Acselrad, 2004; Little, 2001):", "Disputas envolvendo grupos sociais com modos distintos de apropriação, uso e significação do território, quando práticas de um grupo ameaçam a continuidade social de outro."),
+                    ("Injustiça e Racismo Ambiental:", "Distribuição desigual dos ônus ecológicos (poluição, alagamentos, falta de saneamento) sobre populações mais vulnerabilizadas."),
+                    ("Tipologias recorrentes:", "(1) Acesso à água, solo e pesca; (2) Grandes obras e poluição; (3) Áreas protegidas e usos tradicionais; (4) Conflitos urbano-sanitários e climáticos."),
+                ],
+                "notes": "[04–10 min] Conceituar com rigor sociológico-ambiental citando Acselrad (2004) e Little (2001).",
+            },
+            {
+                "kind": "four_cards_header",
+                "section": "DINÂMICA DOS CONFLITOS",
+                "title": "Ciclo de vida e abordagens frente ao conflito socioambiental",
+                "cards": [
+                    {
+                        "header": "1. Latente",
+                        "items": [
+                            "Tensões e desigualdades já existem no território.",
+                            "Ainda não há mobilização pública explícita.",
+                            "Momento ideal para prevenção e escuta prévia.",
+                        ],
+                    },
+                    {
+                        "header": "2. Emergente",
+                        "items": [
+                            "Gatilho (obra, poluição, desastre ou restrição).",
+                            "Atores se organizam e definem posições.",
+                            "Abre-se janela crítica para mediação.",
+                        ],
+                    },
+                    {
+                        "header": "3. Manifesto",
+                        "items": [
+                            "Polarização pública, audiências tensas, protestos.",
+                            "Risco de judicialização prolongada (ACP).",
+                            "Exige arenas legítimas e dados confiáveis.",
+                        ],
+                    },
+                    {
+                        "header": "4. Transformação",
+                        "items": [
+                            "Resolução pontual ≠ Gestão contínua ≠ Transformação estrutural.",
+                            "Busca acordos verificáveis e redução de assimetrias.",
+                            "Monitoramento participativo pós-acordo.",
+                        ],
+                    },
+                ],
+                "footer_note": "Princípio-chave da mediação: separar PESSOAS do PROBLEMA e investigar INTERESSES REAIS por trás das posições declaradas.",
+                "notes": "[10–15 min] Explicar o ciclo de vida do conflito e diferenciar resolução, gestão e transformação estrutural.",
+            },
+            {
+                "kind": "four_cols",
+                "section": "ARENAS NAS TRÊS ESFERAS",
+                "title": "Mecanismos de gestão de conflitos nos três setores",
+                "cols": [
+                    {
+                        "title": "Setor Público",
+                        "items": [
+                            "Conselhos (CONAMA/CONSEMA/COMDEMA) e Comitês de Bacia.",
+                            "Conselhos Gestores de UCs e Audiências Públicas (CONAMA 09/87).",
+                            "Ministério Público e Termo de Ajustamento de Conduta (TAC).",
+                            "Limite: captura regulatória e assimetria técnica.",
+                        ],
+                        "dark": False,
+                    },
+                    {
+                        "title": "Setor Privado",
+                        "items": [
+                            "Licença Social para Operar (LSO) e relacionamento comunitário.",
+                            "Avaliação prévia de riscos sociais e canais de ouvidoria.",
+                            "Medidas mitigadoras, compensatórias e acordos.",
+                            "Limite: foco reputacional e resistência a alterar projetos.",
+                        ],
+                        "dark": False,
+                    },
+                    {
+                        "title": "Terceiro Setor",
+                        "items": [
+                            "Assessoria técnica independente a atingidos.",
+                            "Observatórios e mapas de conflitos (ex.: Fiocruz).",
+                            "Mediação facilitada, redes de apoio e advocacy.",
+                            "Limite: vulnerabilidade financeira e política.",
+                        ],
+                        "dark": False,
+                    },
+                    {
+                        "title": "Papel do Gestor",
+                        "items": [
+                            "Mapear atores e assimetrias sem ingenuidade.",
+                            "Traduzir dados técnico-científicos com clareza.",
+                            "Facilitar diálogo ético em arenas colegiadas.",
+                            "Monitorar acordos firmados.",
+                        ],
+                        "dark": True,
+                    },
+                ],
+                "notes": "[15–23 min] Explorar em profundidade as três esferas exigidas pelo enunciado do Ponto 6 e o papel ético do tecnólogo.",
+            },
+            {
+                "kind": "two_cols_contrast",
+                "section": "MÉTODOS DE ABORDAGEM",
+                "title": "Meios consensuais vs. via adversarial/judicial",
+                "left_title": "Via Consensual e Participativa",
+                "left_items": [
+                    "Negociação direta, mediação facilitada e câmaras técnicas colegiadas.",
+                    "Mais ágil, flexível e capaz de gerar soluções criativas adaptadas ao território.",
+                    "Constrói corresponsabilidade e reduz custos sociais de longo prazo.",
+                    "Condição ética indispensável: transparência de dados e equilíbrio mínimo de poder entre as partes.",
+                ],
+                "right_title": "Via Adversarial / Judicialização",
+                "right_items": [
+                    "Ação Civil Pública, mandados judiciais, embargos e sanções coercitivas.",
+                    "Necessária quando há violação grave de direitos, recusa ao diálogo ou assimetria extrema.",
+                    "Limites: morosidade, soluções binárias ('ganha–perde') e alto desgaste institucional.",
+                    "TAC (Termo de Ajustamento de Conduta): ponte híbrida entre força jurídica e acordo negociado.",
+                ],
+                "notes": "[23–27 min] Comparar com maturidade métodos consensuais e via judicial — evitando tanto a romantização do consenso quanto a judicialização automática.",
+            },
+            {
+                "kind": "horizontal_bands",
+                "section": "FERRAMENTA PRÁTICA · QUADRO BRANCO",
+                "title": "Roteiro de Mapeamento de Conflitos Socioambientais (5 passos)",
+                "rows": [
+                    ("1. Objeto e Território", "Delimitar o recurso/área em disputa, o histórico do problema e as escalas envolvidas (local, bacia, regional)."),
+                    ("2. Atores e Poder", "Identificar todos os stakeholders (públicos, privados, comunitários) e suas assimetrias de poder econômico, político e técnico."),
+                    ("3. Posições × Interesses", "Distinguir o que cada ator declara exigir (posição) das necessidades concretas subjacentes (renda, saúde, segurança, operação)."),
+                    ("4. Impactos e Riscos", "Quantificar e qualificar impactos ecológicos, sanitários, econômicos e culturais — cruzando dados técnicos e percepção local."),
+                    ("5. Arenas e Cenários", "Definir o fórum legítimo (Comitê, Conselho, MP/TAC, Mesa de Mediação) e construir alternativas verificáveis de mitigação/acordo."),
+                ],
+                "highlight_last": True,
+                "notes": "[27–32 min] MOMENTO DO QUADRO BRANCO: Desenhar o esquema de mapeamento (Atores × Recursos de Poder × Posições/Interesses × Arenas) para mostrar didática aplicada.",
+            },
+            {
+                "kind": "case_activity",
+                "section": "ESTUDO DE CASO — ESTUÁRIO DA LAGOA DOS PATOS",
+                "title": "Conflito costeiro em Rio Grande e simulação de mediação",
+                "case_header": "Estudo de Caso · Porto, Pesca Artesanal e Zonas Úmidas em Rio Grande",
+                "case_items": [
+                    ("Cenário territorial:", "Coexistência tensa entre expansão portuária/dragagem e indústrias, pesca artesanal tradicional, conservação de marismas/banhados e bairros sujeitos a alagamentos."),
+                    ("Atores nas 3 esferas:", "Público (IBAMA, FEPAM, MPF/MPE, SMMA, Comitê de Bacia) · Privado (terminais portuários e indústrias) · Terceiro Setor (colônias/associações de pescadores, ONGs costeiras) + IO/FURG."),
+                    ("Caminhos de gestão:", "Monitoramento transparente de sedimentos/água, PEAs críticos, zonas de exclusão/uso compartilhado e acompanhamento participativo de condicionantes."),
+                ],
+                "activity_header": "Role-Play: Mesa de Mediação (Turma)",
+                "activity_items": [
+                    "4 grupos: (1) Órgão Ambiental/Comitê; (2) Empreendedor; (3) Pescadores/Moradores e ONG; (4) Equipe de Mediação (Gestores).",
+                    "Constroem Mapa do Conflito em 5 passos e negociam 3 cláusulas de acordo socioambiental mínimo.",
+                ],
+                "eval_note": "Avaliação Formativa: qualidade do mapeamento (35%) + uso adequado das arenas das 3 esferas (35%) + ética e viabilidade das cláusulas (30%).",
+                "notes": "[32–41 min] Caso perfeitamente alinhado ao Instituto de Oceanografia da FURG — conecta gestão costeira, pesca artesanal, porto e justiça ambiental!",
+            },
+            {
+                "kind": "refs_closing",
+                "section": "SÍNTESE E REFERÊNCIAS",
+                "title": "Fechamento da aula e referências bibliográficas",
+                "takeaways": [
+                    "Conflitos socioambientais revelam disputas reais sobre território e justiça ambiental — negá-los agrava danos e paralisa a gestão.",
+                    "A gestão qualificada articula arenas públicas (conselhos, comitês, MP/TAC), responsabilidade privada (LSO, mitigação) e controle do terceiro setor.",
+                    "O tecnólogo em Gestão Ambiental atua com rigor técnico, transparência e ética para transformar conflitos em acordos socioambientalmente justos.",
+                ],
+                "references": [
+                    "ACSELRAD, H. (org.). Conflitos ambientais no Brasil. Rio de Janeiro: Relume Dumará / Fundação Heinrich Böll, 2004.",
+                    "ACSELRAD, H.; MELLO, C. C. A.; BEZERRA, G. N. O que é justiça ambiental. Rio de Janeiro: Garamond, 2009.",
+                    "BRASIL. Lei nº 7.347/1985 (ACP/TAC); Lei nº 9.433/1997 (Comitês de Bacia); Resolução CONAMA nº 09/1987 (Audiências Públicas).",
+                    "BURSZTYN, M.; BURSZTYN, M. A. Fundamentos de política e gestão ambiental. Rio de Janeiro: Garamond, 2013.",
+                    "LITTLE, P. E. Os conflitos socioambientais: um campo de estudo e de ação política. In: BURSZTYN, M. (org.). A difícil sustentabilidade. Garamond, 2001.",
+                    "LOUREIRO, C. F. B. (org.). Educação ambiental no contexto de medidas mitigadoras e compensatórias. Salvador: IMA, 2009.",
+                    "QUINTAS, J. S.; GOMES, P. M.; UEMA, E. E. Pensando e praticando a educação no processo de gestão ambiental. Brasília: IBAMA, 2006.",
+                    "ZHOURI, A.; LASCHEFSKI, K. (org.). Desenvolvimento e conflitos ambientais. Belo Horizonte: Editora UFMG, 2010.",
+                ],
+                "notes": "[41–45 min] Síntese final, retomada dos objetivos e agradecimento à banca no tempo ideal.",
+            },
+        ],
+    },
+]
