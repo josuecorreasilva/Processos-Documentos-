@@ -37,10 +37,27 @@ Cada plano de aula contém identificação institucional, objetivos (geral e esp
 ### 3. Identidade Visual dos Slides
 Todos os 9 arquivos `.pptx` reproduzem exatamente o padrão visual da apresentação-modelo de Júlia Celestino Luçardo (`16:9` widescreen `13,333" × 7,5"`, fonte `Calibri`, paleta Navy `#0F2A44`, Teal `#007A8C`, Dark Teal `#005A68`, Gold `#B88C3A`, Soft Ice `#E8F4F6`, Pale `#F8FAFB`) e incluem **notas do apresentador com roteiro de fala e marcação de tempo** em todos os slides.
 
-### 4. Reprodutibilidade (Scripts Python)
-Caso deseje editar textos ou gerar novamente os arquivos `.docx` e `.pptx`:
+### 4. Plataforma Web Interativa de Estudos (Tema Escuro)
+Localizada em [`plataforma-estudos/`](./plataforma-estudos/), construída em React + TypeScript + Tailwind CSS + Recharts, inspirada em Linear, Notion, Coursera, Khan Academy e Anki:
+- **Painel Analítico com Gráficos:** Mapa de Competências em Radar (Pontos 01–09), Composição Empilhada de Progresso, Ritmo Diário de Estudos (14 dias) e Equilíbrio por Bloco Temático.
+- **Workspace dos 9 Pontos (5 Abas):** Plano de Aula interativo com checklist, Visualizador dos 91 Slides com roteiro de fala, 54 Flashcards 3D estilo Anki, 36 Questões no perfil da Banca Examinadora (com gabarito comentado) e Autoavaliação pela Rubrica Oficial da Res. COEPEA/FURG nº 310/2025.
+- **Simulador de Sorteio & Ensaio Cronometrado (45 min):** Sorteador oficial (1–9 ou pontos mais fracos), cronômetro com zonas de alerta (corte <25 min, meta 40–47 min, teto 50 min) sincronizado com os slides e histórico de ensaios.
+- **Centro do Edital, Banca & Calculadora de Títulos:** Modelo copiável de e-mail para consulta ao IO/FURG, checklist operacional dos 4 PDFs, perfis da Banca (Portaria nº 3876/2026) e simulador comparativo de títulos (`018367.pdf` vs. Res. COEPEA 310/2025).
+- **Backup em JSON:** Exportação/importação de progresso para sincronizar entre dispositivos.
+
+Para rodar localmente:
+
+```bash
+cd furg-professor-substituto-gestao-ambiental/plataforma-estudos
+npm install
+npm run dev
+```
+
+### 5. Reprodutibilidade (Scripts Python)
+Caso deseje editar textos ou gerar novamente os arquivos `.docx`, `.pptx` e o JSON da plataforma:
 
 ```bash
 python3 furg-professor-substituto-gestao-ambiental/scripts/gerar_planos_docx.py
 python3 furg-professor-substituto-gestao-ambiental/scripts/gerar_slides_pptx.py
+python3 furg-professor-substituto-gestao-ambiental/scripts/exportar_dados_plataforma.py
 ```
