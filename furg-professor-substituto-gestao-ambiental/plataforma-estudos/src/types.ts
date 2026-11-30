@@ -25,6 +25,16 @@ export interface LessonPlanData {
   markdownFile: string;
 }
 
+export interface TopicTheme {
+  themeName: string;
+  primaryHex: string;
+  secondaryHex: string;
+  secondaryDarkHex: string;
+  accentHex: string;
+  illustrationUrl: string;
+  diagramUrl: string;
+}
+
 export interface SlideSpec {
   kind:
     | 'cover'
@@ -37,6 +47,7 @@ export interface SlideSpec {
     | 'four_cols'
     | 'table_slide'
     | 'case_activity'
+    | 'diagram_visual'
     | 'refs_closing';
   section?: string;
   title?: string;
@@ -55,10 +66,14 @@ export interface SlideSpec {
   highlight_last?: boolean;
   kpi_label?: string;
   kpi_value?: string;
+  kpi_sub?: string;
+  kpi_source?: string;
+  kpi_note?: string;
   kpi_caption?: string;
   kpi_items?: string[];
   cards?: Array<{ header: string; items: string[] }>;
   footer_note?: string;
+  cols?: Array<{ title: string; items: string[]; dark?: boolean }>;
   columns?: Array<{ title: string; items: string[]; highlight?: boolean }>;
   headers?: string[];
   caption?: string;
@@ -67,6 +82,8 @@ export interface SlideSpec {
   activity_header?: string;
   activity_items?: string[];
   eval_note?: string;
+  takeaways?: string[];
+  references?: string[];
   refs?: string[];
   closing_text?: string;
 }
@@ -97,6 +114,7 @@ export interface StudyTopic {
   disciplina: string;
   pptxFilename: string;
   docxFilename: string;
+  theme: TopicTheme;
   plan: LessonPlanData;
   slides: SlideSpec[];
   flashcards: Flashcard[];

@@ -9,6 +9,15 @@
     "disciplina": "Extensão em Gestão Ambiental I (11249), II (11250), III (11251) e IV (11252)",
     "pptxFilename": "Slide-Ponto-01-Extensao-Gestao-Ambiental.pptx",
     "docxFilename": "Plano-de-Aula-Ponto-01.docx",
+    "theme": {
+      "themeName": "Território & Comunidade",
+      "primaryHex": "#0F2A44",
+      "secondaryHex": "#007A8C",
+      "secondaryDarkHex": "#005A68",
+      "accentHex": "#C86D3B",
+      "illustrationUrl": "/assets/illustrations/ponto-01-extensao.jpg",
+      "diagramUrl": "/assets/diagrams/diagram-ponto-01.png"
+    },
     "plan": {
       "context": "A alteração curricular do Curso de Tecnologia em Gestão Ambiental da FURG (Resolução COEPEA/FURG nº 23/2023) efetivou a curricularização da extensão (mínimo de 10% da carga horária total, conforme a Resolução CNE/CES nº 7/2018 e a IN PROEXC/FURG nº 01/2022), instituindo quatro componentes 100% extensionistas (Extensão em Gestão Ambiental I a IV, totalizando 210 horas). Esta aula introduz e integra o papel formativo da extensão universitária dialógica na Gestão Ambiental, apresentando suas diretrizes nacionais e institucionais, bem como as metodologias participativas — com destaque para o Arco de Maguerez — e as estratégias práticas de planejamento, execução e avaliação de ações extensionistas no território costeiro e urbano da Zona Sul do Rio Grande do Sul.",
       "generalObjective": "Compreender a importância formativa e socioambiental da extensão universitária na Gestão Ambiental, dominando suas diretrizes normativas, metodologias participativas e estratégias operacionais para o planejamento, desenvolvimento e avaliação de ações junto à sociedade.",
@@ -230,6 +239,13 @@
         ],
         "highlight_last": true,
         "notes": "[12–16 min] Detalhar as 5 diretrizes do FORPROEX (2012) e mostrar como elas se refletem na prática do curso de Gestão Ambiental."
+      },
+      {
+        "kind": "diagram_visual",
+        "section": "ESQUEMA INTEGRATIVO · PPC IO/FURG",
+        "title": "Arco de Maguerez articulado à trilha EGA I–IV",
+        "caption": "Fluxo da Metodologia da Problematização (Arco de Maguerez) conectando as 210h de Extensão em Gestão Ambiental I a IV à realidade socioambiental de Rio Grande/RS.",
+        "notes": "[23–28 min] Apresentar visualmente o Arco de Maguerez conectado às quatro disciplinas (EGA I–IV) do PPC 2023 da FURG, reforçando o movimento ação–reflexão–ação no quadro branco."
       },
       {
         "kind": "bullets_kpi",
@@ -467,6 +483,15 @@
     "disciplina": "Educação na Gestão Ambiental (11113 — 45h / 3 créditos)",
     "pptxFilename": "Slide-Ponto-02-Educacao-Ambiental-Setores.pptx",
     "docxFilename": "Plano-de-Aula-Ponto-02.docx",
+    "theme": {
+      "themeName": "Semente & Diálogo Crítico",
+      "primaryHex": "#14362B",
+      "secondaryHex": "#1E7A5F",
+      "secondaryDarkHex": "#155945",
+      "accentHex": "#C49234",
+      "illustrationUrl": "/assets/illustrations/ponto-02-educacao-ambiental.jpg",
+      "diagramUrl": "/assets/diagrams/diagram-ponto-02.png"
+    },
     "plan": {
       "context": "Na ementa oficial da disciplina Educação na Gestão Ambiental (11113), a Educação Ambiental (EA) é concebida não como atividade acessória ou meramente sensibilizadora, mas como dimensão estratégica e pedagógica intrínseca aos processos decisórios da gestão ambiental pública, privada e do terceiro setor. Esta aula examina os fundamentos político-pedagógicos da EA na gestão ambiental, distingue suas vertentes (conservadora, pragmática e crítica) e analisa criticamente seus limites estruturais e possibilidades transformadoras em cada uma das três esferas institucionais.",
       "generalObjective": "Analisar criticamente a importância, os limites e as possibilidades da Educação Ambiental como processo pedagógico e político-institucional integrado à gestão ambiental pública, privada e do terceiro setor.",
@@ -664,6 +689,13 @@
         "notes": "[09–14 min] Explicar claramente por que a banca de Gestão Ambiental da FURG valoriza a EA Crítica (Loureiro e Quintas) sem demonizar técnicas de sensibilização quando bem contextualizadas."
       },
       {
+        "kind": "diagram_visual",
+        "section": "MAPA CONCEITUAL · EDUCAÇÃO AMBIENTAL",
+        "title": "As 3 Macrotendências da EA e sua atuação nos 3 setores",
+        "caption": "Síntese comparativa das macrotendências Conservacionista, Pragmática e Crítica (Layrargues & Lima, 2014) articuladas aos espaços público, privado e do terceiro setor.",
+        "notes": "[14–19 min] Explorar as diferenças entre EA Conservacionista, Pragmática e Crítica — destacando por que a tradição da FURG (PPGEA) e a IN IBAMA 02/2012 privilegiam a abordagem crítica."
+      },
+      {
         "kind": "two_cols_contrast",
         "section": "ESFERA 1 · GESTÃO AMBIENTAL PÚBLICA",
         "title": "EA na Gestão Pública: possibilidades e limites",
@@ -854,6 +886,15 @@
     "disciplina": "Educação na Gestão Ambiental (11113 — 45h / 3 créditos)",
     "pptxFilename": "Slide-Ponto-03-EA-Politicas-Conflitos-Sustentabilidade.pptx",
     "docxFilename": "Plano-de-Aula-Ponto-03.docx",
+    "theme": {
+      "themeName": "Cidadania & Ágora Ambiental",
+      "primaryHex": "#192A51",
+      "secondaryHex": "#0E7490",
+      "secondaryDarkHex": "#0B556B",
+      "accentHex": "#D97706",
+      "illustrationUrl": "/assets/illustrations/ponto-03-politicas-sustentaveis.jpg",
+      "diagramUrl": "/assets/diagrams/diagram-ponto-03.png"
+    },
     "plan": {
       "context": "Este ponto corresponde diretamente ao eixo final da ementa da disciplina Educação na Gestão Ambiental (11113): \"O papel da EA nas políticas públicas, na gestão de conflitos socioambientais e na difusão de práticas sustentáveis\". A aula articula essas três dimensões indissociáveis — mostrando que a Educação Ambiental (EA) crítica e emancipatória atua simultaneamente como política pública estruturante, como processo educativo de qualificação e mediação de conflitos socioambientais e como indutora de práticas sustentáveis coletivas no cotidiano urbano, rural e costeiro.",
       "generalObjective": "Analisar o papel estratégico da Educação Ambiental na formulação e implementação de políticas públicas, na gestão democrática de conflitos socioambientais e na difusão crítica de práticas sustentáveis.",
@@ -1049,6 +1090,13 @@
         "kpi_source": "Art. 225, §1º, VI — CF/88",
         "kpi_note": "Desafio atual: garantir orçamento contínuo, intersetorialidade entre secretarias e avaliação de efetividade no nível local.",
         "notes": "[08–12 min] Apresentar a espinha dorsal legal e federativa da EA como política pública (Sorrentino et al., 2005)."
+      },
+      {
+        "kind": "diagram_visual",
+        "section": "CICLO DE POLÍTICAS PÚBLICAS · EPGA",
+        "title": "Inserção da Educação Ambiental no ciclo das políticas públicas",
+        "caption": "A Educação no Processo de Gestão Ambiental (Quintas) atua da formação de agenda ao controle social, qualificando conflitos e enraizando práticas sustentáveis.",
+        "notes": "[15–20 min] Explicar o ciclo contínuo em 4 etapas: agenda, formulação participativa, implementação sustentável e controle social em conselhos e comitês."
       },
       {
         "kind": "four_cards_header",
@@ -1262,6 +1310,15 @@
     "disciplina": "Introdução à Gestão Ambiental (11242 — 30h / 2 créditos · 1º semestre)",
     "pptxFilename": "Slide-Ponto-04-Gestao-Ambiental-Setores.pptx",
     "docxFilename": "Plano-de-Aula-Ponto-04.docx",
+    "theme": {
+      "themeName": "Governança Integrada",
+      "primaryHex": "#0E2439",
+      "secondaryHex": "#1D5B79",
+      "secondaryDarkHex": "#134057",
+      "accentHex": "#B88C3A",
+      "illustrationUrl": "/assets/illustrations/ponto-04-gestao-setores.jpg",
+      "diagramUrl": "/assets/diagrams/diagram-ponto-04.png"
+    },
     "plan": {
       "context": "Integrada à disciplina inaugural Introdução à Gestão Ambiental (11242), esta aula constrói a visão sistêmica sobre o que é Gestão Ambiental, seus princípios estruturantes e como ela se materializa nas três grandes esferas de atuação do futuro tecnólogo: setor público, setor privado e terceiro setor. Por se tratar de uma disciplina de 1º semestre, a abordagem combina rigor conceitual (Bursztyn & Bursztyn; Barbieri; Seiffert; Philippi Jr.) com clareza didática e exemplos concretos do ecossistema institucional de Rio Grande/RS, orientando o estudante sobre seus campos reais de atuação profissional e sobre a necessidade de governança ambiental integrada.",
       "generalObjective": "Compreender os princípios, objetivos e arranjos institucionais da Gestão Ambiental, diferenciando e articulando seus processos, responsabilidades e dinâmicas decisórias nos setores público, privado e no terceiro setor.",
@@ -1447,6 +1504,13 @@
         "kpi_source": "Lei 6.938/81 · LC 140/11",
         "kpi_note": "Desafios públicos: capacidade técnica municipal, continuidade de políticas, orçamento de fiscalização e articulação intersetorial.",
         "notes": "[11–17 min] Explicar o SISNAMA trazendo os órgãos concretos do RS (SEMA, FEPAM e SMMA de Rio Grande) para aproximar da prática local."
+      },
+      {
+        "kind": "diagram_visual",
+        "section": "ARQUITETURA INSTITUCIONAL · 3 SETORES",
+        "title": "Governança Multissetorial e Evolução Empresarial (Barbieri)",
+        "caption": "Articulação entre Estado (SISNAMA/LC 140), Mercado (evolução de Controle → Prevenção → Estratégia) e Terceiro Setor na gestão territorial integrada.",
+        "notes": "[16–21 min] Conectar o triângulo de governança aos três estágios evolutivos de Barbieri (2016), mostrando como os setores se complementam no litoral sul gaúcho."
       },
       {
         "kind": "four_cards_header",
@@ -1639,6 +1703,15 @@
     "disciplina": "Introdução à Gestão Ambiental (11242 — interface com Legislação, Licenciamento e Auditoria)",
     "pptxFilename": "Slide-Ponto-05-Ferramentas-Tecnicas-Legais.pptx",
     "docxFilename": "Plano-de-Aula-Ponto-05.docx",
+    "theme": {
+      "themeName": "Instrumentos, SIG & Rigor Legal",
+      "primaryHex": "#1A2634",
+      "secondaryHex": "#0284C7",
+      "secondaryDarkHex": "#0369A1",
+      "accentHex": "#C27832",
+      "illustrationUrl": "/assets/illustrations/ponto-05-ferramentas-legais.jpg",
+      "diagramUrl": "/assets/diagrams/diagram-ponto-05.png"
+    },
     "plan": {
       "context": "Na ementa da disciplina Introdução à Gestão Ambiental (11242), destaca-se o eixo \"Ferramentas técnicas e legais de suporte à gestão\". Para o tecnólogo em Gestão Ambiental, compreender a \"caixa de ferramentas\" regulatória, econômica, técnica e participativa disponível nos setores público, privado e terceiro setor é fundamental para transformar diretrizes de sustentabilidade em decisões verificáveis, conformidade legal e prevenção de danos socioambientais. Esta aula organiza de maneira sistemática os instrumentos legais e técnicos de suporte à gestão, articulando-os em um fluxo decisório aplicado.",
       "generalObjective": "Identificar, classificar e articular as principais ferramentas técnicas e legais de suporte à gestão ambiental nos âmbitos público, privado e do terceiro setor, compreendendo sua aplicação integrada na prevenção e solução de problemas socioambientais.",
@@ -1859,6 +1932,13 @@
         "notes": "[11–18 min] Mostrar domínio seguro da legislação ambiental brasileira — citando inclusive CONAMA 420/09 (solos) e PNGC (zona costeira), super pertinentes à Júlia e ao IO/FURG!"
       },
       {
+        "kind": "diagram_visual",
+        "section": "FERRAMENTAL TÉCNICO-LEGAL · PNMA & ISO",
+        "title": "Licenciamento Trifásico (CONAMA 237/97) e Ciclo PDCA (ISO 14001)",
+        "caption": "Convergência entre o comando-e-controle público (LP → LI → LO + EIA/RIMA) e os sistemas voluntários de melhoria contínua (NBR ISO 14001:2015).",
+        "notes": "[18–23 min] Percorrer as fases LP, LI e LO e contrastá-las com o ciclo PDCA da ISO 14001:2015, destacando a diferença entre aspecto (causa) e impacto (efeito)."
+      },
+      {
         "kind": "bullets_kpi",
         "section": "GESTÃO PÚBLICA · SUPORTE TÉCNICO",
         "title": "Licenciamento trifásico e ferramentas técnicas do Estado",
@@ -2053,6 +2133,15 @@
     "disciplina": "Introdução à Gestão Ambiental (11242) e Educação na Gestão Ambiental (11113)",
     "pptxFilename": "Slide-Ponto-06-Gestao-Conflitos-Socioambientais.pptx",
     "docxFilename": "Plano-de-Aula-Ponto-06.docx",
+    "theme": {
+      "themeName": "Mediação & Justiça Socioambiental",
+      "primaryHex": "#241E38",
+      "secondaryHex": "#0F6B7A",
+      "secondaryDarkHex": "#0A4F5B",
+      "accentHex": "#C96A2B",
+      "illustrationUrl": "/assets/illustrations/ponto-06-conflitos-mediacao.jpg",
+      "diagramUrl": "/assets/diagrams/diagram-ponto-06.png"
+    },
     "plan": {
       "context": "A ementa de Introdução à Gestão Ambiental (11242) prevê expressamente \"processo de tomada de decisão e de resolução de conflitos\", em diálogo direto com Educação na Gestão Ambiental (11113). Longe de representarem anomalias a serem suprimidas, os conflitos socioambientais são constitutivos da disputa democrática pelo acesso, uso e significado dos bens naturais e territórios. Esta aula examina a natureza, as causas e as tipologias dos conflitos socioambientais e analisa os mecanismos de gestão, mediação e governança nas esferas pública, privada e do terceiro setor, com foco em contextos costeiros, hídricos e urbanos.",
       "generalObjective": "Compreender a natureza e as dinâmicas dos conflitos socioambientais, analisando criticamente abordagens, arenas institucionais e estratégias de gestão e mediação nos setores público, privado e no terceiro setor.",
@@ -2255,6 +2344,13 @@
         "notes": "[10–15 min] Explicar o ciclo de vida do conflito e diferenciar resolução, gestão e transformação estrutural."
       },
       {
+        "kind": "diagram_visual",
+        "section": "DIAGNÓSTICO E RESOLUÇÃO DE CONFLITOS",
+        "title": "Tipologia dos conflitos e espectro de gestão (Negociação → Judicial)",
+        "caption": "Articulação entre a tipologia de Zhouri & Laschefski (2010) e a escada de métodos de resolução, priorizando autonomia, diálogo simétrico e justiça ambiental.",
+        "notes": "[17–22 min] Mostrar como classificar conflitos (distributivos, espaciais, territoriais) e escolher o instrumento adequado — da negociação e mediação até o TAC com o Ministério Público."
+      },
+      {
         "kind": "four_cols",
         "section": "ARENAS NAS TRÊS ESFERAS",
         "title": "Mecanismos de gestão de conflitos nos três setores",
@@ -2411,6 +2507,15 @@
     "disciplina": "Introdução à Gestão Ambiental (11242) — interface com Extensão em Gestão Ambiental I–IV",
     "pptxFilename": "Slide-Ponto-07-Informacao-Cientifica-Tradicional.pptx",
     "docxFilename": "Plano-de-Aula-Ponto-07.docx",
+    "theme": {
+      "themeName": "Ecologia de Saberes & Lagoa dos Patos",
+      "primaryHex": "#102E37",
+      "secondaryHex": "#0D7A72",
+      "secondaryDarkHex": "#095B55",
+      "accentHex": "#C7933B",
+      "illustrationUrl": "/assets/illustrations/ponto-07-saberes-tradicionais.jpg",
+      "diagramUrl": "/assets/diagrams/diagram-ponto-07.png"
+    },
     "plan": {
       "context": "A ementa da disciplina Introdução à Gestão Ambiental (11242) traz como um de seus pilares \"informação científica e tradicional como base à gestão\". Na prática da gestão ambiental contemporânea — especialmente em ecossistemas complexos e dinâmicos como estuários, zonas costeiras, bacias hidrográficas e áreas rurais — decisões baseadas exclusivamente em modelos tecnocráticos frequentemente falham por ignorar dinâmicas locais, ao passo que saberes locais isolados podem não captar contaminantes invisíveis ou processos globais. Esta aula analisa os fundamentos, limites e possibilidades da informação científica e do conhecimento tradicional (TEK/LEK), defendendo o diálogo de saberes e a coprodução de conhecimento como base ética e eficaz para a tomada de decisão ambiental.",
       "generalObjective": "Analisar criticamente os fundamentos, os limites e as possibilidades da informação científica e do conhecimento tradicional, compreendendo como sua integração dialógica qualifica a tomada de decisão na gestão ambiental.",
@@ -2597,6 +2702,13 @@
           "Risco de tecnocracia e linguagem hermética que exclui comunidades afetadas."
         ],
         "notes": "[11–17 min] Analisar com equilíbrio forças (ex.: detectar contaminantes invisíveis como elementos-traço e patógenos!) e limites da ciência (ciência pós-normal)."
+      },
+      {
+        "kind": "diagram_visual",
+        "section": "EPISTEMOLOGIA & COGESTÃO COSTEIRA",
+        "title": "Ciência Pós-Normal (Funtowicz & Ravetz) e Diálogo de Saberes",
+        "caption": "Diante de altas incertezas sistêmicas e valores em disputa, a cogestão costeira exige a 'comunidade estendida de pares' unindo oceanografia e saber tradicional.",
+        "notes": "[18–23 min] Explicar o diagrama da Ciência Pós-Normal e conectá-lo diretamente à cogestão pesqueira da Lagoa dos Patos (Fórum da Lagoa dos Patos e Lei nº 13.123/2015)."
       },
       {
         "kind": "two_cols_contrast",
@@ -2790,6 +2902,15 @@
     "disciplina": "Meio Ambiente e Desenvolvimento (11244 — 30h / 2 créditos · 2º semestre)",
     "pptxFilename": "Slide-Ponto-08-Comunidades-Atividades-Impactos.pptx",
     "docxFilename": "Plano-de-Aula-Ponto-08.docx",
+    "theme": {
+      "themeName": "Sistemas Socioecológicos & Resiliência",
+      "primaryHex": "#1F2925",
+      "secondaryHex": "#176B6B",
+      "secondaryDarkHex": "#104F4F",
+      "accentHex": "#C67B35",
+      "illustrationUrl": "/assets/illustrations/ponto-08-comunidades-impactos.jpg",
+      "diagramUrl": "/assets/diagrams/diagram-ponto-08.png"
+    },
     "plan": {
       "context": "Este ponto dialoga diretamente com a abertura da ementa de Meio Ambiente e Desenvolvimento (11244): \"Inter-relações entre as atividades humanas e os impactos socioambientais. Modelos de desenvolvimento. A problemática ambiental em escalas locais, regionais, globais: causas e conexões, os princípios de sustentabilidade, e as questões relacionadas com a gestão sustentável de recursos naturais\". A aula supera a visão dicotômica \"ser humano × natureza\", analisando a sociedade e os ecossistemas como sistemas socioecológicos acoplados, investigando como diferentes modelos de desenvolvimento e atividades produtivas geram impactos socioambientais multiescalares — e como a Gestão Ambiental atua preventivamente e corretivamente sobre essas cadeias de causa e efeito.",
       "generalObjective": "Compreender as inter-relações entre comunidades, atividades humanas e impactos socioambientais em múltiplas escalas, analisando criticamente modelos de desenvolvimento e o papel estratégico da gestão ambiental na promoção da sustentabilidade e da justiça socioambiental.",
@@ -2990,6 +3111,13 @@
         "notes": "[10–15 min] Trazer dado atualizado (6 de 9 fronteiras planetárias) articulando escalas local, regional e global conforme a ementa de Meio Ambiente e Desenvolvimento."
       },
       {
+        "kind": "diagram_visual",
+        "section": "DIAGNÓSTICO INTEGRADO · FPEIR / DPSIR",
+        "title": "Modelo FPEIR (DPSIR) e Soluções Baseadas na Natureza na Zona Sul",
+        "caption": "Cadeia causal Forças Motrizes → Pressões → Estado → Impactos → Respostas aplicada ao estuário, banhados, dunas, saneamento e resiliência climática.",
+        "notes": "[18–23 min] Percorrer o fluxo FPEIR/DPSIR aplicado às inundações da Lagoa dos Patos e ao déficit de saneamento, destacando o papel protetor de banhados, dunas e manejo conservacionista do solo."
+      },
+      {
         "kind": "four_cols",
         "section": "ATIVIDADES HUMANAS E IMPACTOS",
         "title": "Grandes vetores de pressão e impactos socioambientais",
@@ -3182,6 +3310,15 @@
     "disciplina": "Meio Ambiente e Desenvolvimento (11244 — 30h / 2 créditos · 2º semestre)",
     "pptxFilename": "Slide-Ponto-09-Energia-Producao-Consumo-Impactos.pptx",
     "docxFilename": "Plano-de-Aula-Ponto-09.docx",
+    "theme": {
+      "themeName": "Transição Energética Justa",
+      "primaryHex": "#0E1F38",
+      "secondaryHex": "#027A94",
+      "secondaryDarkHex": "#025A6E",
+      "accentHex": "#D99116",
+      "illustrationUrl": "/assets/illustrations/ponto-09-energia-transicao.jpg",
+      "diagramUrl": "/assets/diagrams/diagram-ponto-09.png"
+    },
     "plan": {
       "context": "Este ponto corresponde ao eixo final da ementa da disciplina Meio Ambiente e Desenvolvimento (11244): \"Energia e relações de produção e consumo na sociedade contemporânea\". A energia é o motor físico da economia contemporânea e, simultaneamente, o principal vetor global das emissões de gases de efeito estufa (GEE). Contudo, nenhuma fonte energética — nem mesmo as renováveis — é isenta de impactos socioambientais. Esta aula analisa a relação entre matriz energética, padrões de produção e consumo, impactos socioambientais diferenciados por fonte e o papel estratégico da Gestão Ambiental para viabilizar uma transição energética justa, com destaque para o contexto do Litoral Sul do Rio Grande do Sul (energia eólica onshore/offshore, biomassa e termelétricas).",
       "generalObjective": "Analisar criticamente as relações entre produção e consumo de energia e seus impactos socioambientais, compreendendo os desafios da transição energética e o papel das ações e instrumentos de gestão ambiental para uma matriz sustentável e socialmente justa.",
@@ -3348,6 +3485,13 @@
           ]
         ],
         "notes": "[04–09 min] Provocar reflexão crítica: descarbonizar é urgente, mas renovar a matriz sem gestão ambiental e sem rever consumo apenas desloca impactos!"
+      },
+      {
+        "kind": "diagram_visual",
+        "section": "PANORAMA ENERGÉTICO BRASILEIRO · EPE / BEN",
+        "title": "Matriz Energética Total vs. Matriz Elétrica Brasileira",
+        "caption": "Enquanto a matriz elétrica alcança ~89% de fontes renováveis, a matriz energética total (~49%) ainda reflete forte dependência de combustíveis fósseis nos transportes.",
+        "notes": "[12–17 min] Explicar com dados reais (EPE/BEN) a diferença entre matriz energética e elétrica e conectar aos desafios do RS: transição justa do carvão em Candiota e eólica offshore + H2V no Porto do Rio Grande."
       },
       {
         "kind": "bullets_kpi",

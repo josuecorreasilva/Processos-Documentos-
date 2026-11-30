@@ -160,18 +160,58 @@ export const TopicListView: React.FC<TopicListViewProps> = ({ metricsByTopic, on
                 return (
                   <div
                     key={topic.id}
-                    className="group rounded-2xl bg-[#11192B] border border-slate-800/90 hover:border-teal-500/40 p-5 flex flex-col justify-between transition shadow-lg shadow-black/20"
+                    className="group rounded-2xl overflow-hidden bg-[#11192B] border border-slate-800/90 hover:border-teal-500/40 flex flex-col justify-between transition shadow-lg shadow-black/20"
                   >
-                    <div>
-                      <div className="flex items-center justify-between gap-2 mb-2.5">
-                        <span className="font-mono text-xs font-extrabold px-2 py-0.5 rounded-md bg-teal-500/15 text-teal-300 border border-teal-500/30">
+                    {/* Thematic Cover Artwork Banner */}
+                    <div
+                      className="relative h-28 overflow-hidden border-b-2"
+                      style={{
+                        backgroundColor: topic.theme.primaryHex,
+                        borderColor: topic.theme.accentHex,
+                      }}
+                    >
+                      <img
+                        src={topic.theme.illustrationUrl}
+                        alt={topic.theme.themeName}
+                        className="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500"
+                      />
+                      <div
+                        className="absolute inset-0"
+                        style={{
+                          background: `linear-gradient(180deg, ${topic.theme.primaryHex}33 0%, ${topic.theme.primaryHex}dd 100%)`,
+                        }}
+                      />
+                      <div className="absolute top-2.5 left-3 right-3 flex items-center justify-between gap-2">
+                        <span
+                          className="font-mono text-[11px] font-extrabold px-2 py-0.5 rounded-md text-white shadow-sm"
+                          style={{
+                            backgroundColor: topic.theme.secondaryHex,
+                            border: `1px solid ${topic.theme.accentHex}88`,
+                          }}
+                        >
                           PONTO {String(topic.number).padStart(2, '0')}
                         </span>
-                        <span className={`text-[10px] font-semibold px-2 py-0.5 rounded-full border ${statusBadge.cls}`}>
+                        <span className={`text-[10px] font-semibold px-2 py-0.5 rounded-full border backdrop-blur-xs ${statusBadge.cls}`}>
                           {statusBadge.txt}
                         </span>
                       </div>
+                      <div className="absolute bottom-2 left-3 right-3 flex items-center justify-between gap-2">
+                        <span
+                          className="text-[10px] font-mono uppercase tracking-wider font-bold"
+                          style={{ color: topic.theme.accentHex }}
+                        >
+                          {topic.theme.themeName}
+                        </span>
+                        <div className="flex items-center gap-1">
+                          <span className="w-2.5 h-2.5 rounded-full border border-white/30" style={{ backgroundColor: topic.theme.primaryHex }} />
+                          <span className="w-2.5 h-2.5 rounded-full border border-white/30" style={{ backgroundColor: topic.theme.secondaryHex }} />
+                          <span className="w-2.5 h-2.5 rounded-full border border-white/30" style={{ backgroundColor: topic.theme.accentHex }} />
+                        </div>
+                      </div>
+                    </div>
 
+                    <div className="p-5 flex-1 flex flex-col justify-between">
+                      <div>
                       <h3 className="text-base font-bold text-white leading-snug group-hover:text-teal-200 transition">
                         {topic.title}
                       </h3>
@@ -244,6 +284,7 @@ export const TopicListView: React.FC<TopicListViewProps> = ({ metricsByTopic, on
                         <Timer className="w-3.5 h-3.5" />
                         45m
                       </button>
+                    </div>
                     </div>
                   </div>
                 );

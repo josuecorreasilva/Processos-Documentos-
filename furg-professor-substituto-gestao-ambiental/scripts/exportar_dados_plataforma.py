@@ -17,6 +17,7 @@ sys.path.insert(0, str(SCRIPTS_DIR))
 from dados_bloco_a import DECKS_BLOCO_A
 from dados_bloco_b import DECKS_BLOCO_B
 from dados_bloco_c import DECKS_BLOCO_C
+from temas_visuais import get_theme
 
 BLOCK_META = {
     1: {"blockId": "A", "blockName": "Bloco A · Extensão & Educação Ambiental", "shortTitle": "Extensão na Formação em GA"},
@@ -158,6 +159,11 @@ def main():
         num = deck["ponto_num"]
         plan = parse_markdown_plan(md_by_num[num])
         meta = BLOCK_META[num]
+        theme = get_theme(num)
+        slides = list(deck["slides"])
+        if not any(s.get("kind") == "diagram_visual" for s in slides):
+            insert_idx = min(theme["diagram_insert_after"], len(slides) - 1)
+            slides.insert(insert_idx, theme["diagram_slide"])
         topics.append({
             "id": f"ponto-{num:02d}",
             "number": num,
@@ -168,8 +174,17 @@ def main():
             "disciplina": deck["disciplina"],
             "pptxFilename": deck["filename"],
             "docxFilename": f"Plano-de-Aula-Ponto-{num:02d}.docx",
+            "theme": {
+                "themeName": theme["theme_name"],
+                "primaryHex": theme["primary_hex"],
+                "secondaryHex": theme["secondary_hex"],
+                "secondaryDarkHex": theme["secondary_dark_hex"],
+                "accentHex": theme["accent_hex"],
+                "illustrationUrl": f"/assets/illustrations/{theme['illustration'].name}",
+                "diagramUrl": f"/assets/diagrams/{theme['diagram'].name}",
+            },
             "plan": plan,
-            "slides": deck["slides"],
+            "slides": slides,
         })
 
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)

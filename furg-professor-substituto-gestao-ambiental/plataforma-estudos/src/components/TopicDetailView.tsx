@@ -177,17 +177,32 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
   return (
     <div className="space-y-5">
       {/* Top Breadcrumb + Topic Banner */}
-      <div className="p-5 rounded-2xl bg-gradient-to-r from-[#0F2A44]/85 via-[#11192B] to-[#0E1525] border border-slate-800/90">
+      <div
+        className="p-5 rounded-2xl border border-slate-800/90 relative overflow-hidden"
+        style={{
+          background: `linear-gradient(110deg, ${topic.theme.primaryHex}dd 0%, #11192B 60%, #0E1525 100%)`,
+          borderTop: `3px solid ${topic.theme.accentHex}`,
+        }}
+      >
         <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
           <button
             onClick={() => onNavigate('topics')}
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-400 hover:text-teal-300 transition cursor-pointer"
+            className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-300 hover:text-white transition cursor-pointer"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             Voltar para os 9 Pontos
           </button>
 
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <span
+              className="text-[11px] font-mono px-2.5 py-1 rounded-full text-white font-semibold"
+              style={{
+                backgroundColor: `${topic.theme.secondaryHex}99`,
+                border: `1px solid ${topic.theme.accentHex}77`,
+              }}
+            >
+              Tema Visual: {topic.theme.themeName}
+            </span>
             <span className="text-[11px] font-mono px-2.5 py-1 rounded-full bg-slate-900/90 border border-slate-700 text-slate-300">
               {topic.blockName}
             </span>
@@ -201,14 +216,25 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
           </div>
         </div>
 
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
-          <div className="space-y-1.5 max-w-3xl">
-            <div className="text-xs font-mono font-bold text-teal-400 uppercase tracking-wider">
-              PONTO {String(topic.number).padStart(2, '0')} · {topic.disciplina}
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div className="flex items-center gap-4 max-w-3xl">
+            <img
+              src={topic.theme.illustrationUrl}
+              alt={topic.theme.themeName}
+              className="hidden sm:block w-16 h-20 rounded-xl object-cover shrink-0 border-2 shadow-lg"
+              style={{ borderColor: topic.theme.accentHex }}
+            />
+            <div className="space-y-1.5">
+              <div
+                className="text-xs font-mono font-bold uppercase tracking-wider"
+                style={{ color: topic.theme.accentHex }}
+              >
+                PONTO {String(topic.number).padStart(2, '0')} · {topic.disciplina}
+              </div>
+              <h1 className="text-xl sm:text-2xl font-extrabold text-white leading-snug">
+                {topic.title}
+              </h1>
             </div>
-            <h1 className="text-xl sm:text-2xl font-extrabold text-white leading-snug">
-              {topic.title}
-            </h1>
           </div>
 
           <div className="lg:w-64 shrink-0 bg-[#0A101D]/80 p-3 rounded-xl border border-slate-800">
