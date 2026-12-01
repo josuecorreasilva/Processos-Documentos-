@@ -1,0 +1,125 @@
+TITLE: Conflitos socioambientais
+BLURB: Aula falada do ponto seis: conceito, ciclo, três esferas, mapa de atores e o conflito do estuário.
+CHECK: conceito | Defina conflito socioambiental com Acselrad e Little, e cite a injustiça ambiental.
+CHECK: ciclo | Ordene o ciclo do conflito e diferencie resolução, gestão e transformação.
+CHECK: esferas | Dê um instrumento e um limite de cada esfera.
+CHECK: mapa | Aplique os cinco passos do mapeamento.
+CHECK: caso | Monte o conflito porto, pesca e banhado em Rio Grande.
+---
+## Abertura
+
+Ponto seis. Gestão de conflitos socioambientais no setor público, no setor privado e no terceiro setor. O objetivo geral é compreender a natureza e a dinâmica desses conflitos, e analisar abordagens, arenas e estratégias de gestão e de mediação nas três esferas.
+
+A pergunta de abertura: conflito socioambiental é um problema a esconder, ou um sinal legítimo de disputa democrática pelo território? A resposta da aula é a segunda. Esconder o conflito não é gestão. É adiar o escalonamento.
+
+Você vai precisar de quatro autores, cada um com uma função. Henri Acselrad, para a injustiça ambiental. Andréa Zhouri, para a leitura dos conflitos ambientais brasileiros e para a crítica de processos que só simulam participação. Paul Little, para a definição de conflito socioambiental a partir de modos diferentes de apropriação do território. José Silva Quintas, para a educação e a gestão dentro do processo decisório. Não os cite como uma lista. Distribua.
+
+## Conceito e tipos
+
+Primeiro bloco. O que é o conflito.
+
+A definição que você fala com calma, a partir de Acselrad, dois mil e quatro, e de Little, dois mil e um. Conflito socioambiental é a disputa entre grupos sociais com modos diferentes de apropriar, usar e significar o território. Pelo menos um desses grupos vê ameaçada a continuidade das suas formas sociais, por impactos indesejáveis das práticas de outros grupos. Não é desavença pessoal. Não é falta de educação das partes. É disputa por território e por sentido.
+
+Injustiça ambiental, em Acselrad: a distribuição desigual dos ônus e dos bônus. Poluição, alagamento e falta de saneamento de um lado. Lucro, emprego qualificado e decisão de outro. Racismo ambiental é a forma dessa injustiça quando o ônus cai, de modo desproporcional, sobre grupos racializados e periféricos. Use a expressão com precisão. Não é um adjetivo de efeito. É um conceito.
+
+As tipologias que o objetivo do ponto pede: conflitos distributivos, territoriais, espaciais e culturais ou valorativos. Distributivo: quem leva o dano e quem leva o benefício. Territorial: quem permanece no lugar. Espacial: como o uso do espaço é desenhado, inclusive pela obra e pelo zoneamento. Cultural: qual modo de vida e qual saber conta como legítimo.
+
+O conteúdo da aula também organiza quatro famílias de objeto, para você não ficar só no adjetivo. Acesso e controle de recurso natural, como água, pesca e solo. Impacto de grande empreendimento. Criação e gestão de área protegida. Conflito urbano, sanitário e climático. As duas listas se cruzam. Um conflito de porto e pesca é territorial, distributivo e cultural ao mesmo tempo.
+
+## Ciclo e abordagens
+
+Segundo bloco. O conflito tem história.
+
+O ciclo, na ordem. Latente: a tensão existe, ainda não está nomeada em arena pública. Emergente: os atores se reconhecem e o problema aparece. Manifesto: a disputa está aberta, em audiência, em protesto, em laudo. Escalonamento ou judicialização: sai da mesa e entra no processo, ou radicaliza. Negociação ou transformação: há acordo pontual, ou há mudança das causas.
+
+Três palavras que a banca confunde, e que você separa.
+
+Resolução: busca de um acordo pontual. Fecha aquele caso. Pode não mexer na causa.
+
+Gestão: administração contínua da tensão, em arena institucional. O conflito não acaba. Passa a ter regra, prazo e registro.
+
+Transformação: enfrentamento das causas estruturais e das assimetrias. É a mais difícil, e é a que não cabe num termo de acordo de uma página.
+
+Métodos. Do lado consensual: negociação direta, mediação, conciliação. Do lado adversarial: arbitragem e judicialização. Mediação não é ausência de conflito. É um método, com terceira pessoa, que não apaga a assimetria se ninguém a nomear. Informação transparente e escuta ativa são condições do método. Sem elas, a mesa é teatro.
+
+## Três esferas
+
+Terceiro bloco. Onde cada esfera trabalha o conflito, e onde falha.
+
+Gestão pública. Espaços e instrumentos: conselhos de meio ambiente, do CONAMA ao conselho estadual e ao conselho municipal. Comitês de bacia, o parlamento das águas. Conselhos gestores de unidades de conservação. Audiências públicas do licenciamento. Câmaras de mediação. Ministério Público. Termo de ajustamento de conduta.
+
+Limites do público: captura do regulador por quem ele deveria regular. Assimetria técnica na audiência, em que a comunidade não consegue ler o estudo. Baixa efetividade da fiscalização, que faz o acordo virar papel.
+
+Gestão privada. Instrumentos: licença social para operar, que não é a licença do órgão, é a aceitação social, sempre instável. Plano de relacionamento com a comunidade. Canal de escuta e ouvidoria. Avaliação prévia de risco social. Medida mitigadora e compensatória. Acordo extrajudicial.
+
+Limites do privado: visão apenas reputacional. Assimetria econômica diante da comunidade. Resistência a alterar projeto que já foi desenhado. Ouvidoria que não muda o traçado não é gestão de conflito. É relação pública.
+
+Terceiro setor. Instrumentos: assessoria técnica independente a quem foi atingido. Observatório e mapa de conflitos. O exemplo nacional é o mapa de conflitos envolvendo injustiça ambiental, da Fiocruz. Rede de apoio jurídico. Mediação facilitada. Mobilização pública.
+
+Limites: pouco recurso, e vulnerabilidade política quando a polarização está alta. A organização que assessora a comunidade não é neutra, e não precisa fingir que é. Neutra, no ponto, é a mesa de mediação quando há facilitador com mandato. A assessoria tem lado. Diga isso com clareza ética.
+
+## Cinco passos do mapa
+
+Quarto bloco. A ferramenta prática. Mapeamento em cinco passos.
+
+Passo um. Objeto e recorte territorial. Sobre o que é a disputa, e onde ela acontece no mapa.
+
+Passo dois. Atores e recursos de poder. Quem está na mesa, quem não está, e o que cada um tem: terra, laudo, voto, barco, dinheiro, tempo, norma.
+
+Passo três. Posição declarada e interesse real. O que a parte diz querer, e o que precisa para continuar existindo. Posição e interesse não são a mesma coisa.
+
+Passo quatro. Impactos e assimetrias. Quem sofre o dano, quem decide, quem fala mais alto.
+
+Passo cinco. Arenas e cenários. Onde isso pode ser tratado, e que acordo é possível sem apagar a assimetria. Também o cenário em que o acordo não é possível, e a disputa segue para outra arena.
+
+A atividade da turma é uma simulação de câmara técnica. Quatro grupos. Órgão ambiental ou comitê. Empreendedor. Comunidade pesqueira, moradores e organização de apoio. Equipe de mediação, no papel do gestor ambiental. O dossiê pode ser ampliação portuária ou drenagem em área alagável. O produto é um mapa de conflito e três cláusulas de um acordo mínimo. A rubrica olha o mapa, o uso dos instrumentos das três esferas, e a postura de escuta.
+
+## Caso do estuário
+
+Quinto bloco. Rio Grande, zona costeira e estuarina da Lagoa dos Patos.
+
+Os fios do conflito, ditos com nome. Expansão portuária, dragagem e logística industrial. Pesca artesanal. Conservação de marisma e de banhado. Vulnerabilidade urbana a alagamento e a contaminação.
+
+Os atores institucionais. Estado: IBAMA, FEPAM, Ministério Público, comitê de bacia. Empresas dos terminais. Associações de pescadores e organizações da sociedade civil.
+
+Na aula, você não escolhe um herói. Você mapeia. Qual é o objeto. Quem tem qual poder. Qual posição está declarada e qual interesse está por baixo. Qual arena cabe: audiência, comitê, termo de ajustamento, mediação. Onde a mediação seria falsa, porque a assimetria não foi nem sequer registrada.
+
+Quatro princípios éticos para o fechamento. Não esconder o conflito. Não usar educação e mediação para silenciar. Nomear a assimetria. Registrar a disputa em arena pública.
+
+## Tempo da prova
+
+Do zero aos cinco, a pergunta. Dos cinco aos catorze, conceito, injustiça, tipos e ciclo. Dos catorze aos trinta e um, as três esferas e o mapa no quadro. Dos trinta e um aos quarenta, o caso do estuário. Dos quarenta aos quarenta e cinco, os quatro princípios.
+
+## Revisão lenta
+
+Acselrad, injustiça ambiental. Zhouri, conflito e participação que não pode ser só simulada. Little, modos diferentes de apropriar o território. Quintas, educação no processo de gestão.
+
+Tipos: distributivo, territorial, espacial, cultural.
+
+Ciclo: latente, emergente, manifesto, escalonamento, negociação ou transformação.
+
+Resolução é acordo pontual. Gestão é arena contínua. Transformação mexe na causa.
+
+Público: conselho, comitê, audiência, Ministério Público, termo de ajustamento. Limite: captura e assimetria técnica.
+
+Privado: licença social para operar, ouvidoria, mitigação. Limite: reputação sem mudar o projeto.
+
+Terceiro setor: assessoria independente, mapa da Fiocruz. Limite: recurso e polarização.
+
+Cinco passos: objeto, atores e poder, posição e interesse, impacto e assimetria, arena e cenário.
+
+Caso: porto, dragagem, pesca artesanal, marisma, alagamento. Rio Grande. Lagoa dos Patos.
+
+## Fixação falada
+
+Primeira. Defina em uma frase. Disputa entre modos diferentes de usar e significar o território, com ameaça à continuidade de um grupo.
+
+Segunda. Qual a diferença entre resolução e transformação? Resolução fecha um acordo. Transformação enfrenta a causa e a assimetria.
+
+Terceira. A licença social para operar é a licença da FEPAM? Não. É a aceitação social da atividade. A licença do órgão é outra coisa. As duas podem existir uma sem a outra.
+
+Quarta. Quais são os cinco passos do mapa? Objeto. Atores e poder. Posição e interesse. Impacto e assimetria. Arena.
+
+Quinta. Por que a mediação pode ser um limite, e não só uma virtude? Porque, sem nomear a assimetria, a mesa só reproduz quem já fala mais alto.
+
+O ponto seis está fixado quando você preenche o mapa de cinco passos para o porto e a pesca sem tratar o pescador como público de uma palestra.

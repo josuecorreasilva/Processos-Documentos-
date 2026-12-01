@@ -1,0 +1,132 @@
+TITLE: Educação ambiental nos três setores
+BLURB: Aula falada do ponto dois: marcos, macrotendências, limites e possibilidades no público, no privado e no terceiro setor.
+CHECK: marcos | Cite Constituição, PNEA, decreto, ProNEA e a instrução do IBAMA.
+CHECK: tendencias | Diferencie as três macrotendências da educação ambiental.
+CHECK: publico | Diga um limite e uma possibilidade da educação ambiental na gestão pública.
+CHECK: privado | Explique o risco de greenwashing no setor privado.
+CHECK: terceiro | Diga o que o terceiro setor alcança e o que o limita.
+CHECK: caso | Aplique o ponto a um programa no estuário da Lagoa dos Patos.
+---
+## Abertura
+
+Ponto dois. Educação ambiental na gestão pública, na gestão privada e no terceiro setor. A ementa da disciplina Educação na Gestão Ambiental, código onze mil cento e treze, não trata a educação ambiental como enfeite nem como palestra de sensibilização. Trata como dimensão pedagógica e política dos processos de decisão.
+
+O objetivo geral é analisar, com crítica, a importância, os limites e as possibilidades da educação ambiental como processo pedagógico e político-institucional, integrado à gestão ambiental nas três esferas. Se a sua aula falar só de escola, ou só de licenciamento, o enunciado não foi respondido. O enunciado pede as três esferas, e em cada uma pede importância, limite e possibilidade.
+
+A pergunta que abre a aula: distribuir folheto e fazer palestra sobre coleta seletiva basta para fazer educação na gestão ambiental? A resposta é não. E você vai mostrar por quê, com marco legal, com macrotendência e com um caso do porto e da costa de Rio Grande.
+
+## Marcos e concepções
+
+Primeiro bloco. Onde a educação ambiental encontra a gestão.
+
+O artigo duzentos e vinte e cinco da Constituição, no parágrafo primeiro, inciso seis, incumbe o poder público de promover a educação ambiental em todos os níveis de ensino e a conscientização pública para a preservação do meio ambiente. Isso tira a educação ambiental do voluntarismo. Coloca como dever.
+
+A lei número nove mil setecentos e noventa e cinco, de vinte e sete de abril de mil novecentos e noventa e nove, institui a Política Nacional de Educação Ambiental, a PNEA. O decreto número quatro mil duzentos e oitenta e um, de dois mil e dois, regulamenta essa lei. O Programa Nacional de Educação Ambiental, o ProNEA, é o desdobramento programático. Não confunda os três. Lei cria a política. Decreto regulamenta. Programa organiza a ação.
+
+No licenciamento federal, a Instrução Normativa do IBAMA número dois, de vinte e sete de março de dois mil e doze, estabelece as bases técnicas dos programas de educação ambiental apresentados como medida mitigadora ou compensatória. Fixa o nome: instrução número dois, de dois mil e doze. É o texto que impede tratar o programa educativo do licenciamento como um panfleto anexado ao estudo.
+
+José Silva Quintas, com Gomes e Uema, no trabalho do IBAMA de dois mil e seis, formula a educação no processo de gestão ambiental. A sigla que o curso usa é E P G A. A ideia, dita por extenso, é educar para a participação qualificada nas decisões sobre acesso, uso e controle dos recursos ambientais. Educação ambiental, nesse sentido, não acontece depois da decisão. Acontece dentro dela.
+
+## Três macrotendências
+
+Segundo bloco. As macrotendências político-pedagógicas. Layrargues e Lima, em dois mil e catorze, organizam três. Loureiro sustenta a terceira com densidade crítica. Você precisa distinguir as três sem caricatura, e dizer o que cada uma faz dentro de um programa de gestão.
+
+A primeira é a conservacionista. O foco é a natureza a proteger, a conduta individual, o amor ao verde. Importa na sensibilização. O limite é não chegar na decisão econômica e política que produz o dano.
+
+A segunda é a pragmática. O foco é o consumo, o resíduo, a ecoeficiência, o comportamento que reduz desperdício. Cabe em empresa e em campanha pública. O limite é individualizar um problema que é de infraestrutura, de matriz produtiva e de política.
+
+A terceira é a crítica, também chamada emancipatória, na linha de Carlos Frederico Loureiro. O foco é a participação, a desigualdade, o conflito e a transformação das condições que geram o dano. É a tendência que conversa com Quintas, porque entra no processo de gestão.
+
+Na prova, não declare uma tendência vencedora e jogue as outras no lixo. Mostre que um programa real mistura traços, e que o critério de qualidade é este: o programa supera o caráter pontual e legitimador, e promove participação qualificada e controle social. Se ele só legitima uma obra já decidida, falhou, ainda que a linguagem seja bonita.
+
+## Setor público
+
+Terceiro bloco. Educação ambiental na gestão pública.
+
+Os espaços onde ela aparece, e que você deve conseguir listar: programas de educação ambiental no licenciamento. Conselhos de meio ambiente. Comitês de bacia hidrográfica. Planos de manejo de unidades de conservação. Planos municipais de saneamento básico e de resíduos sólidos.
+
+A importância: sem educação ambiental, o instrumento público vira técnica de gabinete. Com ela, o dado técnico pode ser democratizado e o controle social fica mais forte.
+
+As possibilidades, em três verbos. Fortalecer o controle social. Democratizar a informação técnica. Mediar, de forma preventiva, a assimetria entre quem é afetado e quem empreende.
+
+Os limites, em quatro nomes. Descontinuidade político-administrativa: muda o governo, morre o programa. Subfinanciamento. Tecnicismo burocrático. Redução da educação ambiental ao cumprimento formal de uma condicionante. Dizer que a condicionante foi entregue não é dizer que alguém aprendeu a participar da decisão.
+
+## Setor privado
+
+Quarto bloco. Educação ambiental na gestão privada.
+
+Os espaços: o sistema de gestão ambiental, na norma ISO catorze mil e um, no item de competência e conscientização. A capacitação de quem trabalha. Os programas de ecoeficiência. As condicionantes do licenciamento que a empresa executa. As agendas chamadas E S G. Alexandre Pedrini organiza a bibliografia de educação ambiental empresarial no Brasil, e também a de educação ambiental marinha e costeira. Use os dois livros para funções diferentes. O empresarial explica a firma. O costeiro explica Rio Grande.
+
+As possibilidades: mudar cultura organizacional, prevenir passivo, aumentar segurança operacional, mobilizar cadeia produtiva e financiar projeto no território.
+
+Os limites: instrumentalização mercadológica, o que se chama de greenwashing, maquiagem verde. Foco restrito à mudança de comportamento individual, sem questionar o modelo produtivo. Baixa autonomia crítica das equipes internas, que não podem dizer que o processo é o problema.
+
+Uma frase de prova: certificação e treinamento não são, por si, educação ambiental crítica. Viram educação ambiental quando a equipe pode questionar o processo, e não só cumprir o procedimento.
+
+## Terceiro setor
+
+Quinto bloco. Educação ambiental no terceiro setor.
+
+Quem atua: organizações não governamentais ambientalistas, institutos socioambientais, associações de pescadores, de catadores e de moradores, coletivos educadores e redes. Dois nomes regionais para não falar no abstrato: a REASul, rede de educação ambiental do Sul, e o CEA da FURG, o núcleo que a universidade reconhece nesse campo.
+
+As possibilidades: capilaridade territorial, vínculo de confiança com a comunidade, inovação de método, defesa de grupos vulnerabilizados e incidência política, o advocacy.
+
+Os limites: dependência de edital e de financiamento intermitente, inclusive de recurso privado com conflito de interesse. Fragilidade de escala. Sobrecarga institucional. Uma associação que sabe o território pode não ter equipe para estar em todos os conselhos. Reconhecer esse limite é mais maduro do que romantizar a organização comunitária.
+
+## Caso e critérios
+
+Sexto bloco. Como as três esferas se articulam sem capturar a autonomia pedagógica da educação ambiental. Governança intersetorial não é a empresa pagar a organização para falar bem da obra, nem o órgão reduzir o programa a uma lista de presença. É cada esfera entrar com o seu instrumento, e a educação ambiental guardar o direito de criticar.
+
+O caso do ponto é o conjunto de programas de educação ambiental no complexo portuário e industrial e na zona costeira de Rio Grande, no estuário da Lagoa dos Patos. Contraste dois desenhos. O primeiro é a ação meramente informativa: palestra, folheto, visita. O segundo é o programa participativo, voltado a comunidades pesqueiras e a bairros do entorno, no espírito de Pedrini para a educação marinha e costeira, e de Quintas para a educação dentro da gestão.
+
+Critérios contra o greenwashing e contra o formalismo, para a atividade da turma. O grupo classifica um programa real segundo a macrotendência predominante e propõe três ajustes para ampliar o potencial crítico e participativo. A avaliação olha o quadro diagnóstico, a fundamentação na PNEA, na instrução do IBAMA e na concepção de Quintas, e a viabilidade crítica das recomendações.
+
+## Tempo da prova
+
+Do zero aos cinco, a pergunta do folheto. Dos cinco aos catorze, Constituição, PNEA, Quintas e as três macrotendências. Dos catorze aos trinta e um, a matriz no quadro: três esferas, e em cada uma importância, limite e possibilidade. Dos trinta e um aos quarenta, o caso do porto e da costa. Dos quarenta aos quarenta e cinco, três teses.
+
+As três teses. Um: educação ambiental é processo de gestão, não apêndice. Dois: cada setor tem instrumento, limite e possibilidade próprios. Três: qualidade se mede pela participação, não pela peça gráfica.
+
+## Revisão lenta
+
+Repita a espinha.
+
+Artigo duzentos e vinte e cinco, parágrafo primeiro, inciso seis.
+
+Lei nove mil setecentos e noventa e cinco, de mil novecentos e noventa e nove. PNEA.
+
+Decreto quatro mil duzentos e oitenta e um, de dois mil e dois.
+
+ProNEA. Programa, não lei.
+
+Instrução normativa do IBAMA número dois, de dois mil e doze. Programas no licenciamento federal.
+
+Quintas. Educação no processo de gestão ambiental. Participação qualificada sobre acesso, uso e controle.
+
+Layrargues e Lima. Conservacionista. Pragmática. Crítica.
+
+Loureiro. A crítica emancipatória.
+
+Pedrini. Empresarial, e marinha e costeira.
+
+Público. Licenciamento, conselho, comitê, plano de manejo, saneamento. Limite: descontinuidade, dinheiro curto, tecnicismo, condicionante formal.
+
+Privado. ISO catorze mil e um, capacitação, ecoeficiência, condicionante, agenda E S G. Limite: greenwashing.
+
+Terceiro setor. Capilaridade e confiança. Limite: edital e escala. REASul e CEA da FURG.
+
+Caso. Estuário da Lagoa dos Patos. Programa informativo contra programa participativo com pesca e bairro.
+
+## Fixação falada
+
+Primeira pergunta. A PNEA é a lei, o decreto ou o programa? A lei nove mil setecentos e noventa e cinco. O decreto regulamenta. O ProNEA é o programa.
+
+Segunda. O que Quintas acrescenta a uma palestra de sensibilização? A educação dentro da decisão, sobre acesso, uso e controle dos recursos.
+
+Terceira. Dê um limite do setor público que não serve para o privado. A descontinuidade político-administrativa. No privado, o limite típico é o greenwashing e a baixa autonomia crítica da equipe.
+
+Quarta. Por que uma associação de pescadores não substitui o órgão ambiental? Porque o terceiro setor tem capilaridade e confiança, mas tem limite de escala, de financiamento e de competência legal. A articulação não apaga a função de cada esfera.
+
+Quinta. Qual ajuste transforma um programa de licenciamento portuário? Sair da peça informativa e entrar na participação qualificada da comunidade pesqueira e do bairro, com direito de criticar o empreendimento.
+
+Se uma dessas travou, volte ao bloco da esfera correspondente. O ponto dois está fixado quando você preenche, de memória, uma matriz de três linhas e três colunas: esfera, limite, possibilidade.
