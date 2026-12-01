@@ -31,6 +31,7 @@ export const FloatingAudioPlayer: React.FC = () => {
     currentTrack,
     isPlaying,
     isLoading,
+    errorMessage,
     currentTime,
     duration,
     playbackRate,
@@ -79,7 +80,7 @@ export const FloatingAudioPlayer: React.FC = () => {
     <>
       {/* Docked Spotify-style Mini Player (floats right above Mobile Bottom Nav, or bottom-right on Desktop) */}
       {!sheetOpen && (
-        <div className="fixed left-2 right-2 bottom-[calc(4.35rem+env(safe-area-inset-bottom))] lg:left-76 lg:right-6 lg:bottom-4 z-40">
+        <div className="fixed left-2 right-2 bottom-[calc(4.35rem+env(safe-area-inset-bottom,0px))] lg:left-76 lg:right-6 lg:bottom-4 z-50">
           <div
             className="rounded-2xl overflow-hidden shadow-2xl shadow-black/70 border backdrop-blur-xl"
             style={{
@@ -181,13 +182,24 @@ export const FloatingAudioPlayer: React.FC = () => {
                 </button>
               </div>
             </div>
+            {errorMessage && (
+              <div className="px-3 py-1.5 bg-amber-500/15 border-t border-amber-500/30 text-[11px] text-amber-200 flex items-center justify-between gap-2">
+                <span className="truncate">{errorMessage}</span>
+                <button
+                  onClick={() => setSheetOpen(true)}
+                  className="shrink-0 font-bold underline text-amber-300 cursor-pointer"
+                >
+                  Abrir player
+                </button>
+              </div>
+            )}
           </div>
         </div>
       )}
 
       {/* Fullscreen Mobile-First Expanded Player Sheet */}
       {sheetOpen && (
-        <div className="fixed inset-0 z-50 flex flex-col bg-[#080C15]/98 backdrop-blur-xl overflow-hidden pb-safe">
+        <div className="fixed inset-0 z-[60] flex flex-col bg-[#080C15]/98 backdrop-blur-xl overflow-hidden pb-safe">
           {/* Top Bar */}
           <div className="px-4 py-3 border-b border-slate-800/80 flex items-center justify-between shrink-0">
             <button
@@ -320,6 +332,18 @@ export const FloatingAudioPlayer: React.FC = () => {
                   <SkipForward className="w-5 h-5" />
                 </button>
               </div>
+
+              {errorMessage && (
+                <div className="p-3 rounded-xl bg-amber-500/15 border border-amber-500/40 text-amber-200 text-xs space-y-2">
+                  <p>{errorMessage}</p>
+                  <audio
+                    controls
+                    playsInline
+                    src={currentTrack.audioUrl}
+                    className="w-full h-9"
+                  />
+                </div>
+              )}
 
               {/* Utility Strip: Speed, Auto-play, Sleep Timer, Download MP3 */}
               <div className="grid grid-cols-4 gap-2 pt-2 border-t border-slate-800">

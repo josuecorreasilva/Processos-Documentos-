@@ -9,6 +9,7 @@ interface AudioPlayerContextValue {
   queue: AudioTrack[];
   isPlaying: boolean;
   isLoading: boolean;
+  errorMessage: string | null;
   currentTime: number;
   duration: number;
   playbackRate: number;
@@ -50,6 +51,7 @@ export const AudioPlayerProvider: React.FC<AudioPlayerProviderProps> = ({
   const [queue, setQueue] = useState<AudioTrack[]>(AUDIO_TRACKS);
   const [isPlaying, setIsPlaying] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [currentTime, setCurrentTime] = useState(0);
   const [duration, setDuration] = useState(0);
   const [playbackRate, setPlaybackRateState] = useState(1);
@@ -67,6 +69,9 @@ export const AudioPlayerProvider: React.FC<AudioPlayerProviderProps> = ({
   const sleepTimerRef = useRef(sleepTimer);
   sleepTimerRef.current = sleepTimer;
 
+  const playbackRateRef = useRef(playbackRate);
+  playbackRateRef.current = playbackRate;
+
   const queueRef = useRef(queue);
   queueRef.current = queue;
 
@@ -79,20 +84,32 @@ export const AudioPlayerProvider: React.FC<AudioPlayerProviderProps> = ({
     setCurrentTrack(track);
     setCurrentTime(0);
     setDuration(track.durationSec);
+    setErrorMessage(null);
     setIsLoading(true);
+    // Avoid redundant el.load() before el.play() to preserve synchronous user-gesture on iOS Safari
+    el.pause();
     el.src = track.audioUrl;
-    el.playbackRate = playbackRate;
-    el.load();
-    el.play()
-      .then(() => {
-        setIsPlaying(true);
-        setIsLoading(false);
-      })
-      .catch(() => {
-        setIsPlaying(false);
-        setIsLoading(false);
-      });
-  }, [playbackRate]);
+    const playPromise = el.play();
+    if (playPromise !== undefined) {
+      playPromise
+        .then(() => {
+          el.playbackRate = playbackRateRef.current;
+          setIsPlaying(true);
+          setIsLoading(false);
+          setErrorMessage(null);
+        })
+        .catch((err: unknown) => {
+          setIsPlaying(false);
+          setIsLoading(false);
+          const name = err instanceof Error ? err.name : '';
+          if (name === 'NotAllowedError') {
+            setErrorMessage('Toque em Play novamente para iniciar o áudio neste navegador.');
+          } else if (name !== 'AbortError') {
+            setErrorMessage('Não foi possível iniciar o áudio automaticamente. Tente tocar em Play.');
+          }
+        });
+    }
+  }, []);
 
   const playTrack = useCallback(
     (track: AudioTrack, customQueue?: AudioTrack[]) => {
@@ -107,7 +124,18 @@ export const AudioPlayerProvider: React.FC<AudioPlayerProviderProps> = ({
       const el = audioRef.current;
       if (currentTrackRef.current?.id === track.id && el) {
         if (el.paused) {
-          el.play().then(() => setIsPlaying(true)).catch(() => {});
+          setErrorMessage(null);
+          el.play()
+            .then(() => {
+              el.playbackRate = playbackRateRef.current;
+              setIsPlaying(true);
+              setIsLoading(false);
+            })
+            .catch(() => {
+              setIsPlaying(false);
+              setIsLoading(false);
+              setErrorMessage('Toque em Play novamente para iniciar o áudio.');
+            });
         } else {
           el.pause();
           setIsPlaying(false);
@@ -121,14 +149,30 @@ export const AudioPlayerProvider: React.FC<AudioPlayerProviderProps> = ({
 
   const togglePlay = useCallback(() => {
     const el = audioRef.current;
-    if (!el || !currentTrackRef.current) return;
+    const track = currentTrackRef.current;
+    if (!el || !track) return;
     if (el.paused) {
-      el.play().then(() => setIsPlaying(true)).catch(() => {});
+      setErrorMessage(null);
+      if (!el.src || el.error) {
+        loadAndPlay(track);
+        return;
+      }
+      el.play()
+        .then(() => {
+          el.playbackRate = playbackRateRef.current;
+          setIsPlaying(true);
+          setIsLoading(false);
+        })
+        .catch(() => {
+          setIsPlaying(false);
+          setIsLoading(false);
+          setErrorMessage('Não foi possível reproduzir o áudio. Tente novamente ou use o player abaixo.');
+        });
     } else {
       el.pause();
       setIsPlaying(false);
     }
-  }, []);
+  }, [loadAndPlay]);
 
   const seekTo = useCallback((sec: number) => {
     const el = audioRef.current;
@@ -249,11 +293,24 @@ export const AudioPlayerProvider: React.FC<AudioPlayerProviderProps> = ({
       if (el.duration && isFinite(el.duration)) {
         setDuration(el.duration);
       }
+      el.playbackRate = playbackRateRef.current;
       setIsLoading(false);
     };
 
-    const handlePlay = () => setIsPlaying(true);
+    const handlePlay = () => {
+      el.playbackRate = playbackRateRef.current;
+      setIsPlaying(true);
+      setIsLoading(false);
+      setErrorMessage(null);
+    };
     const handlePause = () => setIsPlaying(false);
+    const handleWaiting = () => setIsLoading(true);
+    const handleCanPlay = () => setIsLoading(false);
+    const handleError = () => {
+      setIsPlaying(false);
+      setIsLoading(false);
+      setErrorMessage('Erro ao carregar o arquivo de áudio. Verifique a conexão e tente novamente.');
+    };
     const handleEnded = () => {
       setIsPlaying(false);
       const track = currentTrackRef.current;
@@ -277,14 +334,22 @@ export const AudioPlayerProvider: React.FC<AudioPlayerProviderProps> = ({
     el.addEventListener('timeupdate', handleTimeUpdate);
     el.addEventListener('loadedmetadata', handleLoaded);
     el.addEventListener('play', handlePlay);
+    el.addEventListener('playing', handlePlay);
     el.addEventListener('pause', handlePause);
+    el.addEventListener('waiting', handleWaiting);
+    el.addEventListener('canplay', handleCanPlay);
+    el.addEventListener('error', handleError);
     el.addEventListener('ended', handleEnded);
 
     return () => {
       el.removeEventListener('timeupdate', handleTimeUpdate);
       el.removeEventListener('loadedmetadata', handleLoaded);
       el.removeEventListener('play', handlePlay);
+      el.removeEventListener('playing', handlePlay);
       el.removeEventListener('pause', handlePause);
+      el.removeEventListener('waiting', handleWaiting);
+      el.removeEventListener('canplay', handleCanPlay);
+      el.removeEventListener('error', handleError);
       el.removeEventListener('ended', handleEnded);
     };
   }, [loadAndPlay]);
@@ -323,6 +388,7 @@ export const AudioPlayerProvider: React.FC<AudioPlayerProviderProps> = ({
         queue,
         isPlaying,
         isLoading,
+        errorMessage,
         currentTime,
         duration,
         playbackRate,
@@ -344,7 +410,7 @@ export const AudioPlayerProvider: React.FC<AudioPlayerProviderProps> = ({
         closePlayer,
       }}
     >
-      <audio ref={audioRef} preload="metadata" playsInline className="hidden" />
+      <audio ref={audioRef} preload="metadata" playsInline className="sr-only" />
       {children}
     </AudioPlayerContext.Provider>
   );
