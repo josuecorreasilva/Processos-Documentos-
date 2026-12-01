@@ -2,6 +2,14 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { buildExportCsv, csvToRows, makeDocKey, parseCSV } from "@/lib/csv";
+import { extractPdfText } from "@/lib/pdf";
+import {
+  extractProcessNumber,
+  findMatchSnippet,
+  matchesSearchTerms,
+  normalizeSearchText,
+  tokenizeSearchQuery,
+} from "@/lib/search";
 import { sha256 } from "@/lib/sha256";
 import type {
   DocumentsGetResponse,
@@ -26,9 +34,17 @@ const MESES = [
   "Dez",
 ];
 
-type SortKey = "nome" | "data" | "status" | "metodo" | "assinante" | "sha256";
+type SortKey =
+  | "process_number"
+  | "nome"
+  | "data"
+  | "status"
+  | "metodo"
+  | "assinante"
+  | "sha256";
 
 const COLS: Array<{ key: SortKey; label: string }> = [
+  { key: "process_number", label: "Processo" },
   { key: "nome", label: "Documento" },
   { key: "data", label: "Data" },
   { key: "status", label: "Situação" },
@@ -37,7 +53,8 @@ const COLS: Array<{ key: SortKey; label: string }> = [
   { key: "sha256", label: "SHA-256" },
 ];
 
-const BATCH_LIMIT = 5000;
+const MAX_BATCH_ITEMS = 500;
+const MAX_BATCH_BYTES = 2 * 1024 * 1024; // stay safely under Vercel 4.5 MB limit
 
 interface BannerState {
   text: string;
@@ -96,9 +113,36 @@ function readArrayBuffer(file: File): Promise<ArrayBuffer> {
   return new Promise((resolve, reject) => {
     const reader = new FileReader();
     reader.onload = () => resolve(reader.result as ArrayBuffer);
-    reader.onerror = () => reject(reader.error ?? new Error("Erro ao ler arquivo"));
+    reader.onerror = () =>
+      reject(reader.error ?? new Error("Erro ao ler arquivo"));
     reader.readAsArrayBuffer(file);
   });
+}
+
+function splitIntoBatches(docs: SignedDocument[]): SignedDocument[][] {
+  const encoder = new TextEncoder();
+  const batches: SignedDocument[][] = [];
+  let current: SignedDocument[] = [];
+  let currentBytes = 32;
+
+  for (const doc of docs) {
+    const itemBytes = encoder.encode(JSON.stringify(doc)).length + 2;
+    if (
+      current.length > 0 &&
+      (current.length >= MAX_BATCH_ITEMS ||
+        currentBytes + itemBytes > MAX_BATCH_BYTES)
+    ) {
+      batches.push(current);
+      current = [];
+      currentBytes = 32;
+    }
+    current.push(doc);
+    currentBytes += itemBytes;
+  }
+  if (current.length > 0) {
+    batches.push(current);
+  }
+  return batches;
 }
 
 async function syncDocumentsToServer(
@@ -111,8 +155,8 @@ async function syncDocumentsToServer(
     documents: [],
   };
 
-  for (let i = 0; i < docs.length; i += BATCH_LIMIT) {
-    const chunk = docs.slice(i, i + BATCH_LIMIT);
+  const batches = splitIntoBatches(docs);
+  for (const chunk of batches) {
     const res = await fetch("/api/documents", {
       method: "POST",
       headers: { "content-type": "application/json" },
@@ -123,7 +167,8 @@ async function syncDocumentsToServer(
         error?: string;
       } | null;
       throw new Error(
-        errData?.error || `Falha ao salvar no banco privado (HTTP ${res.status}).`,
+        errData?.error ||
+          `Falha ao salvar no banco privado (HTTP ${res.status}).`,
       );
     }
     const payload = (await res.json()) as DocumentsPostResponse;
@@ -146,6 +191,7 @@ export function DashboardClient() {
   const [banner, setBanner] = useState<BannerState | null>(null);
 
   const [query, setQuery] = useState("");
+  const [processQuery, setProcessQuery] = useState("");
   const [filterStatus, setFilterStatus] = useState("");
   const [filterAno, setFilterAno] = useState("");
   const [filterMes, setFilterMes] = useState("");
@@ -156,10 +202,19 @@ export function DashboardClient() {
 
   const [pdfUrls, setPdfUrls] = useState<Record<string, string>>({});
   const pdfUrlsRef = useRef<Record<string, string>>({});
+  const folderInputRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
     pdfUrlsRef.current = pdfUrls;
   }, [pdfUrls]);
+
+  useEffect(() => {
+    const input = folderInputRef.current;
+    if (input) {
+      input.setAttribute("webkitdirectory", "");
+      input.setAttribute("directory", "");
+    }
+  }, []);
 
   useEffect(() => {
     return () => {
@@ -250,40 +305,64 @@ export function DashboardClient() {
       /\.pdf$/i.test(f.name),
     );
     ev.target.value = "";
-    if (!files.length) return;
+    if (!files.length) {
+      setBanner({
+        text: "Nenhum arquivo PDF encontrado na seleção.",
+        tone: "info",
+      });
+      return;
+    }
 
     setBusy(true);
     setBanner({
-      text: `Calculando SHA-256 de ${files.length} PDF(s) localmente...`,
+      text: `Calculando SHA-256 e indexando texto de ${files.length} PDF(s)...`,
       tone: "info",
     });
 
     try {
       const processed: Array<{
         nome: string;
+        relativePath: string;
         sha256: string;
         tamanho: number;
         modificado: string;
+        contentText: string;
+        processNumber: string;
       }> = [];
       const newBlobUrls: Record<string, string> = { ...pdfUrlsRef.current };
 
       for (let i = 0; i < files.length; i++) {
         const f = files[i];
+        const relPath =
+          (f as File & { webkitRelativePath?: string }).webkitRelativePath ||
+          "";
         const buf = await readArrayBuffer(f);
-        const hash = await sha256(buf);
+        const [hash, contentText] = await Promise.all([
+          sha256(buf),
+          extractPdfText(buf),
+        ]);
         if (newBlobUrls[f.name]) {
           URL.revokeObjectURL(newBlobUrls[f.name]);
         }
         newBlobUrls[f.name] = URL.createObjectURL(f);
         const modificado = new Date(f.lastModified).toISOString().slice(0, 10);
+        const processNumber = extractProcessNumber({
+          contentText,
+          nome: f.name,
+          relativePath: relPath,
+        });
+
         processed.push({
           nome: f.name,
+          relativePath: relPath,
           sha256: hash,
           tamanho: f.size,
           modificado,
+          contentText,
+          processNumber,
         });
         setBanner({
-          text: `Processado ${i + 1} de ${files.length} PDF(s)...`,
+          text: `Indexado ${i + 1} de ${files.length} PDF(s)...`,
           tone: "info",
         });
       }
@@ -300,9 +379,11 @@ export function DashboardClient() {
       let added = 0;
       let ok = 0;
       let div = 0;
+      let indexedCount = 0;
       const toSync: SignedDocument[] = [];
 
       for (const p of processed) {
+        if (p.contentText) indexedCount++;
         const existing = bySha.get(p.sha256) ?? byName.get(p.nome);
         if (existing) {
           let verificacao = existing.verificacao;
@@ -317,6 +398,18 @@ export function DashboardClient() {
             finalSha = p.sha256;
             verificacao = "Hash calculado a partir do PDF";
           }
+
+          const finalProcess =
+            p.processNumber ||
+            existing.process_number ||
+            extractProcessNumber({
+              contentText: p.contentText || existing.content_text,
+              nome: existing.nome,
+              destino: existing.destino,
+              origem: existing.origem,
+              relativePath: p.relativePath,
+            });
+
           toSync.push({
             ...existing,
             doc_key: makeDocKey(finalSha, existing.nome),
@@ -324,6 +417,8 @@ export function DashboardClient() {
             tamanho: p.tamanho,
             modificado: p.modificado,
             verificacao,
+            process_number: finalProcess,
+            content_text: p.contentText || existing.content_text,
           });
         } else {
           toSync.push({
@@ -331,7 +426,7 @@ export function DashboardClient() {
             nome: p.nome,
             data_hora: "",
             data: p.modificado,
-            origem: "",
+            origem: p.relativePath,
             destino: "",
             status: "Carregado",
             metodo: "",
@@ -341,19 +436,21 @@ export function DashboardClient() {
             tamanho: p.tamanho,
             modificado: p.modificado,
             verificacao: "Hash calculado a partir do PDF",
+            process_number: p.processNumber,
+            content_text: p.contentText,
           });
           added++;
         }
       }
 
       setBanner({
-        text: "Sincronizando metadados e hashes SHA-256 no banco privado...",
+        text: "Sincronizando metadados, processos e texto indexado no banco privado...",
         tone: "info",
       });
       const synced = await syncDocumentsToServer(toSync);
       setRows(synced.documents);
       setBanner({
-        text: `${files.length} PDF(s) processados: ${ok} conferem com o CSV, ${div} divergentes, ${added} sem registro no CSV. Metadados e hashes SHA-256 sincronizados no banco privado (PDFs ficam apenas nesta sessão).`,
+        text: `${files.length} PDF(s) processados (${indexedCount} com texto indexado para busca): ${ok} conferem com o CSV, ${div} divergentes, ${added} novos. Sincronizado no banco privado.`,
         tone: div > 0 ? "err" : "ok",
       });
     } catch (error: unknown) {
@@ -387,6 +484,7 @@ export function DashboardClient() {
       setRows([]);
       setSelectedDocKey(null);
       setQuery("");
+      setProcessQuery("");
       setFilterStatus("");
       setFilterAno("");
       setFilterMes("");
@@ -417,12 +515,15 @@ export function DashboardClient() {
     let nCopied = 0;
     let nDup = 0;
     let nErr = 0;
-    let comPdf = 0;
+    let indexedCount = 0;
+    const processSet = new Set<string>();
+
     for (const r of rows) {
       if (r.status === "Copiado" || r.status === "Simulado") nCopied++;
       if (r.status === "JaExiste") nDup++;
       if (r.status === "Erro") nErr++;
-      if (r.tamanho != null) comPdf++;
+      if (r.content_text) indexedCount++;
+      if (r.process_number) processSet.add(r.process_number);
     }
     let shaDup = 0;
     for (const count of Object.values(dupShaMap)) {
@@ -439,42 +540,59 @@ export function DashboardClient() {
       nDup,
       nErr,
       shaDup,
-      comPdf,
+      indexedCount,
+      processesCount: processSet.size,
       anos,
       meses,
       situacoes,
       metodos,
       anoTopLabel: anoTop ? `${anoTop} (${anos[anoTop]})` : "—",
-      mesesCount: Object.keys(meses).length,
     };
   }, [rows, dupShaMap]);
 
-  const statusOptions = useMemo(() => uniqueSorted(rows, (r) => r.status), [rows]);
+  const statusOptions = useMemo(
+    () => uniqueSorted(rows, (r) => r.status),
+    [rows],
+  );
   const anoOptions = useMemo(() => uniqueSorted(rows, getAno), [rows]);
-  const metodoOptions = useMemo(() => uniqueSorted(rows, (r) => r.metodo), [rows]);
+  const metodoOptions = useMemo(
+    () => uniqueSorted(rows, (r) => r.metodo),
+    [rows],
+  );
+
+  const normalizedRows = useMemo(
+    () =>
+      rows.map((r) => ({
+        doc: r,
+        procHaystack: normalizeSearchText(
+          `${r.process_number} ${r.nome} ${r.origem} ${r.destino}`,
+        ),
+        fullHaystack: normalizeSearchText(
+          `${r.process_number} ${r.nome} ${r.content_text} ${r.detalhes} ${r.assinante} ${r.sha256} ${r.origem} ${r.destino}`,
+        ),
+      })),
+    [rows],
+  );
 
   const filteredRows = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    const out = rows.filter((r) => {
-      if (filterStatus && r.status !== filterStatus) return false;
-      if (filterAno && getAno(r) !== filterAno) return false;
-      if (filterMes && (r.data || "").slice(5, 7) !== filterMes) return false;
-      if (filterMetodo && r.metodo !== filterMetodo) return false;
-      if (q) {
-        const haystack = [
-          r.nome,
-          r.sha256,
-          r.detalhes,
-          r.assinante,
-          r.origem,
-          r.destino,
-        ]
-          .join(" ")
-          .toLowerCase();
-        if (!haystack.includes(q)) return false;
-      }
-      return true;
-    });
+    const qTerms = tokenizeSearchQuery(query);
+    const procTerms = tokenizeSearchQuery(processQuery);
+
+    const out = normalizedRows
+      .filter(({ doc: r, procHaystack, fullHaystack }) => {
+        if (filterStatus && r.status !== filterStatus) return false;
+        if (filterAno && getAno(r) !== filterAno) return false;
+        if (filterMes && (r.data || "").slice(5, 7) !== filterMes) return false;
+        if (filterMetodo && r.metodo !== filterMetodo) return false;
+        if (procTerms.length > 0 && !matchesSearchTerms(procHaystack, procTerms)) {
+          return false;
+        }
+        if (qTerms.length > 0 && !matchesSearchTerms(fullHaystack, qTerms)) {
+          return false;
+        }
+        return true;
+      })
+      .map(({ doc }) => doc);
 
     return out.sort((a, b) => {
       const x = String(a[sortKey] || "").toLowerCase();
@@ -482,8 +600,9 @@ export function DashboardClient() {
       return x < y ? -sortDir : x > y ? sortDir : 0;
     });
   }, [
-    rows,
+    normalizedRows,
     query,
+    processQuery,
     filterStatus,
     filterAno,
     filterMes,
@@ -509,8 +628,18 @@ export function DashboardClient() {
     }
   };
 
+  const hasActiveFilters = Boolean(
+    query.trim() ||
+      processQuery.trim() ||
+      filterStatus ||
+      filterAno ||
+      filterMes ||
+      filterMetodo,
+  );
+
   const handleResetFilters = () => {
     setQuery("");
+    setProcessQuery("");
     setFilterStatus("");
     setFilterAno("");
     setFilterMes("");
@@ -536,10 +665,12 @@ export function DashboardClient() {
     }, 500);
   };
 
+  const activeKeyword = query.trim();
+
   return (
     <>
       <header>
-        <div>
+        <div className="brand">
           <h1>Painel de Documentos Assinados</h1>
           <small>Documentos assinados digitalmente</small>
         </div>
@@ -569,6 +700,21 @@ export function DashboardClient() {
             type="file"
             id="fPdf"
             accept=".pdf,application/pdf"
+            multiple
+            disabled={busy || Boolean(authError)}
+            onChange={handlePdfUpload}
+          />
+          <label
+            className="btn sec"
+            htmlFor="fPdfDir"
+            aria-disabled={busy || Boolean(authError)}
+          >
+            Pasta de PDFs
+          </label>
+          <input
+            ref={folderInputRef}
+            type="file"
+            id="fPdfDir"
             multiple
             disabled={busy || Boolean(authError)}
             onChange={handlePdfUpload}
@@ -610,48 +756,76 @@ export function DashboardClient() {
         )}
 
         {loading ? (
-          <div className="card">
+          <div className="card empty-card">
             <h2>Carregando documentos salvos...</h2>
             <p className="muted">
               Consultando seu banco de dados privado de documentos assinados.
             </p>
           </div>
         ) : authError ? (
-          <div className="card">
+          <div className="card empty-card">
             <h2>Autenticação necessária</h2>
             <p>{authError}</p>
           </div>
         ) : rows.length === 0 ? (
-          <div className="card">
+          <div className="card empty-card">
             <h2>Nenhum dado carregado</h2>
             <p>
               Use <b>Carregar CSV</b> para abrir o{" "}
-              <code>relatorio_varredura.csv</code> gerado pelo script e/ou{" "}
-              <b>Carregar PDFs</b> para selecionar os arquivos da pasta{" "}
-              <i>Documentos Assinados</i> (dá para selecionar todos de uma vez).
+              <code>relatorio_varredura.csv</code> e/ou{" "}
+              <b>Carregar PDFs</b> / <b>Pasta de PDFs</b> para selecionar os
+              arquivos da pasta <i>Documentos Assinados</i>.
+            </p>
+            <p className="muted">
+              Ao selecionar os PDFs (ou a pasta inteira) uma única vez, o painel
+              extrai localmente o número do processo e o texto interno de cada
+              documento para permitir buscas por itens ou materiais (como{" "}
+              <code>computador</code>) de qualquer computador ou celular.
             </p>
             <p className="muted" style={{ marginBottom: 0 }}>
-              Apenas os <b>metadados e hashes SHA-256</b> dos documentos
-              assinados são salvos no seu <b>banco de dados privado</b>,
-              sincronizados automaticamente entre computador e celular. Os
-              arquivos PDF não são enviados ao servidor — a verificação local e
-              a pré-visualização ficam disponíveis apenas na sessão em que os
-              PDFs forem selecionados.
+              Apenas os <b>metadados, identificação do processo, texto indexado e hashes SHA-256</b>{" "}
+              são salvos no seu banco privado. Os arquivos PDF permanecem no seu
+              dispositivo — a pré-visualização fica disponível na sessão em que
+              forem selecionados.
             </p>
           </div>
         ) : (
           <div>
             <p className="sync-note noprint">
-              Sincronizado no seu banco de dados privado (acessível no
-              computador e no celular): apenas metadados e hashes SHA-256 são
-              armazenados; pré-visualizações de PDF permanecem locais nesta
+              Banco privado sincronizado entre computador e celular · Apenas
+              documentos assinados · Pré-visualizações de PDF ficam locais nesta
               sessão.
             </p>
+
+            {stats.indexedCount < rows.length && (
+              <div className="hint-bar noprint">
+                <span>
+                  {stats.indexedCount === 0
+                    ? "Dica: selecione a pasta de PDFs uma vez para indexar o conteúdo completo e pesquisar itens ou materiais (como \"computador\") em qualquer dispositivo."
+                    : `${stats.indexedCount} de ${rows.length} documentos com texto indexado. Selecione os demais PDFs/pasta para incluir todo o acervo na busca por itens.`}
+                </span>
+                <label
+                  className="btn sec"
+                  htmlFor="fPdfDir"
+                  style={{ padding: "4px 10px", fontSize: 12 }}
+                >
+                  Indexar pasta de PDFs
+                </label>
+              </div>
+            )}
 
             <section className="kpis">
               <div className="kpi">
                 <b>{rows.length}</b>
-                <span>Total de documentos</span>
+                <span>Documentos assinados</span>
+              </div>
+              <div className="kpi">
+                <b>{stats.processesCount}</b>
+                <span>Processos identificados</span>
+              </div>
+              <div className="kpi">
+                <b>{stats.indexedCount}</b>
+                <span>Indexados p/ busca</span>
               </div>
               <div className="kpi ok">
                 <b>{stats.nCopied}</b>
@@ -659,7 +833,7 @@ export function DashboardClient() {
               </div>
               <div className="kpi warn">
                 <b>{stats.nDup}</b>
-                <span>Duplicados (já existiam)</span>
+                <span>Duplicados</span>
               </div>
               <div className="kpi warn">
                 <b>{stats.shaDup}</b>
@@ -670,67 +844,59 @@ export function DashboardClient() {
                 <span>Erros</span>
               </div>
               <div className="kpi">
-                <b>{stats.comPdf}</b>
-                <span>PDFs carregados</span>
-              </div>
-              <div className="kpi">
                 <b>{stats.anoTopLabel}</b>
                 <span>Ano mais frequente</span>
-              </div>
-              <div className="kpi">
-                <b>{stats.mesesCount}</b>
-                <span>Meses com documentos</span>
-              </div>
-            </section>
-
-            <section className="charts">
-              <div className="card">
-                <h2>Documentos por ano</h2>
-                <BarChart
-                  data={stats.anos}
-                  color="#1f6feb"
-                  ariaLabel="Gráfico de documentos por ano"
-                />
-              </div>
-              <div className="card">
-                <h2>Documentos por mês</h2>
-                <BarChart
-                  data={stats.meses}
-                  color="#2e9e5b"
-                  formatMonth
-                  ariaLabel="Gráfico de documentos por mês"
-                />
-              </div>
-              <div className="card">
-                <h2>Situação</h2>
-                <PieChart
-                  data={stats.situacoes}
-                  ariaLabel="Gráfico de situação dos documentos"
-                />
-              </div>
-              <div className="card">
-                <h2>Método de detecção</h2>
-                <PieChart
-                  data={stats.metodos}
-                  ariaLabel="Gráfico de método de detecção"
-                />
               </div>
             </section>
 
             <section className="card">
-              <h2>
-                Documentos{" "}
-                <span className="muted">
-                  ({filteredRows.length} de {rows.length})
-                </span>
-              </h2>
-              <div className="bar noprint" style={{ marginBottom: 10 }}>
-                <input
-                  type="search"
-                  placeholder="Buscar por nome, hash, detalhes..."
-                  value={query}
-                  onChange={(e) => setQuery(e.target.value)}
-                />
+              <div className="card-head">
+                <h2>
+                  Documentos{" "}
+                  <span className="muted" style={{ fontWeight: 400 }}>
+                    ({filteredRows.length} de {rows.length})
+                  </span>
+                </h2>
+                {hasActiveFilters && (
+                  <button
+                    type="button"
+                    className="sec noprint"
+                    style={{ padding: "4px 10px", fontSize: 12 }}
+                    onClick={handleResetFilters}
+                  >
+                    Limpar filtros
+                  </button>
+                )}
+              </div>
+
+              <div className="search-grid noprint">
+                <div className="field">
+                  <label htmlFor="qKeyword">
+                    Pesquisar palavra-chave, item ou material
+                  </label>
+                  <input
+                    id="qKeyword"
+                    type="search"
+                    placeholder="Ex.: computador, impressora, oxigênio, nome ou hash..."
+                    value={query}
+                    onChange={(e) => setQuery(e.target.value)}
+                  />
+                </div>
+                <div className="field">
+                  <label htmlFor="qProcess">
+                    Pesquisar identificação do processo
+                  </label>
+                  <input
+                    id="qProcess"
+                    type="search"
+                    placeholder="Nº do processo / SEI (ex.: 25000.123456/2026-12)"
+                    value={processQuery}
+                    onChange={(e) => setProcessQuery(e.target.value)}
+                  />
+                </div>
+              </div>
+
+              <div className="filters-row noprint">
                 <select
                   aria-label="Filtrar por situação"
                   value={filterStatus}
@@ -782,13 +948,6 @@ export function DashboardClient() {
                     </option>
                   ))}
                 </select>
-                <button
-                  type="button"
-                  className="sec filter-reset"
-                  onClick={handleResetFilters}
-                >
-                  Limpar filtros
-                </button>
               </div>
 
               <div className="tw">
@@ -806,33 +965,104 @@ export function DashboardClient() {
                   <tbody>
                     {filteredRows.length === 0 ? (
                       <tr>
-                        <td colSpan={6} className="muted">
-                          Nenhum documento com esses filtros.
+                        <td colSpan={7} className="muted">
+                          Nenhum documento encontrado com esses critérios.
                         </td>
                       </tr>
                     ) : (
-                      filteredRows.map((r) => (
-                        <tr
-                          key={r.doc_key}
-                          onClick={() => setSelectedDocKey(r.doc_key)}
-                        >
-                          <td>{r.nome}</td>
-                          <td>{r.data || "—"}</td>
-                          <td>
-                            <span className={statusTagClass(r.status)}>
-                              {r.status}
-                            </span>
-                          </td>
-                          <td>{r.metodo || "—"}</td>
-                          <td>{r.assinante || "—"}</td>
-                          <td className="mono">
-                            {r.sha256 ? `${r.sha256.slice(0, 12)}…` : ""}
-                          </td>
-                        </tr>
-                      ))
+                      filteredRows.map((r) => {
+                        const snippet = activeKeyword
+                          ? findMatchSnippet(r.content_text, activeKeyword, 75) ||
+                            findMatchSnippet(r.detalhes, activeKeyword, 75) ||
+                            findMatchSnippet(r.origem, activeKeyword, 75)
+                          : null;
+
+                        return (
+                          <tr
+                            key={r.doc_key}
+                            onClick={() => setSelectedDocKey(r.doc_key)}
+                          >
+                            <td>
+                              {r.process_number ? (
+                                <span className="proc-badge">
+                                  {r.process_number}
+                                </span>
+                              ) : (
+                                <span className="muted">—</span>
+                              )}
+                            </td>
+                            <td>
+                              <div className="doc-title">{r.nome}</div>
+                              {r.content_text && (
+                                <div className="doc-meta">
+                                  <span className="indexed-pill">
+                                    Texto indexado
+                                  </span>
+                                </div>
+                              )}
+                              {snippet && (
+                                <span className="snippet">
+                                  {snippet.prefixEllipsis ? "…" : ""}
+                                  {snippet.before}
+                                  <mark>{snippet.match}</mark>
+                                  {snippet.after}
+                                  {snippet.suffixEllipsis ? "…" : ""}
+                                </span>
+                              )}
+                            </td>
+                            <td style={{ whiteSpace: "nowrap" }}>
+                              {r.data || "—"}
+                            </td>
+                            <td>
+                              <span className={statusTagClass(r.status)}>
+                                {r.status}
+                              </span>
+                            </td>
+                            <td>{r.metodo || "—"}</td>
+                            <td>{r.assinante || "—"}</td>
+                            <td className="mono">
+                              {r.sha256 ? `${r.sha256.slice(0, 12)}…` : ""}
+                            </td>
+                          </tr>
+                        );
+                      })
                     )}
                   </tbody>
                 </table>
+              </div>
+            </section>
+
+            <section className="charts">
+              <div className="card">
+                <h2>Documentos por ano</h2>
+                <BarChart
+                  data={stats.anos}
+                  color="#3b82f6"
+                  ariaLabel="Gráfico de documentos por ano"
+                />
+              </div>
+              <div className="card">
+                <h2>Documentos por mês</h2>
+                <BarChart
+                  data={stats.meses}
+                  color="#10b981"
+                  formatMonth
+                  ariaLabel="Gráfico de documentos por mês"
+                />
+              </div>
+              <div className="card">
+                <h2>Situação</h2>
+                <PieChart
+                  data={stats.situacoes}
+                  ariaLabel="Gráfico de situação dos documentos"
+                />
+              </div>
+              <div className="card">
+                <h2>Método de detecção</h2>
+                <PieChart
+                  data={stats.metodos}
+                  ariaLabel="Gráfico de método de detecção"
+                />
               </div>
             </section>
           </div>
@@ -841,8 +1071,11 @@ export function DashboardClient() {
 
       <DocumentModal
         doc={selectedDoc}
-        duplicateCount={selectedDoc?.sha256 ? dupShaMap[selectedDoc.sha256] ?? 0 : 0}
+        duplicateCount={
+          selectedDoc?.sha256 ? dupShaMap[selectedDoc.sha256] ?? 0 : 0
+        }
         pdfBlobUrl={selectedDoc ? safeBlobUrl(pdfUrls[selectedDoc.nome]) : ""}
+        activeQuery={activeKeyword}
         onClose={() => setSelectedDocKey(null)}
       />
     </>

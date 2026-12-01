@@ -13,6 +13,8 @@ export interface SignedDocument {
   tamanho: number | null;
   modificado: string;
   verificacao: string;
+  process_number: string;
+  content_text: string;
   updated_at?: string;
 }
 
@@ -32,6 +34,10 @@ export interface SignedDocumentPayload {
   tamanho?: number | null;
   modificado?: string;
   verificacao?: string;
+  process_number?: string;
+  processNumber?: string;
+  content_text?: string;
+  contentText?: string;
 }
 
 export interface DocumentsGetResponse {

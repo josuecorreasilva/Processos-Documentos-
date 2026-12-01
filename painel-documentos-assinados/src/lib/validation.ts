@@ -1,8 +1,10 @@
 import { IGNORED_STATUSES, makeDocKey } from "./csv";
+import { extractProcessNumber } from "./search";
 
 export const MAX_ITEMS_PER_REQUEST = 5000;
 export const MAX_TOTAL_PER_OWNER = 20000;
 export const MAX_BODY_BYTES = 10 * 1024 * 1024; // 10 MB
+export const MAX_CONTENT_TEXT_CHARS = 40000;
 
 export interface SanitizedDocumentRow {
   doc_key: string;
@@ -18,11 +20,23 @@ export interface SanitizedDocumentRow {
   tamanho: number | null;
   modificado: string;
   verificacao: string;
+  process_number: string;
+  content_text: string;
 }
 
 function cleanString(value: unknown, maxLen: number): string {
   if (typeof value !== "string") return "";
   return value.replace(/\0/g, "").trim().slice(0, maxLen);
+}
+
+function cleanContentText(value: unknown): string {
+  if (typeof value !== "string") return "";
+  return value
+    .replace(/\0/g, "")
+    .replace(/[ \t\r\f\v]+/g, " ")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim()
+    .slice(0, MAX_CONTENT_TEXT_CHARS);
 }
 
 function cleanTamanho(value: unknown): number | null {
@@ -102,12 +116,38 @@ export function validateDocumentsInput(body: unknown): ValidationResult {
             : "";
     const data_hora = cleanString(dataHoraRaw, 64);
 
+    const origem = cleanString(obj.origem, 2000);
+    const destino = cleanString(obj.destino, 2000);
+
+    const contentRaw =
+      typeof obj.content_text === "string"
+        ? obj.content_text
+        : typeof obj.contentText === "string"
+          ? obj.contentText
+          : "";
+    const content_text = cleanContentText(contentRaw);
+
+    const processRaw =
+      typeof obj.process_number === "string"
+        ? obj.process_number
+        : typeof obj.processNumber === "string"
+          ? obj.processNumber
+          : "";
+    const process_number =
+      cleanString(processRaw, 120) ||
+      extractProcessNumber({
+        contentText: content_text,
+        nome,
+        destino,
+        origem,
+      });
+
     const doc_key = makeDocKey(sha256, nome).slice(0, 650);
     deduped.set(doc_key, {
       doc_key,
       nome,
-      origem: cleanString(obj.origem, 2000),
-      destino: cleanString(obj.destino, 2000),
+      origem,
+      destino,
       data_hora,
       status,
       metodo: cleanString(obj.metodo, 200),
@@ -117,6 +157,8 @@ export function validateDocumentsInput(body: unknown): ValidationResult {
       tamanho: cleanTamanho(obj.tamanho),
       modificado: cleanString(obj.modificado, 64),
       verificacao: cleanString(obj.verificacao, 500),
+      process_number,
+      content_text,
     });
   }
 

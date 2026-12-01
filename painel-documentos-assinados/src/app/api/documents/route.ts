@@ -1,6 +1,12 @@
 import { requireIdentity } from "../../../../cursor/identity";
 import { deriveData } from "@/lib/csv";
 import { sql, withTransaction } from "@/lib/db";
+import {
+  extractProcessNumber,
+  matchesSearchTerms,
+  normalizeSearchText,
+  tokenizeSearchQuery,
+} from "@/lib/search";
 import type { SignedDocument } from "@/lib/types";
 import {
   MAX_BODY_BYTES,
@@ -28,12 +34,24 @@ interface DbRow {
   tamanho: string | number | null;
   modificado: string;
   verificacao: string;
+  process_number: string;
+  content_text: string;
   updated_at: Date | string;
 }
 
 function mapDbRow(row: DbRow): SignedDocument {
   const dataHora = row.data_hora ?? "";
   const modificado = row.modificado ?? "";
+  const contentText = row.content_text ?? "";
+  const processNumber =
+    row.process_number ||
+    extractProcessNumber({
+      contentText,
+      nome: row.nome,
+      destino: row.destino,
+      origem: row.origem,
+    });
+
   return {
     doc_key: row.doc_key,
     nome: row.nome,
@@ -49,6 +67,8 @@ function mapDbRow(row: DbRow): SignedDocument {
     tamanho: row.tamanho == null ? null : Number(row.tamanho),
     modificado,
     verificacao: row.verificacao ?? "",
+    process_number: processNumber,
+    content_text: contentText,
     updated_at:
       row.updated_at instanceof Date
         ? row.updated_at.toISOString()
@@ -110,7 +130,7 @@ const SELECT_BY_OWNER = `
   select
     doc_key, nome, origem, destino, data_hora, status,
     metodo, assinante, sha256, detalhes, tamanho, modificado,
-    verificacao, updated_at
+    verificacao, process_number, content_text, updated_at
   from signed_documents
   where owner_sub = $1
   order by data_hora desc, nome asc
@@ -119,10 +139,12 @@ const SELECT_BY_OWNER = `
 const UPSERT_DOCUMENT = `
   insert into signed_documents (
     owner_sub, doc_key, nome, origem, destino, data_hora, status,
-    metodo, assinante, sha256, detalhes, tamanho, modificado, verificacao, updated_at
+    metodo, assinante, sha256, detalhes, tamanho, modificado, verificacao,
+    process_number, content_text, updated_at
   ) values (
     $1, $2, $3, $4, $5, $6, $7,
-    $8, $9, $10, $11, $12, $13, $14, now()
+    $8, $9, $10, $11, $12, $13, $14,
+    $15, $16, now()
   )
   on conflict (owner_sub, doc_key) do update set
     nome = excluded.nome,
@@ -147,6 +169,8 @@ const UPSERT_DOCUMENT = `
     tamanho = coalesce(excluded.tamanho, signed_documents.tamanho),
     modificado = case when excluded.modificado <> '' then excluded.modificado else signed_documents.modificado end,
     verificacao = case when excluded.verificacao <> '' then excluded.verificacao else signed_documents.verificacao end,
+    process_number = case when excluded.process_number <> '' then excluded.process_number else signed_documents.process_number end,
+    content_text = case when excluded.content_text <> '' then excluded.content_text else signed_documents.content_text end,
     updated_at = now()
 `;
 
@@ -156,10 +180,35 @@ export async function GET(request: Request): Promise<Response> {
 
   const owner = ownerScope(identity);
   const rows = await sql<DbRow>(SELECT_BY_OWNER, [owner]);
-  return Response.json(
-    { documents: rows.map(mapDbRow) },
-    { headers: NO_STORE_HEADERS },
-  );
+  let documents = rows.map(mapDbRow);
+
+  const url = new URL(request.url);
+  const qParam = (url.searchParams.get("q") ?? "").trim().slice(0, 200);
+  const procParam = (url.searchParams.get("processo") ?? "").trim().slice(0, 120);
+
+  if (procParam) {
+    const procTerms = tokenizeSearchQuery(procParam);
+    documents = documents.filter((d) =>
+      matchesSearchTerms(
+        normalizeSearchText(`${d.process_number} ${d.nome} ${d.origem} ${d.destino}`),
+        procTerms,
+      ),
+    );
+  }
+
+  if (qParam) {
+    const qTerms = tokenizeSearchQuery(qParam);
+    documents = documents.filter((d) =>
+      matchesSearchTerms(
+        normalizeSearchText(
+          `${d.process_number} ${d.nome} ${d.content_text} ${d.detalhes} ${d.assinante} ${d.sha256} ${d.origem} ${d.destino}`,
+        ),
+        qTerms,
+      ),
+    );
+  }
+
+  return Response.json({ documents }, { headers: NO_STORE_HEADERS });
 }
 
 export async function POST(request: Request): Promise<Response> {
@@ -262,6 +311,8 @@ export async function POST(request: Request): Promise<Response> {
             r.tamanho,
             r.modificado,
             r.verificacao,
+            r.process_number,
+            r.content_text,
           ]);
         }
       }

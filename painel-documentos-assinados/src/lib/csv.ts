@@ -1,3 +1,4 @@
+import { extractProcessNumber } from "./search";
 import type { SignedDocument } from "./types";
 
 export const IGNORED_STATUSES = new Set(["NaoAssinado", "AssinadoOutro"]);
@@ -98,6 +99,7 @@ export function csvToRows(table: string[][]): SignedDocument[] {
     "assinanteencontrado",
     "sha256",
     "detalhes",
+    "processo",
   ]) {
     ix[key] = headers.indexOf(key);
   }
@@ -129,6 +131,15 @@ export function csvToRows(table: string[][]): SignedDocument[] {
 
     const dataHora = get(r, ix.datahora).trim();
     const sha256 = get(r, ix.sha256).trim().toLowerCase();
+    const explicitProc = get(r, ix.processo).trim();
+    const processNumber =
+      explicitProc ||
+      extractProcessNumber({
+        nome,
+        destino: dest,
+        origem: orig,
+      });
+
     res.push({
       doc_key: makeDocKey(sha256, nome),
       nome,
@@ -144,6 +155,8 @@ export function csvToRows(table: string[][]): SignedDocument[] {
       tamanho: null,
       modificado: "",
       verificacao: "",
+      process_number: processNumber,
+      content_text: "",
     });
   }
   return res;
@@ -156,6 +169,7 @@ function escapeCsvCell(value: string | null | undefined): string {
 
 export function buildExportCsv(rows: SignedDocument[]): string {
   const head = [
+    "Processo",
     "Documento",
     "Data",
     "Situacao",
@@ -170,6 +184,7 @@ export function buildExportCsv(rows: SignedDocument[]): string {
     head.join(";"),
     ...rows.map((r) =>
       [
+        r.process_number,
         r.nome,
         r.data,
         r.status,

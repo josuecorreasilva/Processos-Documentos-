@@ -16,13 +16,13 @@ const MESES = [
 ];
 
 const PALETTE = [
-  "#2e9e5b",
-  "#d98e04",
-  "#d1343b",
-  "#1f6feb",
-  "#8957e5",
-  "#6b7785",
-  "#0e9fb3",
+  "#10b981",
+  "#f59e0b",
+  "#f87171",
+  "#3b82f6",
+  "#a78bfa",
+  "#06b6d4",
+  "#64748b",
 ];
 
 interface BarChartProps {
@@ -55,7 +55,7 @@ export function BarChart({
           y1={height - 50}
           x2={width - 5}
           y2={height - 50}
-          stroke="#999"
+          stroke="#2d3a4b"
         />
         {keys.map((k, i) => {
           const val = data[k];
@@ -74,10 +74,10 @@ export function BarChart({
 
           return (
             <g key={k}>
-              <rect x={x} y={y} width={26} height={barH} fill={color} rx={2}>
+              <rect x={x} y={y} width={26} height={barH} fill={color} rx={3}>
                 <title>{`${k}: ${val}`}</title>
               </rect>
-              <text x={x + 13} y={y - 4} textAnchor="middle">
+              <text x={x + 13} y={y - 5} textAnchor="middle" fill="#cbd5e1">
                 {val}
               </text>
               <text
@@ -108,7 +108,7 @@ export function PieChart({ data, ariaLabel }: PieChartProps) {
 
   const cx = 90;
   const cy = 90;
-  const radius = 80;
+  const radius = 76;
   const height = Math.max(180, 24 + keys.length * 22);
 
   let angle = -Math.PI / 2;
@@ -158,8 +158,15 @@ export function PieChart({ data, ariaLabel }: PieChartProps) {
                 <title>{`${s.key}: ${s.val}`}</title>
               </path>
             )}
-            <rect x={188} y={15 + s.index * 22} width={12} height={12} fill={s.col} />
-            <text x={206} y={26 + s.index * 22}>
+            <rect
+              x={186}
+              y={15 + s.index * 22}
+              width={11}
+              height={11}
+              rx={2}
+              fill={s.col}
+            />
+            <text x={204} y={25 + s.index * 22}>
               <title>{`${s.key} (${s.val}, ${s.pct}%)`}</title>
               {`${s.shortLabel} (${s.val}, ${s.pct}%)`}
             </text>
