@@ -11,6 +11,7 @@ import type { SignedDocument } from "@/lib/types";
 import {
   MAX_BODY_BYTES,
   MAX_TOTAL_PER_OWNER,
+  type SanitizedDocumentRow,
   validateDocumentsInput,
 } from "@/lib/validation";
 
@@ -19,6 +20,8 @@ export const dynamic = "force-dynamic";
 const NO_STORE_HEADERS = {
   "cache-control": "private, no-store",
 };
+
+const SQL_UPSERT_CHUNK_SIZE = 150;
 
 interface DbRow {
   doc_key: string;
@@ -95,34 +98,98 @@ async function requirePerson(request: Request) {
   return identity;
 }
 
+function collectCandidateHosts(request: Request): Set<string> {
+  const hosts = new Set<string>();
+  const addHostHeader = (raw: string | null) => {
+    if (!raw) return;
+    for (const part of raw.split(",")) {
+      const h = part.trim().toLowerCase();
+      if (h) hosts.add(h);
+    }
+  };
+
+  addHostHeader(request.headers.get("x-forwarded-host"));
+  addHostHeader(request.headers.get("x-original-host"));
+  addHostHeader(request.headers.get("host"));
+
+  const forwarded = request.headers.get("forwarded");
+  if (forwarded) {
+    for (const match of forwarded.matchAll(/\bhost=([^;,\s]+)/gi)) {
+      const h = match[1].replace(/^"|"$/g, "").trim().toLowerCase();
+      if (h) hosts.add(h);
+    }
+  }
+
+  try {
+    const reqHost = new URL(request.url).host.toLowerCase();
+    if (reqHost) hosts.add(reqHost);
+  } catch {
+    // ignore malformed url
+  }
+
+  return hosts;
+}
+
 function checkSameOrigin(request: Request): Response | null {
-  const secFetchSite = request.headers.get("sec-fetch-site");
-  if (secFetchSite === "cross-site") {
+  const secFetchSite = request.headers
+    .get("sec-fetch-site")
+    ?.trim()
+    .toLowerCase();
+  if (secFetchSite === "cross-site" || secFetchSite === "same-site") {
     return Response.json(
       { error: "forbidden" },
       { status: 403, headers: NO_STORE_HEADERS },
     );
   }
-  const origin = request.headers.get("origin");
-  if (origin) {
-    const rawHost =
-      request.headers.get("x-forwarded-host") || request.headers.get("host");
-    const expectedHost = rawHost?.split(",")[0]?.trim().toLowerCase();
-    try {
-      const originHost = new URL(origin).host.toLowerCase();
-      if (!expectedHost || originHost !== expectedHost) {
-        return Response.json(
-          { error: "forbidden" },
-          { status: 403, headers: NO_STORE_HEADERS },
-        );
-      }
-    } catch {
+
+  const origin = request.headers.get("origin")?.trim();
+  if (!origin) {
+    return null;
+  }
+
+  if (origin.toLowerCase() === "null") {
+    return Response.json(
+      { error: "forbidden" },
+      { status: 403, headers: NO_STORE_HEADERS },
+    );
+  }
+
+  let parsedOrigin: URL;
+  try {
+    parsedOrigin = new URL(origin);
+    if (
+      parsedOrigin.protocol !== "https:" &&
+      parsedOrigin.protocol !== "http:"
+    ) {
       return Response.json(
         { error: "forbidden" },
         { status: 403, headers: NO_STORE_HEADERS },
       );
     }
+  } catch {
+    return Response.json(
+      { error: "forbidden" },
+      { status: 403, headers: NO_STORE_HEADERS },
+    );
   }
+
+  // Modern browsers enforce Sec-Fetch-Site (forbidden header, cannot be forged by JS).
+  // Behind a reverse proxy (e.g. *.apps.grok.bot -> *.vercel.app), Host and
+  // X-Forwarded-Host may reflect the internal deployment host while the browser
+  // still guarantees Sec-Fetch-Site: same-origin.
+  if (secFetchSite === "same-origin") {
+    return null;
+  }
+
+  const originHost = parsedOrigin.host.toLowerCase();
+  const candidateHosts = collectCandidateHosts(request);
+  if (!candidateHosts.has(originHost)) {
+    return Response.json(
+      { error: "forbidden" },
+      { status: 403, headers: NO_STORE_HEADERS },
+    );
+  }
+
   return null;
 }
 
@@ -136,43 +203,78 @@ const SELECT_BY_OWNER = `
   order by data_hora desc, nome asc
 `;
 
-const UPSERT_DOCUMENT = `
-  insert into signed_documents (
-    owner_sub, doc_key, nome, origem, destino, data_hora, status,
-    metodo, assinante, sha256, detalhes, tamanho, modificado, verificacao,
-    process_number, content_text, updated_at
-  ) values (
-    $1, $2, $3, $4, $5, $6, $7,
-    $8, $9, $10, $11, $12, $13, $14,
-    $15, $16, now()
-  )
-  on conflict (owner_sub, doc_key) do update set
-    nome = excluded.nome,
-    origem = case when excluded.origem <> '' then excluded.origem else signed_documents.origem end,
-    destino = case when excluded.destino <> '' then excluded.destino else signed_documents.destino end,
-    data_hora = case when excluded.data_hora <> '' then excluded.data_hora else signed_documents.data_hora end,
-    status = case
-      when excluded.status = 'Carregado' and signed_documents.status <> '' and signed_documents.status <> 'Carregado'
-        then signed_documents.status
-      else excluded.status
-    end,
-    metodo = case when excluded.metodo <> '' then excluded.metodo else signed_documents.metodo end,
-    assinante = case when excluded.assinante <> '' then excluded.assinante else signed_documents.assinante end,
-    sha256 = case when excluded.sha256 <> '' then excluded.sha256 else signed_documents.sha256 end,
-    detalhes = case
-      when excluded.detalhes <> '' and excluded.detalhes <> 'PDF carregado sem registro no CSV.'
-        then excluded.detalhes
-      when signed_documents.detalhes <> ''
-        then signed_documents.detalhes
-      else excluded.detalhes
-    end,
-    tamanho = coalesce(excluded.tamanho, signed_documents.tamanho),
-    modificado = case when excluded.modificado <> '' then excluded.modificado else signed_documents.modificado end,
-    verificacao = case when excluded.verificacao <> '' then excluded.verificacao else signed_documents.verificacao end,
-    process_number = case when excluded.process_number <> '' then excluded.process_number else signed_documents.process_number end,
-    content_text = case when excluded.content_text <> '' then excluded.content_text else signed_documents.content_text end,
-    updated_at = now()
-`;
+function buildBatchUpsertQuery(
+  owner: string,
+  batch: SanitizedDocumentRow[],
+): { text: string; params: unknown[] } {
+  const params: unknown[] = [];
+  const tuples: string[] = [];
+
+  for (const r of batch) {
+    const base = params.length;
+    params.push(
+      owner,
+      r.doc_key,
+      r.nome,
+      r.origem,
+      r.destino,
+      r.data_hora,
+      r.status,
+      r.metodo,
+      r.assinante,
+      r.sha256,
+      r.detalhes,
+      r.tamanho,
+      r.modificado,
+      r.verificacao,
+      r.process_number,
+      r.content_text,
+    );
+    tuples.push(
+      `($${base + 1}, $${base + 2}, $${base + 3}, $${base + 4}, $${base + 5}, $${base + 6}, $${base + 7}, $${base + 8}, $${base + 9}, $${base + 10}, $${base + 11}, $${base + 12}::bigint, $${base + 13}, $${base + 14}, $${base + 15}, $${base + 16}, now())`,
+    );
+  }
+
+  const text = `
+    insert into signed_documents (
+      owner_sub, doc_key, nome, origem, destino, data_hora, status,
+      metodo, assinante, sha256, detalhes, tamanho, modificado, verificacao,
+      process_number, content_text, updated_at
+    ) values ${tuples.join(", ")}
+    on conflict (owner_sub, doc_key) do update set
+      nome = excluded.nome,
+      origem = case when excluded.origem <> '' then excluded.origem else signed_documents.origem end,
+      destino = case when excluded.destino <> '' then excluded.destino else signed_documents.destino end,
+      data_hora = case when excluded.data_hora <> '' then excluded.data_hora else signed_documents.data_hora end,
+      status = case
+        when excluded.status = 'Carregado' and signed_documents.status <> '' and signed_documents.status <> 'Carregado'
+          then signed_documents.status
+        else excluded.status
+      end,
+      metodo = case when excluded.metodo <> '' then excluded.metodo else signed_documents.metodo end,
+      assinante = case when excluded.assinante <> '' then excluded.assinante else signed_documents.assinante end,
+      sha256 = case when excluded.sha256 <> '' then excluded.sha256 else signed_documents.sha256 end,
+      detalhes = case
+        when excluded.detalhes <> '' and excluded.detalhes <> 'PDF carregado sem registro no CSV.'
+          then excluded.detalhes
+        when signed_documents.detalhes <> ''
+          then signed_documents.detalhes
+        else excluded.detalhes
+      end,
+      tamanho = coalesce(excluded.tamanho, signed_documents.tamanho),
+      modificado = case when excluded.modificado <> '' then excluded.modificado else signed_documents.modificado end,
+      verificacao = case when excluded.verificacao <> '' then excluded.verificacao else signed_documents.verificacao end,
+      process_number = case
+        when excluded.content_text <> '' and excluded.process_number <> '' then excluded.process_number
+        when signed_documents.process_number <> '' then signed_documents.process_number
+        else excluded.process_number
+      end,
+      content_text = case when excluded.content_text <> '' then excluded.content_text else signed_documents.content_text end,
+      updated_at = now()
+  `;
+
+  return { text, params };
+}
 
 export async function GET(request: Request): Promise<Response> {
   const identity = await requirePerson(request);
@@ -295,25 +397,10 @@ export async function POST(request: Request): Promise<Response> {
           }
         }
 
-        for (const r of items) {
-          await txSql(UPSERT_DOCUMENT, [
-            owner,
-            r.doc_key,
-            r.nome,
-            r.origem,
-            r.destino,
-            r.data_hora,
-            r.status,
-            r.metodo,
-            r.assinante,
-            r.sha256,
-            r.detalhes,
-            r.tamanho,
-            r.modificado,
-            r.verificacao,
-            r.process_number,
-            r.content_text,
-          ]);
+        for (let i = 0; i < items.length; i += SQL_UPSERT_CHUNK_SIZE) {
+          const chunk = items.slice(i, i + SQL_UPSERT_CHUNK_SIZE);
+          const { text, params } = buildBatchUpsertQuery(owner, chunk);
+          await txSql(text, params);
         }
       }
 

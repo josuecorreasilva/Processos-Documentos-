@@ -1,7 +1,13 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { buildExportCsv, csvToRows, makeDocKey, parseCSV } from "@/lib/csv";
+import {
+  buildExportCsv,
+  csvToRowsWithSummary,
+  decodeCsvBuffer,
+  makeDocKey,
+  parseCSV,
+} from "@/lib/csv";
 import { extractPdfText } from "@/lib/pdf";
 import {
   extractProcessNumber,
@@ -53,7 +59,7 @@ const COLS: Array<{ key: SortKey; label: string }> = [
   { key: "sha256", label: "SHA-256" },
 ];
 
-const MAX_BATCH_ITEMS = 500;
+const MAX_BATCH_ITEMS = 250;
 const MAX_BATCH_BYTES = 2 * 1024 * 1024; // stay safely under Vercel 4.5 MB limit
 
 interface BannerState {
@@ -147,6 +153,7 @@ function splitIntoBatches(docs: SignedDocument[]): SignedDocument[][] {
 
 async function syncDocumentsToServer(
   docs: SignedDocument[],
+  onBatchProgress?: (batchIndex: number, totalBatches: number) => void,
 ): Promise<DocumentsPostResponse> {
   let savedTotal = 0;
   let lastResponse: DocumentsPostResponse = {
@@ -156,10 +163,15 @@ async function syncDocumentsToServer(
   };
 
   const batches = splitIntoBatches(docs);
-  for (const chunk of batches) {
+  for (let i = 0; i < batches.length; i++) {
+    onBatchProgress?.(i + 1, batches.length);
+    const chunk = batches[i];
     const res = await fetch("/api/documents", {
       method: "POST",
-      headers: { "content-type": "application/json" },
+      headers: {
+        "content-type": "application/json",
+        "x-requested-with": "fetch",
+      },
       body: JSON.stringify({ documents: chunk }),
     });
     if (!res.ok) {
@@ -271,24 +283,66 @@ export function DashboardClient() {
     setBanner({ text: `Lendo "${file.name}"...`, tone: "info" });
     try {
       const buf = await readArrayBuffer(file);
-      const text = new TextDecoder("utf-8").decode(buf);
-      const parsed = csvToRows(parseCSV(text));
+      const text = decodeCsvBuffer(buf);
+      const summary = csvToRowsWithSummary(parseCSV(text));
+      const parsed = summary.rows;
       if (parsed.length === 0) {
+        const extra =
+          summary.ignoredCount > 0
+            ? ` (${summary.ignoredCount} registro(s) ignorado(s) como NaoAssinado/AssinadoOutro)`
+            : "";
         setBanner({
-          text: `Nenhum registro de documento assinado encontrado em "${file.name}" (NaoAssinado e AssinadoOutro são ignorados).`,
+          text: `Nenhum registro de documento assinado encontrado em "${file.name}"${extra}.`,
           tone: "info",
         });
         return;
       }
 
+      // Preserve indexed PDF text / process numbers / verification already stored for matching files
+      const existingByKey = new Map<string, SignedDocument>();
+      const existingBySha = new Map<string, SignedDocument>();
+      for (const r of rows) {
+        existingByKey.set(r.doc_key, r);
+        if (r.sha256) existingBySha.set(r.sha256, r);
+      }
+
+      const merged = parsed.map((doc) => {
+        const prev =
+          existingByKey.get(doc.doc_key) ??
+          (doc.sha256 ? existingBySha.get(doc.sha256) : undefined);
+        if (!prev) return doc;
+        return {
+          ...doc,
+          tamanho: doc.tamanho ?? prev.tamanho,
+          modificado: doc.modificado || prev.modificado,
+          verificacao: doc.verificacao || prev.verificacao,
+          content_text: doc.content_text || prev.content_text,
+          process_number:
+            prev.content_text && prev.process_number
+              ? prev.process_number
+              : prev.process_number || doc.process_number,
+        };
+      });
+
       setBanner({
-        text: `Sincronizando ${parsed.length} registros de documentos assinados no banco privado...`,
+        text: `Sincronizando ${merged.length} registros de documentos assinados no banco privado...`,
         tone: "info",
       });
-      const synced = await syncDocumentsToServer(parsed);
+      const synced = await syncDocumentsToServer(merged, (batch, total) => {
+        if (total > 1) {
+          setBanner({
+            text: `Sincronizando lote ${batch} de ${total} (${merged.length} documentos)...`,
+            tone: "info",
+          });
+        }
+      });
       setRows(synced.documents);
+      const ignoredNote =
+        summary.ignoredCount > 0
+          ? ` (${summary.ignoredCount} não assinados/outros ignorados)`
+          : "";
       setBanner({
-        text: `${parsed.length} registros de documentos assinados lidos de "${file.name}" e sincronizados no banco privado (total salvo: ${synced.total}).`,
+        text: `${merged.length} registros de documentos assinados lidos de "${file.name}"${ignoredNote} e sincronizados no banco privado (total salvo: ${synced.total}).`,
         tone: "ok",
       });
     } catch (error: unknown) {
@@ -473,7 +527,10 @@ export function DashboardClient() {
 
     setBusy(true);
     try {
-      const res = await fetch("/api/documents", { method: "DELETE" });
+      const res = await fetch("/api/documents", {
+        method: "DELETE",
+        headers: { "x-requested-with": "fetch" },
+      });
       if (!res.ok && res.status !== 204) {
         throw new Error(`HTTP ${res.status}`);
       }
@@ -685,7 +742,7 @@ export function DashboardClient() {
           <input
             type="file"
             id="fCsv"
-            accept=".csv,text/csv,text/plain"
+            accept=".csv,text/csv,application/csv,application/vnd.ms-excel,text/plain"
             disabled={busy || Boolean(authError)}
             onChange={handleCsvUpload}
           />

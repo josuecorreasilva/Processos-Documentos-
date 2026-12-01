@@ -1,4 +1,4 @@
-import { IGNORED_STATUSES, makeDocKey } from "./csv";
+import { cleanWindowsPath, isIgnoredStatus, makeDocKey } from "./csv";
 import { extractProcessNumber } from "./search";
 
 export const MAX_ITEMS_PER_REQUEST = 5000;
@@ -86,7 +86,7 @@ export function validateDocumentsInput(body: unknown): ValidationResult {
     }
     const obj = item as Record<string, unknown>;
     const status = cleanString(obj.status, 64) || "Copiado";
-    if (IGNORED_STATUSES.has(status)) {
+    if (isIgnoredStatus(status)) {
       continue;
     }
 
@@ -116,8 +116,8 @@ export function validateDocumentsInput(body: unknown): ValidationResult {
             : "";
     const data_hora = cleanString(dataHoraRaw, 64);
 
-    const origem = cleanString(obj.origem, 2000);
-    const destino = cleanString(obj.destino, 2000);
+    const origem = cleanWindowsPath(cleanString(obj.origem, 2000)).slice(0, 2000);
+    const destino = cleanWindowsPath(cleanString(obj.destino, 2000)).slice(0, 2000);
 
     const contentRaw =
       typeof obj.content_text === "string"

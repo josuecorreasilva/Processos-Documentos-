@@ -138,7 +138,11 @@ function cleanCandidate(value: string): string {
 function matchFromText(text: string): string {
   if (!text) return "";
 
-  // 1. SEI / NUP standard: 25000.123456/2026-12 or 00123.004567/2025-89
+  // 1. CNJ judicial standard: 0001234-56.2026.8.26.0100
+  const cnjMatch = text.match(/\b\d{7}-\d{2}\.\d{4}\.\d\.\d{2}\.\d{4}\b/);
+  if (cnjMatch) return cleanCandidate(cnjMatch[0]);
+
+  // 2. SEI / NUP standard: 25000.123456/2026-12 or 00123.004567/2025-89
   const seiMatch = text.match(/\b\d{4,6}\.\d{4,8}\/\d{4}-\d{2}\b/);
   if (seiMatch) return cleanCandidate(seiMatch[0]);
 
@@ -163,9 +167,13 @@ function matchFromText(text: string): string {
 function matchFromFilenameOrPath(raw: string): string {
   if (!raw) return "";
 
-  // 1. SEI / NUP with slash or hyphen/underscore substitute in filenames
-  const sei = raw.match(/\b\d{4,6}\.\d{4,8}[/_-]\d{4}-\d{2}\b/);
-  if (sei) return cleanCandidate(sei[0].replace("_", "/"));
+  // 1. CNJ judicial standard in filename/path
+  const cnj = raw.match(/(?:^|[^\d])(\d{7}-\d{2}\.\d{4}\.\d\.\d{2}\.\d{4})(?:[^\d]|$)/);
+  if (cnj?.[1]) return cleanCandidate(cnj[1]);
+
+  // 2. SEI / NUP with slash or hyphen/underscore substitute in filenames
+  const sei = raw.match(/(?:^|[^\d])(\d{4,6}\.\d{4,8}[/_-]\d{4}-\d{2})(?:[^\d]|$)/);
+  if (sei?.[1]) return cleanCandidate(sei[1].replace("_", "/"));
 
   // 2. Explicit labeled code in filename/path
   const labeled = raw.match(
