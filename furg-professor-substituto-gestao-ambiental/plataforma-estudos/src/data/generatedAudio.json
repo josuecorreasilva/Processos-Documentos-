@@ -1,0 +1,1559 @@
+[
+  {
+    "id": "podcast-ponto-01",
+    "topicId": "ponto-01",
+    "pontoNumber": 1,
+    "format": "podcast",
+    "title": "Extensão Universitária na Prática: do Assistencialismo ao Arco de Maguerez",
+    "subtitle": "Diálogo sobre PPC IO/FURG (EGA I–IV), Paulo Freire, Forproex e territorialidade costeira",
+    "hosts": "Prof.ª Marina & Prof. Lucas (Podcast Comentado)",
+    "audioUrl": "/assets/audio/podcast-ponto-01.mp3",
+    "durationSec": 127.8,
+    "chapters": [
+      {
+        "title": "Abertura & Contexto",
+        "startSec": 0.0,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Por que este Ponto cai tanto?",
+        "startSec": 13.61,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Paulo Freire & Forproex",
+        "startSec": 35.42,
+        "speaker": "Marina"
+      },
+      {
+        "title": "As 5 diretrizes do Forproex",
+        "startSec": 52.87,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "O trunfo do Arco de Maguerez",
+        "startSec": 71.45,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Caso real em Rio Grande",
+        "startSec": 91.22,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Dica de ouro para a Banca",
+        "startSec": 110.38,
+        "speaker": "Marina"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Abertura & Contexto",
+        "text": "Olá, Júlia! Bem-vinda ao primeiro episódio do nosso podcast preparatório para o Instituto de Oceanografia da FURG. Hoje o papo é sobre o Ponto um: o papel da extensão na formação do profissional de Gestão Ambiental.",
+        "startSec": 0.0,
+        "endSec": 13.15
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Por que este Ponto cai tanto?",
+        "text": "Esse ponto é a alma do curso superior de tecnologia em Gestão Ambiental da FURG, Marina! Diferente de cursos puramente teóricos, o projeto pedagógico do IO coloca quatro disciplinas obrigatórias de Extensão em Gestão Ambiental — EGA um, dois, três e quatro — além da resolução nacional que exige dez por cento da carga horária em extensão.",
+        "startSec": 13.61,
+        "endSec": 34.97
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Paulo Freire & Forproex",
+        "text": "Exato! E logo na abertura da aula didática vale cravar a distinção clássica do livro Extensão ou Comunicação, de Paulo Freire. Extensão não é levar pacote pronto para uma comunidade passiva. É interação dialógica, com troca horizontal entre o saber acadêmico e o saber territorial.",
+        "startSec": 35.42,
+        "endSec": 52.42
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "As 5 diretrizes do Forproex",
+        "text": "Perfeito! E para a banca ver domínio conceitual, vale citar as cinco diretrizes do Forproex: interação dialógica, interdisciplinaridade e interprofissionalidade, indissociabilidade entre ensino, pesquisa e extensão, impacto na formação do estudante e impacto e transformação social.",
+        "startSec": 52.87,
+        "endSec": 70.99
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "O trunfo do Arco de Maguerez",
+        "text": "E qual é a metodologia que amarra tudo isso em sala de aula? O Arco de Maguerez! São cinco etapas bem visuais para desenhar no quadro: observação da realidade, levantamento de pontos-chave, teorização, hipóteses de solução e aplicação à realidade. Ele conecta perfeitamente a trilha EGA um a EGA quatro.",
+        "startSec": 71.45,
+        "endSec": 90.77
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Caso real em Rio Grande",
+        "text": "Trazendo para a nossa realidade aqui em Rio Grande: imagine estudantes de EGA atuando junto a catadores ou moradores do entorno dos canais e da Lagoa dos Patos. Eles saem do diagnóstico participativo de resíduos e drenagem, teorizam com a Política Nacional de Resíduos Sólidos e constroem soluções reais com a comunidade.",
+        "startSec": 91.22,
+        "endSec": 109.92
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Dica de ouro para a Banca",
+        "text": "Para brilhar diante da banca da Portaria 3876, lembre de valorizar a indissociabilidade com pesquisa e ensino, e mostre como a sua vivência prática em saneamento e ciências ambientais potencializa projetos extensionistas na Zona Sul do Rio Grande do Sul. Excelente revisão!",
+        "startSec": 110.38,
+        "endSec": 128.11
+      }
+    ]
+  },
+  {
+    "id": "audioaula-ponto-01",
+    "topicId": "ponto-01",
+    "pontoNumber": 1,
+    "format": "audioaula",
+    "title": "Áudio-Aula Ponto 01 · Extensão na Formação em Gestão Ambiental",
+    "subtitle": "Revisão falada na ordem da aula de 45 min: diretrizes, Arco de Maguerez e estudo de caso",
+    "hosts": "Narração Guiada · Estrutura da Prova (45 min)",
+    "audioUrl": "/assets/audio/audioaula-ponto-01.mp3",
+    "durationSec": 73.0,
+    "chapters": [
+      {
+        "title": "Bloco 1 · Abertura e Marco Legal (0–10 min)",
+        "startSec": 0.0,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 2 · Fundamentos: Paulo Freire e Forproex (10–20 min)",
+        "startSec": 22.56,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 3 · Arquitetura no PPC IO/FURG e Arco de Maguerez (20–32 min)",
+        "startSec": 43.22,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 4 · Estudo de Caso e Encerramento (32–45 min)",
+        "startSec": 59.23,
+        "speaker": "Narração"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 1 · Abertura e Marco Legal (0–10 min)",
+        "text": "Ponto um: o papel da extensão na formação do profissional de Gestão Ambiental. Comece situando a extensão no tripé constitucional do artigo 207 da Constituição Federal e na Resolução do Conselho Nacional de Educação número sete de 2018, que estabelece a curricularização mínima de dez por cento da carga horária em atividades extensionistas.",
+        "startSec": 0.0,
+        "endSec": 22.1
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 2 · Fundamentos: Paulo Freire e Forproex (10–20 min)",
+        "text": "Contraste o modelo assistencialista e difusionista com a extensão comunicativa proposta por Paulo Freire. Apresente as cinco diretrizes da Política Nacional de Extensão Universitária do Forproex: interação dialógica, interdisciplinaridade, indissociabilidade ensino-pesquisa-extensão, impacto formativo e transformação social.",
+        "startSec": 22.56,
+        "endSec": 42.77
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 3 · Arquitetura no PPC IO/FURG e Arco de Maguerez (20–32 min)",
+        "text": "Mostre como o curso de Gestão Ambiental da FURG operacionaliza isso na trilha EGA um a EGA quatro. Explique as cinco etapas do Arco de Maguerez: observação da realidade, pontos-chave, teorização, hipóteses de solução e aplicação à realidade.",
+        "startSec": 43.22,
+        "endSec": 58.78
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 4 · Estudo de Caso e Encerramento (32–45 min)",
+        "text": "Conduza a oficina diagnóstica sobre resíduos e saneamento em bairros costeiros de Rio Grande. Encerre sintetizando que a extensão forma um gestor ambiental tecnicamente rigoroso, ético e comprometido com o território costeiro.",
+        "startSec": 59.23,
+        "endSec": 73.1
+      }
+    ]
+  },
+  {
+    "id": "podcast-ponto-02",
+    "topicId": "ponto-02",
+    "pontoNumber": 2,
+    "format": "podcast",
+    "title": "Educação Ambiental Crítica nos Três Setores: Muito Além do Lixo Reciclado",
+    "subtitle": "PNEA (Lei 9.795/99), Macrotendências de Layrargues & Lima e atuação público, privado e 3º setor",
+    "hosts": "Prof.ª Marina & Prof. Lucas (Podcast Comentado)",
+    "audioUrl": "/assets/audio/podcast-ponto-02.mp3",
+    "durationSec": 126.3,
+    "chapters": [
+      {
+        "title": "Abertura do Episódio",
+        "startSec": 0.0,
+        "speaker": "Marina"
+      },
+      {
+        "title": "O erro mais comum em concursos",
+        "startSec": 10.2,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "As 3 macrotendências de Layrargues e Lima",
+        "startSec": 33.05,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Como a EA funciona nos 3 setores?",
+        "startSec": 57.29,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "O papel do Terceiro Setor",
+        "startSec": 79.49,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Cuidado com o greenwashing",
+        "startSec": 96.31,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Fechamento estratégico",
+        "startSec": 114.36,
+        "speaker": "Marina"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Abertura do Episódio",
+        "text": "Bem-vinda ao episódio dois, Júlia! Vamos conversar sobre o Ponto dois: Educação Ambiental e sua aplicação nos setores público, privado e terceiro setor.",
+        "startSec": 0.0,
+        "endSec": 9.74
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "O erro mais comum em concursos",
+        "text": "Sabe o que diferencia uma aula mediana de uma aula nota dez nesse ponto, Marina? Não reduzir a Educação Ambiental a separar tampinha ou plantar muda! A Lei 9.795 de 1999, a PNEA, define a Educação Ambiental como processo permanente, crítico e transversal — tanto no ensino formal quanto no não formal.",
+        "startSec": 10.2,
+        "endSec": 32.59
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "As 3 macrotendências de Layrargues e Lima",
+        "text": "Isso mesmo! E aqui entra uma referência que a banca de Educação Ambiental adora: Philippe Layrargues e Gustavo Lima, com as três macrotendências político-pedagógicas. A conservacionista, focada na natureza intocada e afetividade; a pragmática, voltada ao consumo sustentável e reciclagem de mercado; e a crítica, que questiona causas estruturais, desigualdades e conflitos socioambientais.",
+        "startSec": 33.05,
+        "endSec": 56.83
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Como a EA funciona nos 3 setores?",
+        "text": "Olha que legal como isso se desdobra nos três setores: no setor público, temos políticas municipais de EA, unidades de conservação, comitês de bacia e secretarias de meio ambiente. No setor privado, a EA aparece como condicionante obrigatória do licenciamento ambiental, em programas de gestão ambiental corporativa e na capacitação de trabalhadores.",
+        "startSec": 57.29,
+        "endSec": 79.03
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "O papel do Terceiro Setor",
+        "text": "E no terceiro setor — ONGs, cooperativas de catadores, colônias de pescadores e movimentos socioambientais — a Educação Ambiental atua com forte enraizamento comunitário, educação popular e controle social, muitas vezes suprindo lacunas do Estado e tensionando empresas.",
+        "startSec": 79.49,
+        "endSec": 95.86
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Cuidado com o greenwashing",
+        "text": "Um ponto forte para levantar na sua exposição é o risco de greenwashing no setor privado: quando uma empresa usa oficinas pontuais só como marketing, sem alterar seus processos produtivos. O gestor ambiental formado no IO/FURG precisa desenhar programas com indicadores reais e participação social.",
+        "startSec": 96.31,
+        "endSec": 113.9
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Fechamento estratégico",
+        "text": "Feche mostrando o caso do licenciamento portuário e industrial em Rio Grande, articulando prefeitura, setor portuário e associações de pescadores. Essa leitura crítica e aplicada conquista a banca!",
+        "startSec": 114.36,
+        "endSec": 126.58
+      }
+    ]
+  },
+  {
+    "id": "audioaula-ponto-02",
+    "topicId": "ponto-02",
+    "pontoNumber": 2,
+    "format": "audioaula",
+    "title": "Áudio-Aula Ponto 02 · Educação Ambiental nos Três Setores",
+    "subtitle": "Revisão objetiva de PNEA, correntes da EA e aplicação no setor público, empresas e ONGs",
+    "hosts": "Narração Guiada · Estrutura da Prova (45 min)",
+    "audioUrl": "/assets/audio/audioaula-ponto-02.mp3",
+    "durationSec": 62.3,
+    "chapters": [
+      {
+        "title": "Bloco 1 · Marco Legal: PNEA e Tratado de EA (0–10 min)",
+        "startSec": 0.0,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 2 · Macrotendências de Layrargues e Lima (10–20 min)",
+        "startSec": 19.94,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 3 · Aplicação nos Três Setores (20–34 min)",
+        "startSec": 36.05,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 4 · Caso Costeiro e Síntese (34–45 min)",
+        "startSec": 51.14,
+        "speaker": "Narração"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 1 · Marco Legal: PNEA e Tratado de EA (0–10 min)",
+        "text": "Ponto dois: Educação Ambiental nos setores público, privado e terceiro setor. Inicie pelos marcos históricos de Estocolmo, Tbilisi e Rio 92, consolidados no Brasil pela Lei 9.795 de 1999 — a Política Nacional de Educação Ambiental — e pelo ProNEA.",
+        "startSec": 0.0,
+        "endSec": 19.49
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 2 · Macrotendências de Layrargues e Lima (10–20 min)",
+        "text": "Diferencie claramente as três macrotendências da Educação Ambiental: conservacionista, pragmática e crítica. Destaque por que o tecnólogo em Gestão Ambiental precisa superar a visão puramente comportamentalista e incorporar justiça socioambiental.",
+        "startSec": 19.94,
+        "endSec": 35.59
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 3 · Aplicação nos Três Setores (20–34 min)",
+        "text": "Compare objetivos, instrumentos, financiamento e limites da EA no setor público, no setor privado — incluindo condicionantes de licenciamento e ISO 14001 — e no terceiro setor, ressaltando redes comunitárias e controle social.",
+        "startSec": 36.05,
+        "endSec": 50.69
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 4 · Caso Costeiro e Síntese (34–45 min)",
+        "text": "Aplique uma matriz comparativa a um projeto de EA no entorno do Porto do Rio Grande. Conclua destacando que a EA crítica conecta responsabilidade técnica, transparência e cidadania.",
+        "startSec": 51.14,
+        "endSec": 62.45
+      }
+    ]
+  },
+  {
+    "id": "podcast-ponto-03",
+    "topicId": "ponto-03",
+    "pontoNumber": 3,
+    "format": "podcast",
+    "title": "EA na Gestão Pública: Políticas, Participação e Solução de Conflitos",
+    "subtitle": "Educação no Processo de Gestão Ambiental (Quintas), ciclo de políticas públicas e governança",
+    "hosts": "Prof.ª Marina & Prof. Lucas (Podcast Comentado)",
+    "audioUrl": "/assets/audio/podcast-ponto-03.mp3",
+    "durationSec": 110.8,
+    "chapters": [
+      {
+        "title": "Abertura do Ponto 03",
+        "startSec": 0.0,
+        "speaker": "Marina"
+      },
+      {
+        "title": "O conceito-chave de José Silva Quintas",
+        "startSec": 11.5,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "EA em todas as fases da política pública",
+        "startSec": 30.26,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Conselhos e Comitês na prática",
+        "startSec": 48.98,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Mitigando conflitos com participação qualificada",
+        "startSec": 65.74,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Sustentabilidade multidimensional",
+        "startSec": 84.34,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Dica final para a aula",
+        "startSec": 97.66,
+        "speaker": "Marina"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Abertura do Ponto 03",
+        "text": "Chegamos ao Ponto três, Júlia! O tema conecta diretamente Educação Ambiental, políticas públicas, mitigação de conflitos socioambientais e construção da sustentabilidade.",
+        "startSec": 0.0,
+        "endSec": 11.04
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "O conceito-chave de José Silva Quintas",
+        "text": "Aqui existe um autor indispensável no Brasil e muito respeitado na FURG: José Silva Quintas, com a Educação no Processo de Gestão Ambiental, a chamada EPGA. Para Quintas, gerir o ambiente é sempre um ato político, porque decide quem ganha acesso aos recursos e quem arca com os danos.",
+        "startSec": 11.5,
+        "endSec": 29.81
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "EA em todas as fases da política pública",
+        "text": "Exatamente! Muita gente acha que Educação Ambiental só entra no final, para comunicar uma lei pronta. Não! Na EPGA, a EA participa de todo o ciclo de políticas públicas: formação da agenda, formulação, tomada de decisão em conselhos e audiências, implementação e avaliação participativa.",
+        "startSec": 30.26,
+        "endSec": 48.53
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Conselhos e Comitês na prática",
+        "text": "E quais arenas concretas o estudante precisa dominar? Conselhos municipais de meio ambiente como o COMDEMA, comitês de bacia hidrográfica previstos na Política Nacional de Recursos Hídricos, conselhos gestores de unidades de conservação e o Gerenciamento Costeiro integrado.",
+        "startSec": 48.98,
+        "endSec": 65.28
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Mitigando conflitos com participação qualificada",
+        "text": "Quando a comunidade só é chamada em audiência pública de última hora, sem entender a linguagem técnica do EIA-RIMA, o conflito explode. A Educação Ambiental crítica qualifica a participação social, traduz dados técnicos em linguagem acessível e fortalece o controle social antes que o dano ocorra.",
+        "startSec": 65.74,
+        "endSec": 83.88
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Sustentabilidade multidimensional",
+        "text": "Também vale reforçar as dimensões da sustentabilidade de Ignacy Sachs: ecológica, social, econômica, espacial e cultural. Não há política sustentável sem equidade territorial.",
+        "startSec": 84.34,
+        "endSec": 97.2
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Dica final para a aula",
+        "text": "Traga como estudo de caso o planejamento de zonas de amortecimento ou o zoneamento costeiro da Região Sul do RS. Mostrar como a EA transforma conflito latente em pacto de governança vai deixar sua aula super consistente!",
+        "startSec": 97.66,
+        "endSec": 111.07
+      }
+    ]
+  },
+  {
+    "id": "audioaula-ponto-03",
+    "topicId": "ponto-03",
+    "pontoNumber": 3,
+    "format": "audioaula",
+    "title": "Áudio-Aula Ponto 03 · EA, Políticas Públicas e Sustentabilidade",
+    "subtitle": "Revisão estruturada de EPGA, conselhos participativos e mitigação de conflitos",
+    "hosts": "Narração Guiada · Estrutura da Prova (45 min)",
+    "audioUrl": "/assets/audio/audioaula-ponto-03.mp3",
+    "durationSec": 57.9,
+    "chapters": [
+      {
+        "title": "Bloco 1 · Gestão Ambiental como Ato Político (0–10 min)",
+        "startSec": 0.0,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 2 · Ciclo de Políticas Públicas e Espaços Participativos (10–22 min)",
+        "startSec": 16.75,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 3 · Conflitos Socioambientais e Sustentabilidade (22–34 min)",
+        "startSec": 33.36,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 4 · Simulação Participativa e Fechamento (34–45 min)",
+        "startSec": 46.78,
+        "speaker": "Narração"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 1 · Gestão Ambiental como Ato Político (0–10 min)",
+        "text": "Ponto três: Educação Ambiental nas políticas públicas, mitigação de conflitos e sustentabilidade. Abra com o conceito de Educação no Processo de Gestão Ambiental de José Silva Quintas, explicando a distribuição desigual de riscos e benefícios ambientais.",
+        "startSec": 0.0,
+        "endSec": 16.3
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 2 · Ciclo de Políticas Públicas e Espaços Participativos (10–22 min)",
+        "text": "Mostre a atuação da EA nas cinco etapas do ciclo de políticas públicas: agenda, formulação, decisão, implementação e avaliação. Conecte aos espaços colegiados: COMDEMA, comitês de bacia, conselhos de unidades de conservação e audiências públicas.",
+        "startSec": 16.75,
+        "endSec": 32.9
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 3 · Conflitos Socioambientais e Sustentabilidade (22–34 min)",
+        "text": "Explique como a EA crítica reduz assimetrias de informação em licenciamentos e fortalece as cinco dimensões da sustentabilidade segundo Ignacy Sachs, alinhadas aos Objetivos de Desenvolvimento Sustentável.",
+        "startSec": 33.36,
+        "endSec": 46.32
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 4 · Simulação Participativa e Fechamento (34–45 min)",
+        "text": "Proponha uma rodada rápida simulando um conselho gestor frente a um conflito de uso costeiro. Feche reafirmando a EA como instrumento estruturante de políticas públicas democráticas.",
+        "startSec": 46.78,
+        "endSec": 57.98
+      }
+    ]
+  },
+  {
+    "id": "podcast-ponto-04",
+    "topicId": "ponto-04",
+    "pontoNumber": 4,
+    "format": "podcast",
+    "title": "Gestão Ambiental nos Três Setores: Estado, Empresas e Sociedade Civil",
+    "subtitle": "SISNAMA, 3 estágios de Barbieri, ESG real vs. cosmético e cogestão territorial",
+    "hosts": "Prof.ª Marina & Prof. Lucas (Podcast Comentado)",
+    "audioUrl": "/assets/audio/podcast-ponto-04.mp3",
+    "durationSec": 120.7,
+    "chapters": [
+      {
+        "title": "Abertura do Bloco B",
+        "startSec": 0.0,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Triângulo de governança ambiental",
+        "startSec": 9.34,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Setor Público e o SISNAMA",
+        "startSec": 30.17,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Os 3 estágios empresariais de Barbieri",
+        "startSec": 49.49,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Terceiro Setor e cogestão",
+        "startSec": 75.17,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Conexão direta com o Porto do Rio Grande",
+        "startSec": 92.64,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Dica de ouro para a banca",
+        "startSec": 107.09,
+        "speaker": "Marina"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Abertura do Bloco B",
+        "text": "Entramos no Bloco B com o Ponto quatro! Hoje vamos destrinchar a Gestão Ambiental e sua aplicação nos setores público, privado e terceiro setor.",
+        "startSec": 0.0,
+        "endSec": 8.88
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Triângulo de governança ambiental",
+        "text": "O segredo desse ponto é mostrar que nenhum setor dá conta da crise socioambiental sozinho. A gestão ambiental moderna funciona como um triângulo: o Estado regula, fiscaliza e planeja; o setor privado inova, previne impactos e internaliza custos; e o terceiro setor monitora, mobiliza comunidades e executa projetos de base.",
+        "startSec": 9.34,
+        "endSec": 29.71
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Setor Público e o SISNAMA",
+        "text": "No setor público, o estudante precisa dominar a Lei 6.938 de 1981 — a Política Nacional do Meio Ambiente — e a estrutura do SISNAMA, além da Lei Complementar 140 de 2011, que define as competências de licenciamento entre União, Estados e Municípios.",
+        "startSec": 30.17,
+        "endSec": 49.03
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Os 3 estágios empresariais de Barbieri",
+        "text": "Já no setor privado, a referência clássica obrigatória é José Carlos Barbieri! Ele mostra a evolução das empresas em três abordagens: primeiro o controle da poluição — reativo, só no fim de tubo; segundo a prevenção da poluição — produção mais limpa e ecoeficiência; e terceiro a abordagem estratégica — onde a sustentabilidade guia modelos de negócio, economia circular e metas ESG auditáveis.",
+        "startSec": 49.49,
+        "endSec": 74.71
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Terceiro Setor e cogestão",
+        "text": "E no terceiro setor? Temos ONGs, institutos de conservação, cooperativas de reciclagem e associações de pescadores. Eles atuam em redes de monitoramento cidadão, restauração ecológica, advocacy e parcerias via marco regulatório das organizações da sociedade civil.",
+        "startSec": 75.17,
+        "endSec": 92.18
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Conexão direta com o Porto do Rio Grande",
+        "text": "No estuário da Lagoa dos Patos, essa interação é diária: FEPAM e IBAMA licenciando, autoridade portuária e indústrias operando sistemas de gestão ambiental, e organizações locais acompanhando qualidade da água e impactos na pesca.",
+        "startSec": 92.64,
+        "endSec": 106.63
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Dica de ouro para a banca",
+        "text": "Feche destacando o perfil do tecnólogo em Gestão Ambiental do IO/FURG: um profissional versátil, capaz de transitar entre secretarias municipais, consultorias corporativas e projetos socioambientais com ética e base científica.",
+        "startSec": 107.09,
+        "endSec": 120.96
+      }
+    ]
+  },
+  {
+    "id": "audioaula-ponto-04",
+    "topicId": "ponto-04",
+    "pontoNumber": 4,
+    "format": "audioaula",
+    "title": "Áudio-Aula Ponto 04 · Gestão Ambiental nos Setores Público, Privado e 3º Setor",
+    "subtitle": "Síntese comparativa da governança ambiental multissetorial e atuação do tecnólogo",
+    "hosts": "Narração Guiada · Estrutura da Prova (45 min)",
+    "audioUrl": "/assets/audio/audioaula-ponto-04.mp3",
+    "durationSec": 53.4,
+    "chapters": [
+      {
+        "title": "Bloco 1 · Conceito e Evolução da Gestão Ambiental (0–10 min)",
+        "startSec": 0.0,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 2 · Setor Público: PNMA, SISNAMA e LC 140/2011 (10–20 min)",
+        "startSec": 15.19,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 3 · Setor Privado (Barbieri) e Terceiro Setor (20–33 min)",
+        "startSec": 28.61,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 4 · Estudo de Caso Multissetorial e Síntese (33–45 min)",
+        "startSec": 42.74,
+        "speaker": "Narração"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 1 · Conceito e Evolução da Gestão Ambiental (0–10 min)",
+        "text": "Ponto quatro: Gestão Ambiental nos setores público, privado e terceiro setor. Contextualize a gestão ambiental como conjunto de diretrizes, políticas e práticas voltadas à compatibilização entre atividades humanas e suporte ecológico.",
+        "startSec": 0.0,
+        "endSec": 14.74
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 2 · Setor Público: PNMA, SISNAMA e LC 140/2011 (10–20 min)",
+        "text": "Apresente os órgãos do SISNAMA — CONAMA, MMA, IBAMA, ICMBio, FEPAM e secretarias municipais — e os instrumentos de comando e controle, planejamento territorial e instrumentos econômicos.",
+        "startSec": 15.19,
+        "endSec": 28.15
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 3 · Setor Privado (Barbieri) e Terceiro Setor (20–33 min)",
+        "text": "Detalhe os três estágios de Barbieri — controle da poluição, prevenção e gestão estratégica com SGA e ESG — e contraste com o papel do terceiro setor em governança participativa, conservação e economia solidária.",
+        "startSec": 28.61,
+        "endSec": 42.29
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 4 · Estudo de Caso Multissetorial e Síntese (33–45 min)",
+        "text": "Analise um arranjo de governança no complexo portuário-estuarino de Rio Grande. Encerre reforçando a integração dos três setores como chave para a sustentabilidade regional.",
+        "startSec": 42.74,
+        "endSec": 53.54
+      }
+    ]
+  },
+  {
+    "id": "podcast-ponto-05",
+    "topicId": "ponto-05",
+    "pontoNumber": 5,
+    "format": "podcast",
+    "title": "Ferramentas Técnicas e Legais: Licenciamento, EIA-RIMA, ISO 14001 e SIG",
+    "subtitle": "Art. 9º da PNMA, licenciamento trifásico LP-LI-LO, ciclo PDCA e geotecnologias",
+    "hosts": "Prof.ª Marina & Prof. Lucas (Podcast Comentado)",
+    "audioUrl": "/assets/audio/podcast-ponto-05.mp3",
+    "durationSec": 120.8,
+    "chapters": [
+      {
+        "title": "Abertura do Ponto 05",
+        "startSec": 0.0,
+        "speaker": "Marina"
+      },
+      {
+        "title": "A caixa de ferramentas do gestor ambiental",
+        "startSec": 10.13,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Artigo 9º da PNMA e Licenciamento Trifásico",
+        "startSec": 25.9,
+        "speaker": "Marina"
+      },
+      {
+        "title": "EIA-RIMA segundo Luis Enrique Sánchez",
+        "startSec": 52.73,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "ISO 14001, Ciclo PDCA e ACV",
+        "startSec": 76.15,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Geotecnologias e Saneamento",
+        "startSec": 93.58,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Fechamento certeiro",
+        "startSec": 108.94,
+        "speaker": "Marina"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Abertura do Ponto 05",
+        "text": "Olá, Júlia! Vamos ao Ponto cinco: ferramentas técnicas e legais na gestão ambiental. Esse é um dos temas mais técnicos e aplicados de toda a prova!",
+        "startSec": 0.0,
+        "endSec": 9.67
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "A caixa de ferramentas do gestor ambiental",
+        "text": "E justamente por ter muita sigla e norma, o segredo na aula é organizar tudo com clareza didática. Uma ótima divisão é separar instrumentos legais de comando e controle de um lado, e ferramentas técnicas voluntárias e de suporte à decisão do outro.",
+        "startSec": 10.13,
+        "endSec": 25.44
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Artigo 9º da PNMA e Licenciamento Trifásico",
+        "text": "Nos instrumentos legais, o coração está no artigo nono da Lei 6.938 de 1981: padrões de qualidade ambiental, zoneamento, Avaliação de Impacto Ambiental e o licenciamento trifásico. Vale desenhar a sequência clássica: Licença Prévia avalia viabilidade locacional e ambiental; Licença de Instalação autoriza a obra; e Licença de Operação libera o funcionamento após verificar todas as condicionantes.",
+        "startSec": 25.9,
+        "endSec": 52.27
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "EIA-RIMA segundo Luis Enrique Sánchez",
+        "text": "E quando o empreendimento tem potencial de significativa degradação ambiental — conforme a Resolução CONAMA número um de 1986 — exige-se EIA e RIMA. Citar Luis Enrique Sánchez mostra profundidade: Avaliação de Impacto Ambiental não é mero documento cartorial, mas um processo preventivo com diagnóstico, prognóstico, medidas mitigadoras e monitoramento.",
+        "startSec": 52.73,
+        "endSec": 75.7
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "ISO 14001, Ciclo PDCA e ACV",
+        "text": "Do lado técnico-gerencial, brilham o Sistema de Gestão Ambiental da norma NBR ISO 14001 versão 2015 — estruturado no ciclo PDCA de planejar, fazer, checar e agir —, as auditorias ambientais, a Avaliação do Ciclo de Vida e a Produção Mais Limpa.",
+        "startSec": 76.15,
+        "endSec": 93.12
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Geotecnologias e Saneamento",
+        "text": "E aqui você pode conectar com a sua própria formação em Saneamento Ambiental e Ciências Ambientais: monitoramento físico-químico da água, sensoriamento remoto e Sistemas de Informação Geográfica para cruzar áreas de preservação permanente com áreas de risco.",
+        "startSec": 93.58,
+        "endSec": 108.48
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Fechamento certeiro",
+        "text": "No encerramento, mostre na prática como licenciamento, SIG e ISO 14001 se complementam num empreendimento costeiro licenciado pela FEPAM no Rio Grande do Sul. A banca vai adorar essa articulação!",
+        "startSec": 108.94,
+        "endSec": 121.1
+      }
+    ]
+  },
+  {
+    "id": "audioaula-ponto-05",
+    "topicId": "ponto-05",
+    "pontoNumber": 5,
+    "format": "audioaula",
+    "title": "Áudio-Aula Ponto 05 · Ferramentas Técnicas e Legais na Gestão Ambiental",
+    "subtitle": "Revisão estruturada de instrumentos da PNMA, AIA, ISO 14001 e monitoramento",
+    "hosts": "Narração Guiada · Estrutura da Prova (45 min)",
+    "audioUrl": "/assets/audio/audioaula-ponto-05.mp3",
+    "durationSec": 61.4,
+    "chapters": [
+      {
+        "title": "Bloco 1 · Panorama dos Instrumentos da PNMA (0–10 min)",
+        "startSec": 0.0,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 2 · Licenciamento Trifásico e AIA/EIA-RIMA (10–22 min)",
+        "startSec": 16.63,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 3 · Ferramentas Técnicas: ISO 14001, Auditoria, ACV e SIG (22–34 min)",
+        "startSec": 35.57,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 4 · Aplicação Prática e Encerramento (34–45 min)",
+        "startSec": 49.39,
+        "speaker": "Narração"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 1 · Panorama dos Instrumentos da PNMA (0–10 min)",
+        "text": "Ponto cinco: ferramentas técnicas e legais na gestão ambiental. Apresente os instrumentos do artigo nono da Lei 6.938 de 1981, articulando comando e controle, planejamento territorial e instrumentos econômicos.",
+        "startSec": 0.0,
+        "endSec": 16.18
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 2 · Licenciamento Trifásico e AIA/EIA-RIMA (10–22 min)",
+        "text": "Explique as etapas de Licença Prévia, Licença de Instalação e Licença de Operação, à luz da Resolução CONAMA 237 de 1997 e da Lei Complementar 140 de 2011. Detalhe a lógica preventiva da Avaliação de Impacto Ambiental segundo Sánchez.",
+        "startSec": 16.63,
+        "endSec": 35.11
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 3 · Ferramentas Técnicas: ISO 14001, Auditoria, ACV e SIG (22–34 min)",
+        "text": "Demonstre o ciclo PDCA na ISO 14001:2015, o papel das auditorias de conformidade, a Avaliação do Ciclo de Vida e o uso de geoprocessamento e indicadores de monitoramento ambiental.",
+        "startSec": 35.57,
+        "endSec": 48.94
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 4 · Aplicação Prática e Encerramento (34–45 min)",
+        "text": "Conduza um estudo de caso de licenciamento costeiro identificando enquadramento legal, estudo ambiental exigido e programa de monitoramento. Encerre integrando rigor legal e eficiência técnica.",
+        "startSec": 49.39,
+        "endSec": 61.56
+      }
+    ]
+  },
+  {
+    "id": "podcast-ponto-06",
+    "topicId": "ponto-06",
+    "pontoNumber": 6,
+    "format": "podcast",
+    "title": "Conflitos Socioambientais e Mediação: Transformando Tensões em Pactos",
+    "subtitle": "Acselrad, Zhouri & Laschefski, injustiça ambiental, escada de resolução e TAC",
+    "hosts": "Prof.ª Marina & Prof. Lucas (Podcast Comentado)",
+    "audioUrl": "/assets/audio/podcast-ponto-06.mp3",
+    "durationSec": 115.3,
+    "chapters": [
+      {
+        "title": "Abertura do Ponto 06",
+        "startSec": 0.0,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Conflito não é só falta de diálogo",
+        "startSec": 7.8,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "A tipologia de Zhouri e Laschefski",
+        "startSec": 29.33,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Ferramentas de diagnóstico de conflitos",
+        "startSec": 52.85,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "A escada de resolução de conflitos",
+        "startSec": 69.84,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Limites éticos da mediação",
+        "startSec": 87.96,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Caso da Zona Costeira",
+        "startSec": 104.14,
+        "speaker": "Marina"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Abertura do Ponto 06",
+        "text": "Bem-vinda ao episódio seis, Júlia! Hoje o debate é quente e super atual: Gestão de Conflitos Socioambientais.",
+        "startSec": 0.0,
+        "endSec": 7.34
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Conflito não é só falta de diálogo",
+        "text": "Esse é o primeiro alerta conceitual para abrir a aula com autoridade! Segundo Henri Acselrad, conflitos socioambientais não são meros mal-entendidos de comunicação: eles nascem da disputa desigual pela apropriação material e simbólica dos recursos naturais e pela exposição desproporcional de grupos vulneráveis aos riscos — o que chamamos de injustiça ambiental.",
+        "startSec": 7.8,
+        "endSec": 28.87
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "A tipologia de Zhouri e Laschefski",
+        "text": "E para classificar os conflitos de forma super didática, temos Andréa Zhouri e Klemens Laschefski, que propõem três tipos: conflitos distributivos, pelo acesso desigual a água, terra ou pescado; conflitos espaciais, quando impactos como poluição ou ruído ultrapassam fronteiras; e conflitos territoriais, quando grandes projetos chocam-se com modos de vida de comunidades tradicionais.",
+        "startSec": 29.33,
+        "endSec": 52.39
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Ferramentas de diagnóstico de conflitos",
+        "text": "Como o gestor ambiental analisa um conflito antes de intervir? Usando ferramentas visuais: mapeamento de atores sociais por poder e interesse, linha do tempo do conflito e árvore de problemas diferenciando causas estruturais, posições aparentes e interesses reais.",
+        "startSec": 52.85,
+        "endSec": 69.38
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "A escada de resolução de conflitos",
+        "text": "Depois do diagnóstico, apresentamos os métodos de resolução: negociação direta, conciliação, mediação — onde um terceiro imparcial facilita a construção de acordos sem impor decisão —, arbitragem, Termos de Ajustamento de Conduta junto ao Ministério Público e, em último caso, judicialização.",
+        "startSec": 69.84,
+        "endSec": 87.5
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Limites éticos da mediação",
+        "text": "Atenção a um ponto crítico que diferencia candidatos de alto nível: mediação só é justa quando se enfrentam assimetrias de poder e informação. Sem assessoria técnica independente e transparência de dados, o acordo vira apenas legitimação do lado mais forte.",
+        "startSec": 87.96,
+        "endSec": 103.68
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Caso da Zona Costeira",
+        "text": "Contextualize com a disputa entre dragagem portuária, pesca artesanal e conservação no Estuário da Lagoa dos Patos. Mostre como o gestor atua como ponte técnica qualificada e ética!",
+        "startSec": 104.14,
+        "endSec": 115.61
+      }
+    ]
+  },
+  {
+    "id": "audioaula-ponto-06",
+    "topicId": "ponto-06",
+    "pontoNumber": 6,
+    "format": "audioaula",
+    "title": "Áudio-Aula Ponto 06 · Gestão de Conflitos Socioambientais",
+    "subtitle": "Revisão falada sobre origem, tipologia, mapeamento de atores e mediação de conflitos",
+    "hosts": "Narração Guiada · Estrutura da Prova (45 min)",
+    "audioUrl": "/assets/audio/audioaula-ponto-06.mp3",
+    "durationSec": 53.4,
+    "chapters": [
+      {
+        "title": "Bloco 1 · Conceito de Conflito e Injustiça Ambiental (0–10 min)",
+        "startSec": 0.0,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 2 · Tipologia de Zhouri e Laschefski (10–19 min)",
+        "startSec": 14.74,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 3 · Mapeamento de Atores e Métodos de Resolução (19–33 min)",
+        "startSec": 25.85,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 4 · Dinâmica de Mediação e Síntese (33–45 min)",
+        "startSec": 41.57,
+        "speaker": "Narração"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 1 · Conceito de Conflito e Injustiça Ambiental (0–10 min)",
+        "text": "Ponto seis: gestão de conflitos socioambientais. Inicie com Henri Acselrad, diferenciando conflitos socioambientais de simples desacordos administrativos e apresentando os conceitos de justiça ambiental e racismo ambiental.",
+        "startSec": 0.0,
+        "endSec": 14.28
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 2 · Tipologia de Zhouri e Laschefski (10–19 min)",
+        "text": "Apresente os três tipos de conflitos socioambientais: distributivos, espaciais e territoriais, ilustrando cada um com exemplos da realidade costeira e rural brasileira.",
+        "startSec": 14.74,
+        "endSec": 25.39
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 3 · Mapeamento de Atores e Métodos de Resolução (19–33 min)",
+        "text": "Explique o mapeamento de atores, interesses versus posições, e a escada de resolução: negociação, mediação, conciliação, arbitragem, TAC do Ministério Público e via judicial, destacando condições éticas contra assimetrias de poder.",
+        "startSec": 25.85,
+        "endSec": 41.11
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 4 · Dinâmica de Mediação e Síntese (33–45 min)",
+        "text": "Simule uma mesa de diálogo entre porto, pescadores e órgão ambiental no estuário da Lagoa dos Patos. Encerre reforçando o papel do gestor na construção de governança justa e transparente.",
+        "startSec": 41.57,
+        "endSec": 53.5
+      }
+    ]
+  },
+  {
+    "id": "podcast-ponto-07",
+    "topicId": "ponto-07",
+    "pontoNumber": 7,
+    "format": "podcast",
+    "title": "Ciência Pós-Normal e Saberes Tradicionais na Lagoa dos Patos",
+    "subtitle": "Funtowicz & Ravetz, Diegues, Berkes, Diálogo de Saberes e cogestão pesqueira (Fórum da Lagoa)",
+    "hosts": "Prof.ª Marina & Prof. Lucas (Podcast Comentado)",
+    "audioUrl": "/assets/audio/podcast-ponto-07.mp3",
+    "durationSec": 116.6,
+    "chapters": [
+      {
+        "title": "Abertura do Bloco C",
+        "startSec": 0.0,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Por que só a ciência clássica não basta?",
+        "startSec": 12.0,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Diegues, Berkes e o Conhecimento Ecológico Tradicional",
+        "startSec": 32.38,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Diálogo de Saberes sem hierarquia",
+        "startSec": 50.52,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "O exemplo histórico da própria FURG!",
+        "startSec": 69.26,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Marcos legais de proteção",
+        "startSec": 89.5,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Encerramento marcante",
+        "startSec": 104.86,
+        "speaker": "Marina"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Abertura do Bloco C",
+        "text": "Chegamos ao Bloco C, Júlia! O Ponto sete é apaixonante para o Instituto de Oceanografia da FURG: a integração entre informação científica e conhecimentos tradicionais na Gestão Ambiental.",
+        "startSec": 0.0,
+        "endSec": 11.54
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Por que só a ciência clássica não basta?",
+        "text": "Aqui entra um conceito brilhante de Silvio Funtowicz e Jerome Ravetz: a Ciência Pós-Normal! Quando os fatos são incertos, há disputa de valores, os riscos são altos e as decisões são urgentes — como nas mudanças climáticas e na pesca costeira — precisamos ampliar a comunidade de pares, incluindo quem vive no território.",
+        "startSec": 12.0,
+        "endSec": 31.92
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Diegues, Berkes e o Conhecimento Ecológico Tradicional",
+        "text": "Perfeito! E junto a isso citamos Antônio Carlos Diegues e Fikret Berkes sobre o Conhecimento Ecológico Tradicional, o TEK. Ele não é folclore nem achismo: é um conjunto cumulativo de práticas, saberes e crenças sobre ecossistemas, transmitido entre gerações por observação empírica contínua.",
+        "startSec": 32.38,
+        "endSec": 50.06
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Diálogo de Saberes sem hierarquia",
+        "text": "Enrique Leff e Boaventura de Sousa Santos reforçam a ideia de Diálogo de Saberes e Ecologia de Saberes. Integrar não significa traduzir e subordinar o conhecimento local à ciência acadêmica, nem romantizar o saber tradicional — significa reconhecer complementaridades e validar ambos com respeito ético.",
+        "startSec": 50.52,
+        "endSec": 68.81
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "O exemplo histórico da própria FURG!",
+        "text": "E olha o caso mais poderoso para encantar a banca do IO/FURG: o Fórum da Lagoa dos Patos! Ali, pesquisadores da oceanografia, gestores do IBAMA e pescadores artesanais construíram regras compartilhadas de ordenamento pesqueiro, defeso do camarão-rosa e manejo da tainha, unindo dados oceanográficos e saber etnoecológico.",
+        "startSec": 69.26,
+        "endSec": 89.04
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Marcos legais de proteção",
+        "text": "Não esqueça de citar a Convenção 169 da OIT sobre consulta livre, prévia e informada, a Política Nacional de Povos e Comunidades Tradicionais e a Lei da Biodiversidade 13.123 de 2015 sobre repartição de benefícios.",
+        "startSec": 89.5,
+        "endSec": 104.4
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Encerramento marcante",
+        "text": "Mostre ainda ferramentas práticas como mapeamento participativo, etnozoneamento e monitoramento cidadão. Esse ponto conversa diretamente com a identidade científica do Instituto de Oceanografia!",
+        "startSec": 104.86,
+        "endSec": 116.9
+      }
+    ]
+  },
+  {
+    "id": "audioaula-ponto-07",
+    "topicId": "ponto-07",
+    "pontoNumber": 7,
+    "format": "audioaula",
+    "title": "Áudio-Aula Ponto 07 · Informação Científica e Conhecimentos Tradicionais",
+    "subtitle": "Revisão estruturada de epistemologia ambiental, TEK, ciência cidadã e cogestão",
+    "hosts": "Narração Guiada · Estrutura da Prova (45 min)",
+    "audioUrl": "/assets/audio/audioaula-ponto-07.mp3",
+    "durationSec": 57.1,
+    "chapters": [
+      {
+        "title": "Bloco 1 · Ciência Pós-Normal e Limites da Tecnocracia (0–10 min)",
+        "startSec": 0.0,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 2 · Conhecimento Ecológico Tradicional e Diálogo de Saberes (10–21 min)",
+        "startSec": 15.41,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 3 · Metodologias de Integração e Cogestão (21–33 min)",
+        "startSec": 30.41,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 4 · Caso Estuarino e Fechamento (33–45 min)",
+        "startSec": 43.63,
+        "speaker": "Narração"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 1 · Ciência Pós-Normal e Limites da Tecnocracia (0–10 min)",
+        "text": "Ponto sete: integração entre informação científica e conhecimentos tradicionais na gestão ambiental. Abra com a Ciência Pós-Normal de Funtowicz e Ravetz e a necessidade de comunidade ampliada de pares em problemas socioambientais complexos.",
+        "startSec": 0.0,
+        "endSec": 14.95
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 2 · Conhecimento Ecológico Tradicional e Diálogo de Saberes (10–21 min)",
+        "text": "Conceitue Conhecimento Ecológico Tradicional segundo Berkes e Diegues, articulando com o Diálogo de Saberes de Enrique Leff e os marcos legais da Convenção 169 da OIT e do Decreto 6.040 de 2007.",
+        "startSec": 15.41,
+        "endSec": 29.95
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 3 · Metodologias de Integração e Cogestão (21–33 min)",
+        "text": "Apresente ferramentas operacionais: cartografia social, etnoecologia, ciência cidadã e cogestão adaptativa de recursos naturais, destacando o protagonismo do Fórum da Lagoa dos Patos.",
+        "startSec": 30.41,
+        "endSec": 43.18
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 4 · Caso Estuarino e Fechamento (33–45 min)",
+        "text": "Discuta o manejo integrado da pesca artesanal de camarão-rosa e tainha na Lagoa dos Patos. Conclua enfatizando que o diálogo respeitoso entre ciência e saberes tradicionais gera decisões mais legítimas e eficazes.",
+        "startSec": 43.63,
+        "endSec": 57.22
+      }
+    ]
+  },
+  {
+    "id": "podcast-ponto-08",
+    "topicId": "ponto-08",
+    "pontoNumber": 8,
+    "format": "podcast",
+    "title": "Comunidades, Impactos e Clima: Sistemas Socioecológicos na Zona Sul do RS",
+    "subtitle": "Modelo FPEIR/DPSIR, Serviços Ecossistêmicos, vulnerabilidade costeira e Soluções baseadas na Natureza",
+    "hosts": "Prof.ª Marina & Prof. Lucas (Podcast Comentado)",
+    "audioUrl": "/assets/audio/podcast-ponto-08.mp3",
+    "durationSec": 121.0,
+    "chapters": [
+      {
+        "title": "Abertura do Ponto 08",
+        "startSec": 0.0,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Sistemas Socioecológicos e o modelo FPEIR",
+        "startSec": 12.41,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Serviços Ecossistêmicos na ponta da língua",
+        "startSec": 32.28,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Mosaico produtivo da Zona Sul do RS",
+        "startSec": 53.14,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "A lição das enchentes de 2024 no RS",
+        "startSec": 73.66,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Soluções baseadas na Natureza",
+        "startSec": 94.49,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Dica final para a Banca",
+        "startSec": 110.62,
+        "speaker": "Marina"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Abertura do Ponto 08",
+        "text": "Olá, Júlia! No episódio oito vamos conectar comunidades humanas, atividades econômicas e impactos ambientais, com olhar especial para a vulnerabilidade climática do Rio Grande do Sul.",
+        "startSec": 0.0,
+        "endSec": 11.95
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Sistemas Socioecológicos e o modelo FPEIR",
+        "text": "A chave conceitual desse ponto é abandonar a separação entre natureza e sociedade. Trabalhamos com Sistemas Socioecológicos acoplados! E para organizar a análise causal de forma cristalina, usamos o modelo FPEIR — ou DPSIR em inglês: Força Motriz, Pressão, Estado, Impacto e Resposta.",
+        "startSec": 12.41,
+        "endSec": 31.82
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Serviços Ecossistêmicos na ponta da língua",
+        "text": "Exato! Quando uma atividade altera o Estado do ecossistema, ela afeta diretamente os Serviços Ecossistêmicos classificados pela Avaliação Ecossistêmica do Milênio: provisão — como água e pescado; regulação — como retenção de cheias por banhados e proteção de dunas; suporte — ciclagem de nutrientes; e culturais — identidade e lazer.",
+        "startSec": 32.28,
+        "endSec": 52.68
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Mosaico produtivo da Zona Sul do RS",
+        "text": "Olha a riqueza territorial de Rio Grande e entorno para ilustrar na aula: rizicultura irrigada e silvicultura na planície costeira, polo portuário e naval, pesca artesanal e expansão urbana sobre dunas e banhados. Cada atividade gera empregos e renda, mas também pressões cumulativas sobre solos, recursos hídricos e biodiversidade.",
+        "startSec": 53.14,
+        "endSec": 73.2
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "A lição das enchentes de 2024 no RS",
+        "text": "E impossível falar de impactos e comunidades no Rio Grande do Sul sem conectar com os eventos climáticos extremos — como as inundações históricas de maio de 2024 na bacia da Lagoa dos Patos. Ali ficou evidente que vulnerabilidade não é só natural: depende de exposição física, infraestrutura de saneamento e desigualdade social.",
+        "startSec": 73.66,
+        "endSec": 94.03
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Soluções baseadas na Natureza",
+        "text": "Para fechar no campo das Respostas do modelo FPEIR, destaque a adaptação baseada em ecossistemas e Soluções baseadas na Natureza: restaurar banhados, preservar cordões de dunas e adotar infraestrutura verde urbana reduz danos com menor custo e múltiplos cobenefícios.",
+        "startSec": 94.49,
+        "endSec": 110.16
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Dica final para a Banca",
+        "text": "Traga a matriz FPEIR aplicada à Planície Costeira Gaúcha e conecte com saneamento e drenagem urbana. Essa visão sistêmica e territorializada eleva muito a qualidade da sua aula!",
+        "startSec": 110.62,
+        "endSec": 121.32
+      }
+    ]
+  },
+  {
+    "id": "audioaula-ponto-08",
+    "topicId": "ponto-08",
+    "pontoNumber": 8,
+    "format": "audioaula",
+    "title": "Áudio-Aula Ponto 08 · Comunidades, Atividades Econômicas e Impactos",
+    "subtitle": "Revisão falada de FPEIR/DPSIR, matriz produtiva costeira e adaptação climática",
+    "hosts": "Narração Guiada · Estrutura da Prova (45 min)",
+    "audioUrl": "/assets/audio/audioaula-ponto-08.mp3",
+    "durationSec": 51.6,
+    "chapters": [
+      {
+        "title": "Bloco 1 · Sistemas Socioecológicos e Serviços Ecossistêmicos (0–10 min)",
+        "startSec": 0.0,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 2 · Modelo Analítico FPEIR/DPSIR (10–21 min)",
+        "startSec": 13.58,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 3 · Atividades Produtivas e Eventos Extremos no RS (21–34 min)",
+        "startSec": 25.75,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 4 · Soluções baseadas na Natureza e Encerramento (34–45 min)",
+        "startSec": 39.22,
+        "speaker": "Narração"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 1 · Sistemas Socioecológicos e Serviços Ecossistêmicos (0–10 min)",
+        "text": "Ponto oito: relações entre comunidades, atividades econômicas e impactos ambientais. Apresente o conceito de sistemas socioecológicos acoplados e as quatro categorias de serviços ecossistêmicos.",
+        "startSec": 0.0,
+        "endSec": 13.13
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 2 · Modelo Analítico FPEIR/DPSIR (10–21 min)",
+        "text": "Explique passo a passo a cadeia Força Motriz, Pressão, Estado, Impacto e Resposta, mostrando como ela transforma diagnósticos ambientais fragmentados em bases para tomada de decisão.",
+        "startSec": 13.58,
+        "endSec": 25.3
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 3 · Atividades Produtivas e Eventos Extremos no RS (21–34 min)",
+        "text": "Analise as pressões cumulativas de agricultura, indústria, porto, pesca e urbanização na Planície Costeira e na bacia da Lagoa dos Patos, conectando vulnerabilidade socioambiental e enchentes extremas.",
+        "startSec": 25.75,
+        "endSec": 38.76
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 4 · Soluções baseadas na Natureza e Encerramento (34–45 min)",
+        "text": "Construa com a turma uma matriz FPEIR propondo respostas baseadas em restauração de banhados, dunas e saneamento resiliente. Feche destacando o gestor como articulador de territórios sustentáveis.",
+        "startSec": 39.22,
+        "endSec": 51.77
+      }
+    ]
+  },
+  {
+    "id": "podcast-ponto-09",
+    "topicId": "ponto-09",
+    "pontoNumber": 9,
+    "format": "podcast",
+    "title": "Energia, Matriz Brasileira e Transição Justa: Eólica, Solar e Hidrogênio Verde",
+    "subtitle": "Matriz energética vs. elétrica (EPE/BEN), impactos das fontes renováveis e horizonte offshore no RS",
+    "hosts": "Prof.ª Marina & Prof. Lucas (Podcast Comentado)",
+    "audioUrl": "/assets/audio/podcast-ponto-09.mp3",
+    "durationSec": 128.7,
+    "chapters": [
+      {
+        "title": "Abertura do Episódio Final",
+        "startSec": 0.0,
+        "speaker": "Marina"
+      },
+      {
+        "title": "A pegadinha clássica: Energética vs. Elétrica",
+        "startSec": 11.64,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "O impacto invisível das fontes renováveis",
+        "startSec": 38.35,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Eficiência energética e lado do consumo",
+        "startSec": 62.74,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Rio Grande e a fronteira do Hidrogênio Verde",
+        "startSec": 81.98,
+        "speaker": "Marina"
+      },
+      {
+        "title": "Transição Energética Justa",
+        "startSec": 98.28,
+        "speaker": "Lucas"
+      },
+      {
+        "title": "Parabéns pela maratona dos 9 Pontos!",
+        "startSec": 116.81,
+        "speaker": "Marina"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Abertura do Episódio Final",
+        "text": "Chegamos ao nono e último episódio, Júlia! Ponto nove: Energia — produção, consumo e impactos ambientais. Um tema estratégico, especialmente no Rio Grande do Sul.",
+        "startSec": 0.0,
+        "endSec": 11.18
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "A pegadinha clássica: Energética vs. Elétrica",
+        "text": "Logo de cara, garanta esse acerto conceitual na aula: Matriz Energética Total não é a mesma coisa que Matriz Elétrica! Segundo o Balanço Energético Nacional da EPE, a matriz energética brasileira — que inclui transportes e indústria — tem cerca de quarenta e nove por cento de fontes renováveis, muito acima da média mundial de quinze por cento. Já a matriz elétrica brasileira chega perto de oitenta e nove por cento de renováveis!",
+        "startSec": 11.64,
+        "endSec": 37.9
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "O impacto invisível das fontes renováveis",
+        "text": "E aqui vem o olhar crítico do gestor ambiental: renovável não significa impacto zero! Grandes hidrelétricas alagam ecossistemas, deslocam populações e emitem metano; parques eólicos podem gerar ruído, alteração paisagística e colisão de avifauna; usinas solares demandam mineração e gestão de resíduos de painéis no fim da vida útil; e biocombustíveis pressionam uso do solo e água.",
+        "startSec": 38.35,
+        "endSec": 62.28
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Eficiência energética e lado do consumo",
+        "text": "Além da produção, o título do ponto pede atenção ao consumo! A energia mais limpa que existe é aquela que deixamos de desperdiçar. Vale citar eficiência energética — programas como PROCEL e etiquetagem —, geração distribuída, mobilidade sustentável e o princípio do consumo responsável.",
+        "startSec": 62.74,
+        "endSec": 81.53
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Rio Grande e a fronteira do Hidrogênio Verde",
+        "text": "Olha a conexão local matadora: o litoral do Rio Grande do Sul concentra alguns dos melhores ventos do país — como os parques de Osório, Chuí e Santa Vitória do Palmar — e o Porto do Rio Grande está no centro dos projetos de eólica offshore e hubs de Hidrogênio Verde no Brasil!",
+        "startSec": 81.98,
+        "endSec": 97.82
+      },
+      {
+        "speaker": "Prof. Lucas",
+        "role": "host-b",
+        "chapter": "Transição Energética Justa",
+        "text": "E qual é o papel do tecnólogo em Gestão Ambiental do IO/FURG nesse cenário? Garantir uma Transição Energética Justa: fazer Planejamento Espacial Marinho para compatibilizar turbinas offshore com rotas de pesca artesanal, corredores de aves e mamíferos marinhos, além de exigir EIA-RIMA rigoroso.",
+        "startSec": 98.28,
+        "endSec": 116.35
+      },
+      {
+        "speaker": "Prof.ª Marina",
+        "role": "host-a",
+        "chapter": "Parabéns pela maratona dos 9 Pontos!",
+        "text": "Com esses nove pontos na ponta da língua, domínio de tempo e exemplos concretos do território costeiro gaúcho, você chega fortíssima para a Prova Didática. Conte com esses áudios sempre que quiser revisar!",
+        "startSec": 116.81,
+        "endSec": 128.95
+      }
+    ]
+  },
+  {
+    "id": "audioaula-ponto-09",
+    "topicId": "ponto-09",
+    "pontoNumber": 9,
+    "format": "audioaula",
+    "title": "Áudio-Aula Ponto 09 · Energia: Produção, Consumo e Impactos Ambientais",
+    "subtitle": "Revisão falada de matrizes energéticas, eficiência, impactos e transição justa",
+    "hosts": "Narração Guiada · Estrutura da Prova (45 min)",
+    "audioUrl": "/assets/audio/audioaula-ponto-09.mp3",
+    "durationSec": 61.8,
+    "chapters": [
+      {
+        "title": "Bloco 1 · Matriz Energética vs. Matriz Elétrica (0–10 min)",
+        "startSec": 0.0,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 2 · Impactos Socioambientais das Fontes de Energia (10–22 min)",
+        "startSec": 18.79,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 3 · Consumo, Eficiência e Transição Justa (22–34 min)",
+        "startSec": 34.1,
+        "speaker": "Narração"
+      },
+      {
+        "title": "Bloco 4 · Eólica Offshore, Hidrogênio Verde no RS e Síntese (34–45 min)",
+        "startSec": 46.97,
+        "speaker": "Narração"
+      }
+    ],
+    "transcript": [
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 1 · Matriz Energética vs. Matriz Elétrica (0–10 min)",
+        "text": "Ponto nove: energia, produção, consumo e impactos ambientais. Diferencie claramente matriz energética total — cerca de quarenta e nove por cento renovável no Brasil — e matriz elétrica — cerca de oitenta e nove por cento renovável — com dados do Balanço Energético Nacional da EPE.",
+        "startSec": 0.0,
+        "endSec": 18.34
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 2 · Impactos Socioambientais das Fontes de Energia (10–22 min)",
+        "text": "Compare impactos no ciclo de vida de fontes fósseis e renováveis: emissões de gases de efeito estufa, alagamento por hidrelétricas, uso do solo por biomassa, avifauna e ruído em eólicas e descarte de painéis solares e baterias.",
+        "startSec": 18.79,
+        "endSec": 33.65
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 3 · Consumo, Eficiência e Transição Justa (22–34 min)",
+        "text": "Aborde o lado da demanda com eficiência energética, PROCEL, geração distribuída e conceito de Transição Energética Justa — combatendo a pobreza energética e evitando novas zonas de sacrifício.",
+        "startSec": 34.1,
+        "endSec": 46.51
+      },
+      {
+        "speaker": "Áudio-Aula · Roteiro",
+        "role": "narrator",
+        "chapter": "Bloco 4 · Eólica Offshore, Hidrogênio Verde no RS e Síntese (34–45 min)",
+        "text": "Discuta o caso dos projetos de eólica offshore e hidrogênio verde no litoral gaúcho e no Porto do Rio Grande, articulando Planejamento Espacial Marinho, pesca e licenciamento. Encerre integrando descarbonização e justiça socioambiental.",
+        "startSec": 46.97,
+        "endSec": 61.97
+      }
+    ]
+  }
+]
