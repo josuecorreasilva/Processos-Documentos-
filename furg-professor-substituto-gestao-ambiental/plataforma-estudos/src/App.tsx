@@ -8,6 +8,7 @@ import { TopicListView } from './components/TopicListView';
 import { TopicDetailView } from './components/TopicDetailView';
 import { RehearsalView } from './components/RehearsalView';
 import { ActionPlanView } from './components/ActionPlanView';
+import { PodcastsView } from './components/PodcastsView';
 import type { AppView } from './types';
 
 export default function App() {
@@ -31,6 +32,8 @@ export default function App() {
     exportProgressJSON,
     importProgressJSON,
     resetProgress,
+    togglePodcastRecall,
+    markPodcastHeard,
   } = useStudyStore();
 
   const handleNavigate = (view: AppView, topicId?: string) => {
@@ -85,6 +88,20 @@ export default function App() {
               onSaveQuiz={(scorePct, answers) => saveQuizAttempt(selectedTopic.id, scorePct, answers)}
               onUpdateRubric={(rubric) => updateRubric(selectedTopic.id, rubric)}
               onUpdateNotes={(notes) => updateNotes(selectedTopic.id, notes)}
+              recalledIds={selectedProgress.podcastRecallIds ?? []}
+              onToggleRecall={(checkId) => togglePodcastRecall(selectedTopic.id, checkId)}
+              onPodcastHeard={(minutes) => markPodcastHeard(selectedTopic.id, minutes)}
+            />
+          )}
+
+          {activeView === 'podcasts' && (
+            <PodcastsView
+              initialTopicId={selectedTopicId}
+              recalledByTopic={Object.fromEntries(
+                Object.entries(data.topics).map(([topicId, progress]) => [topicId, progress.podcastRecallIds ?? []]),
+              )}
+              onToggleRecall={togglePodcastRecall}
+              onHeard={markPodcastHeard}
             />
           )}
 

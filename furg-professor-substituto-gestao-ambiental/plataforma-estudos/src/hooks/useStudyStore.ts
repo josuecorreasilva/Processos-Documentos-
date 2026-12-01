@@ -32,6 +32,7 @@ export function createEmptyTopicProgress(): TopicProgressState {
     rubric: { ...DEFAULT_RUBRIC },
     personalNotes: '',
     lastStudiedISO: null,
+    podcastRecallIds: [],
   };
 }
 
@@ -516,6 +517,57 @@ export function useStudyStore() {
     setData(createInitialStore());
   }, []);
 
+  const togglePodcastRecall = useCallback((topicId: string, checkId: string) => {
+    setData((prev) => {
+      const cur = prev.topics[topicId] ?? createEmptyTopicProgress();
+      const ids = cur.podcastRecallIds ?? [];
+      const next = ids.includes(checkId) ? ids.filter((id) => id !== checkId) : [...ids, checkId];
+      return {
+        ...prev,
+        topics: {
+          ...prev.topics,
+          [topicId]: {
+            ...cur,
+            podcastRecallIds: next,
+            lastStudiedISO: new Date().toISOString(),
+          },
+        },
+      };
+    });
+  }, []);
+
+  const markPodcastHeard = useCallback((topicId: string, minutes: number) => {
+    setData((prev) => {
+      const today = getTodayKey();
+      const already = prev.sessions.some(
+        (session) => session.topicId === topicId && session.dateKey === today && session.activity === 'podcast',
+      );
+      const cur = prev.topics[topicId] ?? createEmptyTopicProgress();
+      return {
+        ...prev,
+        sessions: already
+          ? prev.sessions
+          : [
+              ...prev.sessions,
+              {
+                id: `${Date.now()}-pod`,
+                dateKey: today,
+                topicId,
+                minutes: Math.max(1, Math.round(minutes)),
+                activity: 'podcast' as const,
+              },
+            ],
+        topics: {
+          ...prev.topics,
+          [topicId]: {
+            ...cur,
+            lastStudiedISO: new Date().toISOString(),
+          },
+        },
+      };
+    });
+  }, []);
+
   const metricsByTopic = useMemo(() => {
     const map: Record<string, TopicMetrics> = {};
     for (const topic of STUDY_TOPICS) {
@@ -598,5 +650,7 @@ export function useStudyStore() {
     exportProgressJSON,
     importProgressJSON,
     resetProgress,
+    togglePodcastRecall,
+    markPodcastHeard,
   };
 }

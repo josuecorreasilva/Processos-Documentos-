@@ -1,0 +1,133 @@
+TITLE: Comunidades, atividades e impactos
+BLURB: Aula falada do ponto oito: metabolismo social, cadeias de impacto, vulnerabilidade e a matriz FPEIR na enchente.
+CHECK: desenvolvimento | Diferencie crescimento e desenvolvimento sustentável, com as dimensões de Sachs.
+CHECK: impacto | Defina impacto ambiental e amplie para impacto socioambiental.
+CHECK: setores | Relacione urbanização, agropecuária e porto com seus impactos.
+CHECK: vulnerabilidade | Escreva a fórmula da vulnerabilidade e explique cada termo.
+CHECK: fpeir | Monte a cadeia FPEIR e aplique à enchente de dois mil e vinte e quatro.
+---
+## Abertura
+
+Ponto oito. Inter-relações entre comunidades, atividades humanas e impactos socioambientais. O objetivo geral é analisar como atividades humanas, em diferentes escalas, produzem impactos sobre comunidades e sobre o ambiente, e como a gestão ambiental responde a essa cadeia.
+
+A pergunta de abertura: um desastre como a enchente de dois mil e vinte e quatro no Rio Grande do Sul é um evento puramente natural, ou o resultado de inter-relações entre atividades humanas e o meio? A resposta da aula é a inter-relação. Chuva extrema é um fator. O desastre, na forma como atingiu casas, trabalho e saúde, é socioambiental.
+
+Impacto não é uma mancha no mapa. É o efeito de uma atividade sobre um modo de viver, e o efeito desse modo de viver sobre o ambiente. A comunidade não é plateia. É parte do sistema.
+
+## Sociedade e natureza
+
+Primeiro bloco. Modelos de desenvolvimento.
+
+Há uma ruptura histórica na relação entre sociedade e natureza. Dois conceitos ajudam a nomear a escala dessa ruptura. Antropoceno: a época em que a atividade humana se tornou força geológica. Fronteiras planetárias: os limites do sistema Terra que não convém ultrapassar. As que você cita, porque a aula as destaca: clima, integridade da biosfera, ciclos biogeoquímicos de nitrogênio e de fósforo, mudança no uso do solo, água doce. Não precisa listar as nove fronteiras se não estiver seguro. Precisa não tratar o planeta como cenário ilimitado.
+
+Crescimento econômico não é o mesmo que desenvolvimento sustentável. José Eli da Veiga, dois mil e seis, e Gabriela Scotto, Isabel Carvalho e Roberto Guimarães, dois mil e sete, sustentam essa diferença. Crescer é aumentar produto. Desenvolver, no sentido que a aula usa, é melhorar condições sem destruir a base. Ignacy Sachs desdobra o desenvolvimento em dimensões: social, ambiental, econômica, espacial e cultural. Cinco. Se você só falar nas três clássicas, falta espaço e cultura, e o território costeiro precisa das duas.
+
+Metabolismo social, na linha de Peter May e de Carlos Walter Porto-Gonçalves. A sociedade extrai, transforma, distribui, consome e descarta. Cada etapa gera externalidade. Externalidade é o custo que não entra no preço e cai sobre outro: o bairro, o estuário, a geração seguinte. Gestão ambiental é, em boa parte, trazer essa externalidade para a decisão.
+
+## Atividades e impactos
+
+Segundo bloco. A definição e as cadeias.
+
+A definição técnico-legal de impacto ambiental está na resolução do CONAMA número um, de mil novecentos e oitenta e seis. É a alteração das propriedades físicas, químicas e biológicas do meio, causada por atividade humana, que afeta a saúde, a segurança, o bem-estar, as atividades sociais e econômicas, a biota, a estética e a qualidade dos recursos. A aula pede a ampliação para impacto socioambiental: entram, de modo explícito, os efeitos ecológicos, sanitários, econômicos e culturais sobre as comunidades. Não fique só na definição de oitenta e seis. Dê o passo seguinte.
+
+Três setores e suas cadeias, para falar completos.
+
+Urbanização acelerada e déficit de saneamento. Impermeabilização do solo. Drenagem precária. Esgoto inadequado. Resíduo sólido. Doença de veiculação hídrica. Uma atividade, cinco efeitos encadeados.
+
+Uso intensivo do solo e agropecuária. Erosão. Compactação. Perda de matéria orgânica. Contaminação difusa por agroquímico e por nutriente. Supressão de banhado e de vegetação nativa.
+
+Indústria, mineração e logística portuária e costeira. Efluente. Emissão atmosférica. Dragagem. Alteração hidrodinâmica. Contaminação por elemento-traço.
+
+A tipologia do impacto, para classificar e não só descrever. Positivo ou negativo. Direto ou indireto. Imediato ou tardio. Reversível ou irreversível. Cumulativo. Sinérgico. Cumulativo é a soma. Sinérgico é a combinação que produz efeito maior do que a soma. Dragagem mais ocupação de banhado mais chuva extrema não é três problemas lado a lado. É um efeito que se amplifica.
+
+## Escala e vulnerabilidade
+
+Terceiro bloco. Do global ao bairro.
+
+A cadeia de escalas, dita de uma vez. Desmatamento e emissão global intensificam extremos climáticos. O extremo vira inundação regional. A inundação cai de modo desigual sobre comunidade periférica, ribeirinha e pesqueira. Quem menos contribuiu para a pressão muitas vezes absorve o pior impacto. Isso é injustiça ambiental, e conversa com o ponto seis. Não repita o ponto seis inteiro. Use o conceito e volte para a cadeia.
+
+A fórmula da vulnerabilidade socioambiental. Exposição, vezes sensibilidade, dividido pela capacidade adaptativa. Três termos.
+
+Exposição: o quanto o lugar e a pessoa estão no caminho do perigo. A casa na planície alagável está exposta.
+
+Sensibilidade: o quanto aquele grupo sofre quando o perigo chega. Idoso, criança, quem depende da pesca diária, quem não tem outro abrigo.
+
+Capacidade adaptativa: o quanto se consegue antecipar, responder e se reorganizar. Alerta, renda, rede de apoio, política pública, conhecimento do lugar.
+
+Se a exposição é alta e a capacidade é baixa, a vulnerabilidade sobe. A gestão pode atuar nos três termos. Não só na obra depois do desastre.
+
+## Matriz FPEIR
+
+Quarto bloco. A ferramenta integradora, da OCDE e do programa das Nações Unidas para o meio ambiente. Em português, FPEIR. Forças motrizes, pressões, estado, impactos, respostas. Em inglês, a sigla é D P S I R. Na prova, fale FPEIR e, se quiser, diga que é a mesma cadeia.
+
+Forças motrizes. O modelo econômico, a urbanização, a demanda por mercadoria e por logística. É a causa estrutural, não o cano quebrado.
+
+Pressões. Emissão, desmatamento, impermeabilização, lançamento de efluente. É o que as forças fazem no ambiente, de modo mensurável.
+
+Estado. A qualidade da água, a saúde do solo, a biodiversidade, o regime climático. É como o sistema está.
+
+Impactos. Dano à saúde pública, perda de renda pesqueira ou agrícola, deslocamento de pessoas. É o que o estado alterado faz na vida.
+
+Respostas da gestão ambiental. Ordenamento territorial. Saneamento universal. Conservação de solo e de bacia. Licenciamento. Adaptação climática. Participação comunitária.
+
+O ponto didático do quadro é mostrar onde a gestão intervém. Resposta só em impacto é remediação. Resposta em força motriz e em pressão é prevenção. A atividade da turma pede as duas: pelo menos duas respostas preventivas, atuando em força e pressão, e duas mitigadoras ou adaptativas, atuando em estado e impacto.
+
+Os temas locais para o diagrama: rizicultura irrigada na planície, expansão urbana sobre banhado, atividade portuária, resíduo sólido urbano.
+
+## A enchente
+
+Quinto bloco. Aplicação completa. Maio de dois mil e vinte e quatro, Sul do Rio Grande do Sul. O número que o plano usa: quatrocentos e setenta e oito de quatrocentos e noventa e sete municípios gaúchos afetados. Não transforme o número em troféu de memória se ele te atrapalhar na fala. Use para mostrar escala. Quase todo o estado.
+
+Força motriz: mudança climática global e o modelo de uso do território.
+
+Pressão: uso do solo, supressão de área úmida, impermeabilização urbana.
+
+Estado: alagamento prolongado, mobilização de elemento-traço e de patógeno em solo e em água costeira.
+
+Impacto: risco sanitário, perda de moradia, perda econômica de comunidade ribeirinha.
+
+Resposta: gestão ambiental integrada, saneamento, manejo conservacionista do solo, planejamento urbano que não volte a ocupar do mesmo modo a área alagável.
+
+Se você contar só a água, falta a comunidade. Se contar só a comunidade, falta a cadeia. O FPEIR obriga as duas coisas.
+
+## Tempo da prova
+
+Do zero aos cinco, a pergunta da enchente. Dos cinco aos catorze, antropoceno, fronteiras, Sachs e metabolismo. Dos catorze aos vinte e cinco, os três setores e a vulnerabilidade. Dos vinte e cinco aos trinta e quatro, o FPEIR desenhado no quadro. Dos trinta e quatro aos quarenta, o caso. Dos quarenta aos quarenta e cinco, a síntese.
+
+## Revisão lenta
+
+Antropoceno. Fronteiras: clima, biosfera, nitrogênio e fósforo, uso do solo, água doce.
+
+Crescimento não é desenvolvimento. Veiga. Scotto, Carvalho e Guimarães. Sachs: social, ambiental, econômica, espacial, cultural.
+
+Metabolismo: extrair, transformar, distribuir, consumir, descartar. Externalidade.
+
+Impacto, resolução um do CONAMA, de oitenta e seis. Impacto socioambiental acrescenta comunidade, saúde, trabalho e cultura.
+
+Urbanização: impermeabilização, drenagem, esgoto, resíduo, doença.
+
+Agropecuária: erosão, compactação, matéria orgânica, agroquímico, banhado.
+
+Porto e indústria: efluente, emissão, dragagem, hidrodinâmica, elemento-traço.
+
+Tipos: direto, indireto, imediato, tardio, reversível, irreversível, cumulativo, sinérgico.
+
+Vulnerabilidade igual a exposição, vezes sensibilidade, dividido pela capacidade adaptativa.
+
+FPEIR. Força. Pressão. Estado. Impacto. Resposta.
+
+Enchente de dois mil e vinte e quatro. Quatrocentos e setenta e oito municípios. Lagoa dos Patos. Canal São Gonçalo.
+
+## Fixação falada
+
+Primeira. Diga as cinco dimensões de Sachs. Social, ambiental, econômica, espacial, cultural.
+
+Segunda. O que a resolução um de oitenta e seis não esgota? Ela define impacto ambiental. O ponto pede o socioambiental: o efeito sobre a comunidade, a saúde, a renda e a cultura.
+
+Terceira. Recite a fórmula. Exposição vezes sensibilidade, dividido pela capacidade adaptativa.
+
+Quarta. Onde está a prevenção no FPEIR? Nas respostas que atuam na força motriz e na pressão, não só no impacto já sofrido.
+
+Quinta. Monte a enchente em cinco palavras, na ordem. Clima e modelo de uso. Supressão de área úmida. Água e solo contaminados pelo alagamento. Casa e renda. Saneamento, solo e planejamento.
+
+O ponto oito está fixado quando você desenha a cadeia no quadro e aponta, com o dedo, o lugar da prevenção e o lugar da remediação.

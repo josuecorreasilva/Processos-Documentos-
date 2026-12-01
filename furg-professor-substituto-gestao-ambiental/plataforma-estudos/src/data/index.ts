@@ -14,3 +14,4 @@ export const STUDY_TOPICS: StudyTopic[] = (rawTopics as Omit<StudyTopic, 'flashc
 );
 
 export * from './studyExtras';
+export { PODCASTS, podcastByTopic, formatClock } from './podcasts';

@@ -1,0 +1,2606 @@
+[
+  {
+    "id": "ponto-01",
+    "number": 1,
+    "title": "Extensão na formação em Gestão Ambiental",
+    "blurb": "Aula falada do ponto um: fundamentos, normas, metodologias, caso de Rio Grande e ficha de fixação.",
+    "src": "/podcasts/ponto-01.mp3",
+    "durationSeconds": 1020.36,
+    "checks": [
+      {
+        "id": "freire",
+        "prompt": "Diferencie extensão difusionista e extensão dialógica, com Freire."
+      },
+      {
+        "id": "forproex",
+        "prompt": "Diga as cinco diretrizes do FORPROEX, sem consultar."
+      },
+      {
+        "id": "normas",
+        "prompt": "Cite PNE, Resolução do CNE, instrução da FURG e resolução do curso."
+      },
+      {
+        "id": "modalidades",
+        "prompt": "Liste as cinco modalidades de ação extensionista."
+      },
+      {
+        "id": "ega",
+        "prompt": "Diga a carga de Extensão em Gestão Ambiental um a quatro e o total."
+      },
+      {
+        "id": "arco",
+        "prompt": "Recite as cinco etapas do Arco de Maguerez, na ordem."
+      },
+      {
+        "id": "caso",
+        "prompt": "Relacione Vila São Miguel, água subterrânea e a enchente de dois mil e vinte e quatro."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Abertura",
+        "startSeconds": 0.0,
+        "paragraphs": [
+          {
+            "text": "Ponto um. Extensão na formação em Gestão Ambiental. Este episódio percorre o conteúdo inteiro do ponto, no ritmo de uma aula de revisão. Não é um resumo de um minuto. É para ouvir com o texto aberto, repetir os nomes em voz alta e, no final, responder a ficha sem olhar.",
+            "startSeconds": 0.0
+          },
+          {
+            "text": "O objetivo geral que você precisa sustentar na prova é este: compreender a importância formativa e socioambiental da extensão universitária na Gestão Ambiental, dominando diretrizes normativas, metodologias participativas e estratégias de planejamento, desenvolvimento e avaliação de ações junto à sociedade.",
+            "startSeconds": 20.424
+          },
+          {
+            "text": "Guarde a pergunta que abre a aula. Extensão é levar conhecimento pronto à comunidade, ou construir soluções com ela? A resposta certa não é um meio-termo vazio. A resposta certa é a segunda. E você vai mostrar isso com norma, método e um território real: Rio Grande e a Zona Sul do Rio Grande do Sul.",
+            "startSeconds": 43.512
+          }
+        ]
+      },
+      {
+        "title": "Fundamentos",
+        "startSeconds": 65.904,
+        "paragraphs": [
+          {
+            "text": "Primeiro bloco. Fundamentos e importância da extensão na formação do tecnólogo.",
+            "startSeconds": 65.904
+          },
+          {
+            "text": "O artigo duzentos e sete da Constituição diz que as universidades gozam de autonomia e obedecem ao princípio de indissociabilidade entre ensino, pesquisa e extensão. Fixa esta frase: extensão não é atividade extra. É parte do que define a universidade pública. Sem extensão, o ensino de Gestão Ambiental fica de laboratório e de sala, sem o território que a profissão vai gerir.",
+            "startSeconds": 73.128
+          },
+          {
+            "text": "Paulo Freire, no livro Extensão ou comunicação, critica o modelo vertical. Nesse modelo, a universidade detém o saber e a comunidade recebe. É o modelo assistencialista e difusionista. A extensão dialógica inverte o gesto. Há comunicação, coparticipação e construção conjunta. Se a sua aula só celebrar a universidade que ensina o bairro, você perde o ponto. O domínio está em mostrar a diferença e escolher o segundo modelo com argumento.",
+            "startSeconds": 101.112
+          },
+          {
+            "text": "O Fórum de Pró-Reitores de Extensão, o FORPROEX, organiza cinco diretrizes. Repita devagar. Primeira: interação dialógica. Segunda: interdisciplinaridade e interprofissionalidade. Terceira: indissociabilidade entre ensino, pesquisa e extensão. Quarta: impacto na formação do estudante. Quinta: impacto e transformação social. São cinco. Não são três. Não troque o nome da quarta pela quinta. A quarta olha para quem estuda. A quinta olha para a sociedade.",
+            "startSeconds": 133.968
+          },
+          {
+            "text": "Na prática extensionista, o tecnólogo em Gestão Ambiental desenvolve escuta qualificada, leitura territorial, mediação, trabalho em equipe e responsabilidade ética. Essas competências não são enfeite de slide. São o que a banca pode cobrar quando perguntar o que a extensão forma, além de cumprir carga horária.",
+            "startSeconds": 170.568
+          }
+        ]
+      },
+      {
+        "title": "Marco legal",
+        "startSeconds": 193.68,
+        "paragraphs": [
+          {
+            "text": "Segundo bloco. O marco da curricularização, até chegar na FURG.",
+            "startSeconds": 193.68
+          },
+          {
+            "text": "A Lei número treze mil e cinco, de dois mil e catorze, é o Plano Nacional de Educação, vigente de dois mil e catorze a dois mil e vinte e quatro. A meta doze, estratégia doze ponto sete, empurra a extensão para dentro da graduação. A norma que operacionaliza isso no ensino superior é a Resolução do Conselho Nacional de Educação, Câmara de Educação Superior, número sete, de dezoito de dezembro de dois mil e dezoito. O número que você não pode esquecer: no mínimo dez por cento da carga horária total do curso em extensão.",
+            "startSeconds": 200.304
+          },
+          {
+            "text": "Dentro da FURG, a Instrução Normativa da Pró-Reitoria de Extensão e Cultura, número zero um, de dois mil e vinte e dois, organiza a execução. A Resolução do COEPEA, número vinte e três, de dois mil e vinte e três, altera o currículo do Curso Superior de Tecnologia em Gestão Ambiental e efetiva essa curricularização no Instituto de Oceanografia.",
+            "startSeconds": 237.24
+          },
+          {
+            "text": "A arquitetura do curso cria quatro componentes cem por cento extensionistas. Extensão em Gestão Ambiental um, sessenta horas. Extensão em Gestão Ambiental dois, quarenta e cinco horas. Extensão em Gestão Ambiental três, sessenta horas. Extensão em Gestão Ambiental quatro, quarenta e cinco horas. Soma: duzentas e dez horas. A progressão não é repetir a mesma oficina quatro vezes. É um arco que vai do diagnóstico à intervenção e à avaliação.",
+            "startSeconds": 262.248
+          },
+          {
+            "text": "Existem cinco modalidades de ação extensionista. Grave a lista fechada. Programas. Projetos. Cursos e oficinas. Eventos. Prestação de serviços em extensão. Uma palestra avulsa não cumpre a curricularização. Cumpre quando o estudante entra em contato com um território, escuta um problema e devolve uma ação que possa ser avaliada.",
+            "startSeconds": 295.56
+          }
+        ]
+      },
+      {
+        "title": "Metodologias",
+        "startSeconds": 321.552,
+        "paragraphs": [
+          {
+            "text": "Terceiro bloco. Metodologias. Aqui está o miolo da aula, e o que você desenha no quadro.",
+            "startSeconds": 321.552
+          },
+          {
+            "text": "A metodologia da problematização, o Arco de Maguerez, é o eixo de Extensão em Gestão Ambiental um a quatro. Cinco etapas, nesta ordem, sem inverter. Etapa um: observação da realidade. Etapa dois: pontos-chave. Etapa três: teorização. Etapa quatro: hipóteses de solução. Etapa cinco: aplicação à realidade. Observe que a teoria não abre o arco. A realidade abre. A teoria entra no meio, para iluminar os pontos-chave, e não para substituir o que a comunidade já vive.",
+            "startSeconds": 329.952
+          },
+          {
+            "text": "Como explicar cada etapa em uma frase de prova. Observação da realidade: ir ao lugar, ver o saneamento, a água, o solo, quem mora, quem decide. Pontos-chave: escolher o que é central, e não listar tudo. Teorização: buscar o conceito e a norma que explicam aquele ponto. Hipóteses de solução: propor caminhos com a comunidade, não para ela. Aplicação à realidade: executar, devolver e deixar rastro avaliável.",
+            "startSeconds": 367.824
+          },
+          {
+            "text": "Ao lado do arco, use a pesquisa-ação participativa, na linha de Michel Thiollent. Pesquisa-ação não é pesquisar e depois, se sobrar tempo, agir. A ação e a investigação andam juntas, com os sujeitos do território.",
+            "startSeconds": 399.168
+          },
+          {
+            "text": "As ferramentas de diagnóstico participativo, na linha de Frans Geilfus, dão método à escuta. Cinco ferramentas que cabem na boca. Caminhada transversal. Mapeamento participativo. Árvore de problemas. Matriz FOFA, também chamada SWOT comunitária. Oficinas diagnósticas. Educação popular e cartografia social entram quando o mapa oficial não mostra o que o bairro sabe: o ponto de alagamento, a mina, o caminho do resíduo.",
+            "startSeconds": 415.176
+          },
+          {
+            "text": "Se a banca pedir um exemplo de aplicação nas quatro disciplinas, amarre assim. Em Extensão um, observação e pontos-chave. Em Extensão dois, teorização e escolha de ferramenta. Em Extensão três, hipóteses e execução. Em Extensão quatro, avaliação, devolução e impacto. O arco não se esgota numa disciplina. Ele atravessa a trilha.",
+            "startSeconds": 447.456
+          }
+        ]
+      },
+      {
+        "title": "Planejar, executar, avaliar",
+        "startSeconds": 473.112,
+        "paragraphs": [
+          {
+            "text": "Quarto bloco. Estratégias de planejamento, execução e avaliação.",
+            "startSeconds": 473.112
+          },
+          {
+            "text": "O erro clássico é o projeto de gabinete. A demanda já chega escrita pela universidade, e a comunidade só assina a lista de presença. A correção é a construção conjunta da demanda, com pactuação. Quem pactua: lideranças comunitárias, escolas, poder público e terceiro setor. Sem pactuação, a extensão volta a ser difusionista, mesmo com linguagem participativa no papel.",
+            "startSeconds": 479.496
+          },
+          {
+            "text": "A estrutura de um projeto de extensão, na ordem em que você deve falar, tem oito peças. Diagnóstico. Objetivos. Público parceiro. Metodologia. Cronograma. Gestão de riscos. Comunicação. Plano de devolução social. A devolução não é um apêndice. É o momento em que o saber produzido volta para quem abriu a porta.",
+            "startSeconds": 507.432
+          },
+          {
+            "text": "A avaliação é contínua e participativa. Baibich e Arco-Verde trabalham a avaliação de programas e projetos de extensão. Malzyner e colegas, no campo da educação ambiental, ajudam a planejar e avaliar sem reduzir tudo a um sorriso na foto. Use três famílias de indicador. Indicador de processo: a escuta aconteceu, a oficina ocorreu, o diário de campo existe. Indicador de resultado: o diagnóstico ficou pronto, a ação foi executada. Indicador de impacto: houve mudança socioambiental e mudança na formação do estudante. Processo, resultado, impacto. Três palavras.",
+            "startSeconds": 533.496
+          },
+          {
+            "text": "No curso, Extensão em Gestão Ambiental um a quatro trabalha com o sistema apto ou não apto. A avaliação formativa cabe em portfólio e diário de campo, rubrica de participação dialógica, qualidade técnica do diagnóstico ou do plano, e relatório crítico de autoavaliação com devolução social.",
+            "startSeconds": 576.864
+          }
+        ]
+      },
+      {
+        "title": "Caso de Rio Grande",
+        "startSeconds": 599.04,
+        "paragraphs": [
+          {
+            "text": "Quinto bloco. O caso regional. Sem caso, o ponto fica genérico e a banca de um instituto de oceanografia sente a falta do território.",
+            "startSeconds": 599.04
+          },
+          {
+            "text": "Três referências, três funções diferentes. Não as misture.",
+            "startSeconds": 610.224
+          },
+          {
+            "text": "Lemos, dois mil e catorze, faz o diagnóstico socioambiental do bairro Vila São Miguel, em Rio Grande. Use quando precisar mostrar leitura de bairro, atores e problema localizado. Não invente dados que o trabalho não pede que você decore. Use a função: diagnóstico participativo de um território urbano da cidade.",
+            "startSeconds": 616.224
+          },
+          {
+            "text": "Baumgarten e colegas, dois mil e quinze, na própria FURG, mostram extensão universitária na avaliação e na melhoria da qualidade da água subterrânea consumida por uma comunidade com carência de água potável. Use quando o ponto precisar de água, saúde e ação, não só de discurso. Aqui a extensão mede, interpreta e intervém.",
+            "startSeconds": 639.264
+          },
+          {
+            "text": "O terceiro fio é a enchente de dois mil e vinte e quatro e o período seguinte, na bacia da Lagoa dos Patos e no Canal São Gonçalo. Saneamento, drenagem, solo, água e vulnerabilidade climática. O caso que você conduz em sala pode ser este: qualidade da água e drenagem numa comunidade costeira de Rio Grande, depois da inundação. A atividade da turma aplica as duas primeiras etapas do arco. Observação da realidade e atores. Três pontos-chave priorizados. Uma ferramenta de diagnóstico escolhida e justificada. Pode ser alagamento, resíduo ou acesso à água.",
+            "startSeconds": 663.408
+          }
+        ]
+      },
+      {
+        "title": "Como conduzir os quarenta e cinco minutos",
+        "startSeconds": 704.736,
+        "paragraphs": [
+          {
+            "text": "Sexto bloco. O tempo da prova. Mínimo vinte e cinco, máximo cinquenta, alvo entre quarenta e quatro e quarenta e seis minutos. Não enrole a abertura e não deixe o caso para o último minuto.",
+            "startSeconds": 704.736
+          },
+          {
+            "text": "Do zero aos cinco: a pergunta disparadora e o objetivo. Dos cinco aos quinze: Constituição, Freire e as cinco diretrizes. Dos quinze aos vinte e três: as normas e a trilha de duzentas e dez horas. Dos vinte e três aos trinta e quatro: o arco desenhado no quadro, Geilfus e a avaliação. Dos trinta e quatro aos quarenta e um: o caso de água e saneamento. Dos quarenta e um aos quarenta e cinco: quatro mensagens e a abertura para a banca.",
+            "startSeconds": 719.592
+          },
+          {
+            "text": "As quatro mensagens, para fechar de cor. Um: extensão é indissociável, não é extra. Dois: o modelo é dialógico, não difusionista. Três: dez por cento é piso legal, e na FURG isso virou quatro componentes. Quatro: método sem território é slide; território sem método é passeio.",
+            "startSeconds": 752.016
+          }
+        ]
+      },
+      {
+        "title": "Revisão lenta",
+        "startSeconds": 774.648,
+        "paragraphs": [
+          {
+            "text": "Agora a mesma espinha, devagar, para gravar. Repita comigo, em voz baixa.",
+            "startSeconds": 774.648
+          },
+          {
+            "text": "Artigo duzentos e sete. Indissociabilidade entre ensino, pesquisa e extensão.",
+            "startSeconds": 781.656
+          },
+          {
+            "text": "Freire. Extensão ou comunicação. Contra o modelo vertical.",
+            "startSeconds": 789.192
+          },
+          {
+            "text": "Cinco diretrizes do FORPROEX. Interação dialógica. Interdisciplinaridade e interprofissionalidade. Indissociabilidade. Impacto na formação do estudante. Impacto e transformação social.",
+            "startSeconds": 795.552
+          },
+          {
+            "text": "Lei treze mil e cinco, de dois mil e catorze. Meta doze, estratégia doze ponto sete.",
+            "startSeconds": 811.728
+          },
+          {
+            "text": "Resolução CNE, CES, número sete, de dois mil e dezoito. Mínimo de dez por cento.",
+            "startSeconds": 819.792
+          },
+          {
+            "text": "Instrução normativa da pró-reitoria de extensão, número zero um, de dois mil e vinte e dois.",
+            "startSeconds": 827.856
+          },
+          {
+            "text": "Resolução COEPEA número vinte e três, de dois mil e vinte e três. Curso de Gestão Ambiental.",
+            "startSeconds": 835.608
+          },
+          {
+            "text": "Cinco modalidades. Programas. Projetos. Cursos e oficinas. Eventos. Prestação de serviços.",
+            "startSeconds": 843.696
+          },
+          {
+            "text": "Extensão um, sessenta. Extensão dois, quarenta e cinco. Extensão três, sessenta. Extensão quatro, quarenta e cinco. Total, duzentas e dez.",
+            "startSeconds": 854.064
+          },
+          {
+            "text": "Arco de Maguerez. Observação da realidade. Pontos-chave. Teorização. Hipóteses de solução. Aplicação à realidade.",
+            "startSeconds": 867.0
+          },
+          {
+            "text": "Thiollent, pesquisa-ação. Geilfus, caminhada, mapa, árvore de problemas, matriz FOFA, oficina.",
+            "startSeconds": 878.352
+          },
+          {
+            "text": "Oito peças do projeto. Diagnóstico, objetivos, público parceiro, metodologia, cronograma, riscos, comunicação, devolução.",
+            "startSeconds": 887.112
+          },
+          {
+            "text": "Três indicadores. Processo, resultado, impacto.",
+            "startSeconds": 898.224
+          },
+          {
+            "text": "Três estudos. Lemos, Vila São Miguel. Baumgarten, água subterrânea. Enchente de dois mil e vinte e quatro, Lagoa dos Patos e Canal São Gonçalo.",
+            "startSeconds": 903.624
+          }
+        ]
+      },
+      {
+        "title": "Fixação falada",
+        "startSeconds": 915.936,
+        "paragraphs": [
+          {
+            "text": "Ficha final. Eu pergunto. Você responde. Depois eu confirmo.",
+            "startSeconds": 915.936
+          },
+          {
+            "text": "Primeira. Qual é o erro do modelo difusionista? Tratar a comunidade como receptora de um saber pronto. Freire chama a alternativa de comunicação.",
+            "startSeconds": 922.8
+          },
+          {
+            "text": "Segunda. Quais são as cinco diretrizes? Interação dialógica. Interdisciplinaridade e interprofissionalidade. Indissociabilidade. Impacto na formação. Impacto e transformação social.",
+            "startSeconds": 934.728
+          },
+          {
+            "text": "Terceira. Qual resolução nacional fixa os dez por cento, e qual resolução da FURG altera o curso? A resolução sete de dois mil e dezoito, do Conselho Nacional de Educação. A resolução vinte e três de dois mil e vinte e três, do COEPEA.",
+            "startSeconds": 950.856
+          },
+          {
+            "text": "Quarta. Qual é a ordem do arco? Observar. Eleger pontos-chave. Teorizar. Levantar hipóteses. Aplicar.",
+            "startSeconds": 969.408
+          },
+          {
+            "text": "Quinta. Por que a teorização não é a primeira etapa? Porque o arco começa na realidade. A teoria explica o ponto-chave. Não substitui a observação.",
+            "startSeconds": 980.184
+          },
+          {
+            "text": "Sexta. O que Baumgarten permite dizer que um diagnóstico de bairro sozinho não diz? Que a extensão pode avaliar e melhorar a qualidade da água que a comunidade consome.",
+            "startSeconds": 992.784
+          },
+          {
+            "text": "Se você travou em alguma, volte ao capítulo correspondente e ouça de novo. O ponto um está fixado quando você desenha o arco no quadro e pendura nele a norma, a trilha de duzentas e dez horas e um caso de Rio Grande, sem consultar o slide.",
+            "startSeconds": 1005.816
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ponto-02",
+    "number": 2,
+    "title": "Educação ambiental nos três setores",
+    "blurb": "Aula falada do ponto dois: marcos, macrotendências, limites e possibilidades no público, no privado e no terceiro setor.",
+    "src": "/podcasts/ponto-02.mp3",
+    "durationSeconds": 854.856,
+    "checks": [
+      {
+        "id": "marcos",
+        "prompt": "Cite Constituição, PNEA, decreto, ProNEA e a instrução do IBAMA."
+      },
+      {
+        "id": "tendencias",
+        "prompt": "Diferencie as três macrotendências da educação ambiental."
+      },
+      {
+        "id": "publico",
+        "prompt": "Diga um limite e uma possibilidade da educação ambiental na gestão pública."
+      },
+      {
+        "id": "privado",
+        "prompt": "Explique o risco de greenwashing no setor privado."
+      },
+      {
+        "id": "terceiro",
+        "prompt": "Diga o que o terceiro setor alcança e o que o limita."
+      },
+      {
+        "id": "caso",
+        "prompt": "Aplique o ponto a um programa no estuário da Lagoa dos Patos."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Abertura",
+        "startSeconds": 0.0,
+        "paragraphs": [
+          {
+            "text": "Ponto dois. Educação ambiental na gestão pública, na gestão privada e no terceiro setor. A ementa da disciplina Educação na Gestão Ambiental, código onze mil cento e treze, não trata a educação ambiental como enfeite nem como palestra de sensibilização. Trata como dimensão pedagógica e política dos processos de decisão.",
+            "startSeconds": 0.0
+          },
+          {
+            "text": "O objetivo geral é analisar, com crítica, a importância, os limites e as possibilidades da educação ambiental como processo pedagógico e político-institucional, integrado à gestão ambiental nas três esferas. Se a sua aula falar só de escola, ou só de licenciamento, o enunciado não foi respondido. O enunciado pede as três esferas, e em cada uma pede importância, limite e possibilidade.",
+            "startSeconds": 24.072
+          },
+          {
+            "text": "A pergunta que abre a aula: distribuir folheto e fazer palestra sobre coleta seletiva basta para fazer educação na gestão ambiental? A resposta é não. E você vai mostrar por quê, com marco legal, com macrotendência e com um caso do porto e da costa de Rio Grande.",
+            "startSeconds": 52.728
+          }
+        ]
+      },
+      {
+        "title": "Marcos e concepções",
+        "startSeconds": 71.712,
+        "paragraphs": [
+          {
+            "text": "Primeiro bloco. Onde a educação ambiental encontra a gestão.",
+            "startSeconds": 71.712
+          },
+          {
+            "text": "O artigo duzentos e vinte e cinco da Constituição, no parágrafo primeiro, inciso seis, incumbe o poder público de promover a educação ambiental em todos os níveis de ensino e a conscientização pública para a preservação do meio ambiente. Isso tira a educação ambiental do voluntarismo. Coloca como dever.",
+            "startSeconds": 77.544
+          },
+          {
+            "text": "A lei número nove mil setecentos e noventa e cinco, de vinte e sete de abril de mil novecentos e noventa e nove, institui a Política Nacional de Educação Ambiental, a PNEA. O decreto número quatro mil duzentos e oitenta e um, de dois mil e dois, regulamenta essa lei. O Programa Nacional de Educação Ambiental, o ProNEA, é o desdobramento programático. Não confunda os três. Lei cria a política. Decreto regulamenta. Programa organiza a ação.",
+            "startSeconds": 99.864
+          },
+          {
+            "text": "No licenciamento federal, a Instrução Normativa do IBAMA número dois, de vinte e sete de março de dois mil e doze, estabelece as bases técnicas dos programas de educação ambiental apresentados como medida mitigadora ou compensatória. Fixa o nome: instrução número dois, de dois mil e doze. É o texto que impede tratar o programa educativo do licenciamento como um panfleto anexado ao estudo.",
+            "startSeconds": 132.912
+          },
+          {
+            "text": "José Silva Quintas, com Gomes e Uema, no trabalho do IBAMA de dois mil e seis, formula a educação no processo de gestão ambiental. A sigla que o curso usa é E P G A. A ideia, dita por extenso, é educar para a participação qualificada nas decisões sobre acesso, uso e controle dos recursos ambientais. Educação ambiental, nesse sentido, não acontece depois da decisão. Acontece dentro dela.",
+            "startSeconds": 161.472
+          }
+        ]
+      },
+      {
+        "title": "Três macrotendências",
+        "startSeconds": 191.424,
+        "paragraphs": [
+          {
+            "text": "Segundo bloco. As macrotendências político-pedagógicas. Layrargues e Lima, em dois mil e catorze, organizam três. Loureiro sustenta a terceira com densidade crítica. Você precisa distinguir as três sem caricatura, e dizer o que cada uma faz dentro de um programa de gestão.",
+            "startSeconds": 191.424
+          },
+          {
+            "text": "A primeira é a conservacionista. O foco é a natureza a proteger, a conduta individual, o amor ao verde. Importa na sensibilização. O limite é não chegar na decisão econômica e política que produz o dano.",
+            "startSeconds": 212.328
+          },
+          {
+            "text": "A segunda é a pragmática. O foco é o consumo, o resíduo, a ecoeficiência, o comportamento que reduz desperdício. Cabe em empresa e em campanha pública. O limite é individualizar um problema que é de infraestrutura, de matriz produtiva e de política.",
+            "startSeconds": 228.36
+          },
+          {
+            "text": "A terceira é a crítica, também chamada emancipatória, na linha de Carlos Frederico Loureiro. O foco é a participação, a desigualdade, o conflito e a transformação das condições que geram o dano. É a tendência que conversa com Quintas, porque entra no processo de gestão.",
+            "startSeconds": 247.32
+          },
+          {
+            "text": "Na prova, não declare uma tendência vencedora e jogue as outras no lixo. Mostre que um programa real mistura traços, e que o critério de qualidade é este: o programa supera o caráter pontual e legitimador, e promove participação qualificada e controle social. Se ele só legitima uma obra já decidida, falhou, ainda que a linguagem seja bonita.",
+            "startSeconds": 266.592
+          }
+        ]
+      },
+      {
+        "title": "Setor público",
+        "startSeconds": 291.384,
+        "paragraphs": [
+          {
+            "text": "Terceiro bloco. Educação ambiental na gestão pública.",
+            "startSeconds": 291.384
+          },
+          {
+            "text": "Os espaços onde ela aparece, e que você deve conseguir listar: programas de educação ambiental no licenciamento. Conselhos de meio ambiente. Comitês de bacia hidrográfica. Planos de manejo de unidades de conservação. Planos municipais de saneamento básico e de resíduos sólidos.",
+            "startSeconds": 296.952
+          },
+          {
+            "text": "A importância: sem educação ambiental, o instrumento público vira técnica de gabinete. Com ela, o dado técnico pode ser democratizado e o controle social fica mais forte.",
+            "startSeconds": 318.624
+          },
+          {
+            "text": "As possibilidades, em três verbos. Fortalecer o controle social. Democratizar a informação técnica. Mediar, de forma preventiva, a assimetria entre quem é afetado e quem empreende.",
+            "startSeconds": 332.16
+          },
+          {
+            "text": "Os limites, em quatro nomes. Descontinuidade político-administrativa: muda o governo, morre o programa. Subfinanciamento. Tecnicismo burocrático. Redução da educação ambiental ao cumprimento formal de uma condicionante. Dizer que a condicionante foi entregue não é dizer que alguém aprendeu a participar da decisão.",
+            "startSeconds": 347.112
+          }
+        ]
+      },
+      {
+        "title": "Setor privado",
+        "startSeconds": 370.752,
+        "paragraphs": [
+          {
+            "text": "Quarto bloco. Educação ambiental na gestão privada.",
+            "startSeconds": 370.752
+          },
+          {
+            "text": "Os espaços: o sistema de gestão ambiental, na norma ISO catorze mil e um, no item de competência e conscientização. A capacitação de quem trabalha. Os programas de ecoeficiência. As condicionantes do licenciamento que a empresa executa. As agendas chamadas E S G. Alexandre Pedrini organiza a bibliografia de educação ambiental empresarial no Brasil, e também a de educação ambiental marinha e costeira. Use os dois livros para funções diferentes. O empresarial explica a firma. O costeiro explica Rio Grande.",
+            "startSeconds": 376.2
+          },
+          {
+            "text": "As possibilidades: mudar cultura organizacional, prevenir passivo, aumentar segurança operacional, mobilizar cadeia produtiva e financiar projeto no território.",
+            "startSeconds": 414.336
+          },
+          {
+            "text": "Os limites: instrumentalização mercadológica, o que se chama de greenwashing, maquiagem verde. Foco restrito à mudança de comportamento individual, sem questionar o modelo produtivo. Baixa autonomia crítica das equipes internas, que não podem dizer que o processo é o problema.",
+            "startSeconds": 427.32
+          },
+          {
+            "text": "Uma frase de prova: certificação e treinamento não são, por si, educação ambiental crítica. Viram educação ambiental quando a equipe pode questionar o processo, e não só cumprir o procedimento.",
+            "startSeconds": 447.552
+          }
+        ]
+      },
+      {
+        "title": "Terceiro setor",
+        "startSeconds": 462.624,
+        "paragraphs": [
+          {
+            "text": "Quinto bloco. Educação ambiental no terceiro setor.",
+            "startSeconds": 462.624
+          },
+          {
+            "text": "Quem atua: organizações não governamentais ambientalistas, institutos socioambientais, associações de pescadores, de catadores e de moradores, coletivos educadores e redes. Dois nomes regionais para não falar no abstrato: a REASul, rede de educação ambiental do Sul, e o CEA da FURG, o núcleo que a universidade reconhece nesse campo.",
+            "startSeconds": 468.072
+          },
+          {
+            "text": "As possibilidades: capilaridade territorial, vínculo de confiança com a comunidade, inovação de método, defesa de grupos vulnerabilizados e incidência política, o advocacy.",
+            "startSeconds": 494.304
+          },
+          {
+            "text": "Os limites: dependência de edital e de financiamento intermitente, inclusive de recurso privado com conflito de interesse. Fragilidade de escala. Sobrecarga institucional. Uma associação que sabe o território pode não ter equipe para estar em todos os conselhos. Reconhecer esse limite é mais maduro do que romantizar a organização comunitária.",
+            "startSeconds": 508.416
+          }
+        ]
+      },
+      {
+        "title": "Caso e critérios",
+        "startSeconds": 534.096,
+        "paragraphs": [
+          {
+            "text": "Sexto bloco. Como as três esferas se articulam sem capturar a autonomia pedagógica da educação ambiental. Governança intersetorial não é a empresa pagar a organização para falar bem da obra, nem o órgão reduzir o programa a uma lista de presença. É cada esfera entrar com o seu instrumento, e a educação ambiental guardar o direito de criticar.",
+            "startSeconds": 534.096
+          },
+          {
+            "text": "O caso do ponto é o conjunto de programas de educação ambiental no complexo portuário e industrial e na zona costeira de Rio Grande, no estuário da Lagoa dos Patos. Contraste dois desenhos. O primeiro é a ação meramente informativa: palestra, folheto, visita. O segundo é o programa participativo, voltado a comunidades pesqueiras e a bairros do entorno, no espírito de Pedrini para a educação marinha e costeira, e de Quintas para a educação dentro da gestão.",
+            "startSeconds": 559.44
+          },
+          {
+            "text": "Critérios contra o greenwashing e contra o formalismo, para a atividade da turma. O grupo classifica um programa real segundo a macrotendência predominante e propõe três ajustes para ampliar o potencial crítico e participativo. A avaliação olha o quadro diagnóstico, a fundamentação na PNEA, na instrução do IBAMA e na concepção de Quintas, e a viabilidade crítica das recomendações.",
+            "startSeconds": 592.08
+          }
+        ]
+      },
+      {
+        "title": "Tempo da prova",
+        "startSeconds": 619.68,
+        "paragraphs": [
+          {
+            "text": "Do zero aos cinco, a pergunta do folheto. Dos cinco aos catorze, Constituição, PNEA, Quintas e as três macrotendências. Dos catorze aos trinta e um, a matriz no quadro: três esferas, e em cada uma importância, limite e possibilidade. Dos trinta e um aos quarenta, o caso do porto e da costa. Dos quarenta aos quarenta e cinco, três teses.",
+            "startSeconds": 619.68
+          },
+          {
+            "text": "As três teses. Um: educação ambiental é processo de gestão, não apêndice. Dois: cada setor tem instrumento, limite e possibilidade próprios. Três: qualidade se mede pela participação, não pela peça gráfica.",
+            "startSeconds": 645.864
+          }
+        ]
+      },
+      {
+        "title": "Revisão lenta",
+        "startSeconds": 663.6,
+        "paragraphs": [
+          {
+            "text": "Repita a espinha.",
+            "startSeconds": 663.6
+          },
+          {
+            "text": "Artigo duzentos e vinte e cinco, parágrafo primeiro, inciso seis.",
+            "startSeconds": 666.48
+          },
+          {
+            "text": "Lei nove mil setecentos e noventa e cinco, de mil novecentos e noventa e nove. PNEA.",
+            "startSeconds": 672.984
+          },
+          {
+            "text": "Decreto quatro mil duzentos e oitenta e um, de dois mil e dois.",
+            "startSeconds": 680.952
+          },
+          {
+            "text": "ProNEA. Programa, não lei.",
+            "startSeconds": 686.736
+          },
+          {
+            "text": "Instrução normativa do IBAMA número dois, de dois mil e doze. Programas no licenciamento federal.",
+            "startSeconds": 690.84
+          },
+          {
+            "text": "Quintas. Educação no processo de gestão ambiental. Participação qualificada sobre acesso, uso e controle.",
+            "startSeconds": 699.192
+          },
+          {
+            "text": "Layrargues e Lima. Conservacionista. Pragmática. Crítica.",
+            "startSeconds": 708.6
+          },
+          {
+            "text": "Loureiro. A crítica emancipatória.",
+            "startSeconds": 715.416
+          },
+          {
+            "text": "Pedrini. Empresarial, e marinha e costeira.",
+            "startSeconds": 719.712
+          },
+          {
+            "text": "Público. Licenciamento, conselho, comitê, plano de manejo, saneamento. Limite: descontinuidade, dinheiro curto, tecnicismo, condicionante formal.",
+            "startSeconds": 724.824
+          },
+          {
+            "text": "Privado. ISO catorze mil e um, capacitação, ecoeficiência, condicionante, agenda E S G. Limite: greenwashing.",
+            "startSeconds": 737.952
+          },
+          {
+            "text": "Terceiro setor. Capilaridade e confiança. Limite: edital e escala. REASul e CEA da FURG.",
+            "startSeconds": 748.368
+          },
+          {
+            "text": "Caso. Estuário da Lagoa dos Patos. Programa informativo contra programa participativo com pesca e bairro.",
+            "startSeconds": 758.352
+          }
+        ]
+      },
+      {
+        "title": "Fixação falada",
+        "startSeconds": 767.832,
+        "paragraphs": [
+          {
+            "text": "Primeira pergunta. A PNEA é a lei, o decreto ou o programa? A lei nove mil setecentos e noventa e cinco. O decreto regulamenta. O ProNEA é o programa.",
+            "startSeconds": 767.832
+          },
+          {
+            "text": "Segunda. O que Quintas acrescenta a uma palestra de sensibilização? A educação dentro da decisão, sobre acesso, uso e controle dos recursos.",
+            "startSeconds": 781.272
+          },
+          {
+            "text": "Terceira. Dê um limite do setor público que não serve para o privado. A descontinuidade político-administrativa. No privado, o limite típico é o greenwashing e a baixa autonomia crítica da equipe.",
+            "startSeconds": 793.368
+          },
+          {
+            "text": "Quarta. Por que uma associação de pescadores não substitui o órgão ambiental? Porque o terceiro setor tem capilaridade e confiança, mas tem limite de escala, de financiamento e de competência legal. A articulação não apaga a função de cada esfera.",
+            "startSeconds": 808.704
+          },
+          {
+            "text": "Quinta. Qual ajuste transforma um programa de licenciamento portuário? Sair da peça informativa e entrar na participação qualificada da comunidade pesqueira e do bairro, com direito de criticar o empreendimento.",
+            "startSeconds": 827.16
+          },
+          {
+            "text": "Se uma dessas travou, volte ao bloco da esfera correspondente. O ponto dois está fixado quando você preenche, de memória, uma matriz de três linhas e três colunas: esfera, limite, possibilidade.",
+            "startSeconds": 842.856
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ponto-03",
+    "number": 3,
+    "title": "Educação ambiental, políticas e conflitos",
+    "blurb": "Aula falada do ponto três: política pública, gestão de conflitos e práticas sustentáveis, com o caso da enchente.",
+    "src": "/podcasts/ponto-03.mp3",
+    "durationSeconds": 723.192,
+    "checks": [
+      {
+        "id": "transversal",
+        "prompt": "Explique a educação ambiental como política transversal e cite cinco políticas setoriais."
+      },
+      {
+        "id": "conflito",
+        "prompt": "Diga o que a educação ambiental não deve fazer num conflito, e o que deve fazer."
+      },
+      {
+        "id": "pratica",
+        "prompt": "Diferencie prática individual de prática sustentável coletiva."
+      },
+      {
+        "id": "caso",
+        "prompt": "Una os três eixos na enchente de dois mil e vinte e quatro."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Abertura",
+        "startSeconds": 0.0,
+        "paragraphs": [
+          {
+            "text": "Ponto três. O papel da educação ambiental nas políticas públicas, na gestão de conflitos socioambientais e na difusão de práticas sustentáveis. É o eixo final da mesma disciplina, Educação na Gestão Ambiental. Se o ponto dois separou as três esferas institucionais, o ponto três separa três funções. Política. Conflito. Prática. E depois as junta.",
+            "startSeconds": 0.0
+          },
+          {
+            "text": "O objetivo geral é analisar o papel estratégico da educação ambiental na formulação e na implementação de políticas públicas, na gestão democrática de conflitos e na difusão crítica de práticas sustentáveis.",
+            "startSeconds": 27.6
+          },
+          {
+            "text": "A pergunta de abertura: por que uma política de coleta seletiva, ou de preservação costeira, fracassa quando é imposta sem educação ambiental? Porque política sem sujeito que a entenda, que participe e que cobre, fica no papel. A educação ambiental não substitui a norma. Ela muda quem formula, quem implementa e quem fiscaliza.",
+            "startSeconds": 43.272
+          }
+        ]
+      },
+      {
+        "title": "Política pública",
+        "startSeconds": 67.296,
+        "paragraphs": [
+          {
+            "text": "Primeiro bloco. A educação ambiental como política pública transversal.",
+            "startSeconds": 67.296
+          },
+          {
+            "text": "A história curta que você pode contar em dois minutos começa em Tbilisi, mil novecentos e setenta e sete, a conferência intergovernamental que consolidou a educação ambiental como campo. Passa pela Rio noventa e dois e pelo Tratado de Educação Ambiental para Sociedades Sustentáveis, documento da sociedade civil, mais exigente que muitos textos oficiais. Chega ao Brasil no artigo duzentos e vinte e cinco da Constituição, na Política Nacional de Educação Ambiental, lei nove mil setecentos e noventa e cinco, de mil novecentos e noventa e nove, e no ProNEA.",
+            "startSeconds": 74.064
+          },
+          {
+            "text": "A governança não é um ministério só. O órgão gestor da política junta meio ambiente e educação. Nos estados, as comissões interinstitucionais de educação ambiental, as CIEAs. Nos municípios, os sistemas e as políticas municipais de educação ambiental. Se você só citar a lei nacional, falta a escala em que a política encontra a cidade.",
+            "startSeconds": 113.328
+          },
+          {
+            "text": "Transversalidade significa que a educação ambiental atravessa outras políticas, e você deve citar pelo menos estas cinco, com o número da lei.",
+            "startSeconds": 137.808
+          },
+          {
+            "text": "Política Nacional de Resíduos Sólidos. Lei doze mil trezentos e cinco, de dois mil e dez.",
+            "startSeconds": 148.8
+          },
+          {
+            "text": "Marco do saneamento básico. Lei onze mil quatrocentos e quarenta e cinco, de dois mil e sete, atualizada pela lei catorze mil e vinte e seis, de dois mil e vinte.",
+            "startSeconds": 156.84
+          },
+          {
+            "text": "Política Nacional de Recursos Hídricos. Lei nove mil quatrocentos e trinta e três, de mil novecentos e noventa e sete.",
+            "startSeconds": 169.608
+          },
+          {
+            "text": "Política Nacional sobre Mudança do Clima. Lei doze mil cento e oitenta e sete, de dois mil e nove.",
+            "startSeconds": 179.28
+          },
+          {
+            "text": "Sistema Nacional de Unidades de Conservação. Lei nove mil novecentos e oitenta e cinco, de dois mil.",
+            "startSeconds": 187.608
+          },
+          {
+            "text": "Não precisa recitar o artigo interno de cada uma. Precisa mostrar que resíduos, água, esgoto, clima e área protegida não se implementam só com obra e fiscalização. Precisam de processo educativo permanente.",
+            "startSeconds": 196.152
+          },
+          {
+            "text": "Os desafios contemporâneos dessa política, para não idealizar: financiamento contínuo, intersetorialidade de verdade, e monitoramento de resultado. Uma política de educação ambiental sem indicador vira intenção.",
+            "startSeconds": 212.496
+          }
+        ]
+      },
+      {
+        "title": "Conflito",
+        "startSeconds": 228.816,
+        "paragraphs": [
+          {
+            "text": "Segundo bloco. O papel da educação ambiental na gestão de conflitos socioambientais.",
+            "startSeconds": 228.816
+          },
+          {
+            "text": "A frase que organiza o bloco: conflito socioambiental não é falha de comunicação. É disputa real sobre apropriação do território, sobre recursos naturais e sobre a distribuição desigual de riscos e benefícios. Henri Acselrad ajuda a ver a injustiça ambiental. Quintas ajuda a ver a educação dentro do processo de gestão. Loureiro ajuda a recusar o uso da educação ambiental como anestesia.",
+            "startSeconds": 236.52
+          },
+          {
+            "text": "Função pedagógica, em negativo e em positivo. A educação ambiental não serve para apaziguar, silenciar ou convencer a comunidade atingida a aceitar o que já foi decidido. Serve para qualificar atores socialmente vulneráveis, democratizar o dado técnico e científico, reconhecer visões de mundo diferentes e construir arenas justas de negociação.",
+            "startSeconds": 265.128
+          },
+          {
+            "text": "Quais arenas você nomeia: conselhos, audiências públicas, câmaras técnicas, comitês de bacia. O tecnólogo em Gestão Ambiental, nesse ponto, não é neutro decorativo. É educador articulador diante da assimetria de poder. Assimetria de poder e assimetria de informação são o risco do processo. Quem tem o estudo, o advogado e o tempo domina a audiência, se a educação ambiental não preparou o outro lado para ler o estudo.",
+            "startSeconds": 291.024
+          },
+          {
+            "text": "Grave a distinção. Resolver um mal-entendido é uma coisa. Qualificar uma disputa desigual é outra. O ponto três pede a segunda.",
+            "startSeconds": 321.528
+          }
+        ]
+      },
+      {
+        "title": "Práticas",
+        "startSeconds": 332.256,
+        "paragraphs": [
+          {
+            "text": "Terceiro bloco. Difusão de práticas sustentáveis. Do individual ao coletivo.",
+            "startSeconds": 332.256
+          },
+          {
+            "text": "O limite que você denuncia é a culpabilização individual. Fechar a torneira não discute a rede de saneamento. Trocar o canudo não discute a matriz produtiva nem a política de resíduos. A prática individual não é inútil. É insuficiente quando vira a única explicação da crise.",
+            "startSeconds": 339.96
+          },
+          {
+            "text": "A difusão crítica é situada e coletiva. Quatro famílias, para falar com exemplo e não com slogan.",
+            "startSeconds": 360.672
+          },
+          {
+            "text": "Gestão comunitária de resíduos e compostagem.",
+            "startSeconds": 368.952
+          },
+          {
+            "text": "Uso racional e proteção de mananciais, e saneamento ecológico descentralizado, onde a rede convencional não chega ou falhou.",
+            "startSeconds": 373.752
+          },
+          {
+            "text": "Práticas conservacionistas de solo e de água, e agroecologia.",
+            "startSeconds": 383.688
+          },
+          {
+            "text": "Educação para adaptação climática e para a percepção de riscos hidrológicos, na lógica de cidades que se preparam para o extremo, e não só para o dia de sol.",
+            "startSeconds": 389.736
+          },
+          {
+            "text": "A comunicação que sustenta isso é acessível, permanente, e apoiada em redes locais de multiplicadores. Campanha de uma semana não fixa prática. Rotina com indicador fixa.",
+            "startSeconds": 401.544
+          },
+          {
+            "text": "Na atividade da turma, o miniprojeto tem três peças, uma por eixo. A política pública de respaldo. O mapa do conflito e a estratégia pedagógica de mediação. A prática coletiva, com indicador de acompanhamento. Os temas cabem no município: descarte irregular em banhado, pesca artesanal e expansão portuária, prevenção de alagamento.",
+            "startSeconds": 415.464
+          }
+        ]
+      },
+      {
+        "title": "Caso da enchente",
+        "startSeconds": 440.952,
+        "paragraphs": [
+          {
+            "text": "Quarto bloco. Os três eixos no mesmo território.",
+            "startSeconds": 440.952
+          },
+          {
+            "text": "A gestão depois da inundação de dois mil e vinte e quatro, e o saneamento e os resíduos na bacia da Lagoa dos Patos, em Rio Grande e em Pelotas. Políticas de drenagem, de manejo do solo e de resíduos só se efetivam com educação ambiental permanente. Essa educação faz três trabalhos ao mesmo tempo. Ensina a gestão do risco. Reduz o conflito sobre uso e ocupação do solo em área alagável, porque o conflito não é ignorância, é disputa por onde morar e onde produzir. E difunde, na comunidade, práticas preventivas e sanitárias.",
+            "startSeconds": 446.184
+          },
+          {
+            "text": "Se você contar o caso só como tragédia natural, perde o ponto. O caso serve para mostrar política, conflito e prática no mesmo parágrafo.",
+            "startSeconds": 484.632
+          }
+        ]
+      },
+      {
+        "title": "Tempo da prova",
+        "startSeconds": 495.816,
+        "paragraphs": [
+          {
+            "text": "Do zero aos cinco, a pergunta da política que fracassa sem educação. Dos cinco aos quinze, o eixo um, da Tbilisi às cinco leis setoriais. Dos quinze aos vinte e cinco, o eixo dois, conflito e assimetria. Dos vinte e cinco aos trinta e três, o eixo três e a tríade desenhada no quadro: política, conflito, prática, com setas nos dois sentidos. Dos trinta e três aos quarenta, o caso da enchente. Dos quarenta aos quarenta e cinco, três ideias-força.",
+            "startSeconds": 495.816
+          },
+          {
+            "text": "As três ideias. Política sem educação não chega ao chão. Educação no conflito não é calmante. Prática sustentável, se for só individual, absolve a infraestrutura.",
+            "startSeconds": 529.224
+          }
+        ]
+      },
+      {
+        "title": "Revisão lenta",
+        "startSeconds": 542.952,
+        "paragraphs": [
+          {
+            "text": "Tbilisi, mil novecentos e setenta e sete. Rio noventa e dois, Tratado de Educação Ambiental para Sociedades Sustentáveis.",
+            "startSeconds": 542.952
+          },
+          {
+            "text": "Artigo duzentos e vinte e cinco. Lei nove mil setecentos e noventa e cinco. ProNEA. Órgão gestor entre meio ambiente e educação. CIEAs. Política municipal.",
+            "startSeconds": 553.344
+          },
+          {
+            "text": "Cinco políticas que a educação ambiental atravessa. Resíduos, lei doze mil trezentos e cinco. Saneamento, lei onze mil quatrocentos e quarenta e cinco, atualizada pela catorze mil e vinte e seis. Águas, lei nove mil quatrocentos e trinta e três. Clima, lei doze mil cento e oitenta e sete. Unidades de conservação, lei nove mil novecentos e oitenta e cinco.",
+            "startSeconds": 567.648
+          },
+          {
+            "text": "Conflito não é falha de comunicação. Acselrad, injustiça ambiental. Quintas, educação no processo. Loureiro, contra a anestesia.",
+            "startSeconds": 595.512
+          },
+          {
+            "text": "A educação ambiental não apazigua. Qualifica, democratiza o dado, reconhece visões, abre arena: conselho, audiência, câmara técnica, comitê.",
+            "startSeconds": 606.6
+          },
+          {
+            "text": "Prática coletiva: resíduo e compostagem, manancial e saneamento ecológico, solo e agroecologia, risco climático.",
+            "startSeconds": 618.744
+          },
+          {
+            "text": "Caso: enchente de dois mil e vinte e quatro, Lagoa dos Patos, Rio Grande e Pelotas. Drenagem, solo, resíduo, conflito de ocupação, prática sanitária.",
+            "startSeconds": 629.04
+          }
+        ]
+      },
+      {
+        "title": "Fixação falada",
+        "startSeconds": 641.424,
+        "paragraphs": [
+          {
+            "text": "Primeira. Cite três políticas setoriais e o número da lei. Resíduos, doze mil trezentos e cinco. Águas, nove mil quatrocentos e trinta e três. Clima, doze mil cento e oitenta e sete. Se lembrar do saneamento e do sistema de unidades de conservação, melhor.",
+            "startSeconds": 641.424
+          },
+          {
+            "text": "Segunda. O que a educação ambiental não deve fazer num conflito? Silenciar a comunidade para viabilizar a obra.",
+            "startSeconds": 662.04
+          },
+          {
+            "text": "Terceira. O que ela deve fazer? Qualificar quem tem menos poder, abrir o dado técnico e preparar a arena.",
+            "startSeconds": 671.976
+          },
+          {
+            "text": "Quarta. Por que fechar a torneira não responde ao ponto? Porque a prática sustentável do ponto é coletiva e territorial. A torneira não substitui rede, política e infraestrutura.",
+            "startSeconds": 681.192
+          },
+          {
+            "text": "Quinta. Una os três eixos numa frase sobre dois mil e vinte e quatro. A política de drenagem e de resíduos só funciona com educação permanente, que enfrenta o conflito de ocupar área alagável e difunde prática preventiva na comunidade.",
+            "startSeconds": 694.992
+          },
+          {
+            "text": "O ponto três está fixado quando você desenha o triângulo e pendura uma lei, uma arena de conflito e uma prática coletiva em cada vértice, com o caso da Lagoa dos Patos no centro.",
+            "startSeconds": 712.464
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ponto-04",
+    "number": 4,
+    "title": "Gestão ambiental nos três setores",
+    "blurb": "Aula falada do ponto quatro: princípios, SISNAMA, empresa, terceiro setor e governança na Lagoa dos Patos.",
+    "src": "/podcasts/ponto-04.mp3",
+    "durationSeconds": 846.0,
+    "checks": [
+      {
+        "id": "principios",
+        "prompt": "Liste os princípios da gestão ambiental que a aula pede."
+      },
+      {
+        "id": "sisnama",
+        "prompt": "Monte o SISNAMA do nacional ao municipal, com os nomes do Rio Grande do Sul."
+      },
+      {
+        "id": "barbieri",
+        "prompt": "Explique as três abordagens empresariais de Barbieri, na ordem."
+      },
+      {
+        "id": "terceiro",
+        "prompt": "Diga a função do terceiro setor e a lei do marco das organizações da sociedade civil."
+      },
+      {
+        "id": "caso",
+        "prompt": "Distribua Estado, mercado e sociedade num problema do estuário."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Abertura",
+        "startSeconds": 0.0,
+        "paragraphs": [
+          {
+            "text": "Ponto quatro. Gestão ambiental nos processos público, privado e do terceiro setor. A disciplina é Introdução à Gestão Ambiental, código onze mil duzentos e quarenta e dois, no primeiro semestre. A aula precisa de rigor e de clareza. Não adianta empilhar sigla sem dizer o que cada esfera decide.",
+            "startSeconds": 0.0
+          },
+          {
+            "text": "O objetivo geral é compreender princípios, objetivos e arranjos institucionais da gestão ambiental, diferenciando e articulando processos, responsabilidades e dinâmicas de decisão no setor público, no setor privado e no terceiro setor.",
+            "startSeconds": 22.176
+          },
+          {
+            "text": "A pergunta de abertura: quem é responsável por gerir um recurso compartilhado como o estuário da Lagoa dos Patos? O Estado, as empresas ou a sociedade? A resposta madura não escolhe um. Mostra o arranjo, e mostra a tensão dentro do arranjo. Gestão ambiental é o modo de decidir sobre o uso dos bens naturais e sobre o dano. Não é um departamento. Não é um carimbo.",
+            "startSeconds": 40.176
+          }
+        ]
+      },
+      {
+        "title": "Conceito e princípios",
+        "startSeconds": 67.488,
+        "paragraphs": [
+          {
+            "text": "Primeiro bloco. O que é gestão ambiental.",
+            "startSeconds": 67.488
+          },
+          {
+            "text": "José Carlos Barbieri, Bursztyn e Bursztyn, e Philippi Júnior convergem numa definição operacional. Gestão ambiental é o conjunto articulado de diretrizes, políticas, práticas e processos de decisão voltados ao uso sustentável dos recursos naturais, à prevenção e à mitigação de impactos, e à qualidade socioambiental. Seiffert ajuda a lembrar que instrumento, esfera de ação e educação ambiental andam juntos. Não decore os quatro autores como lista morta. Use Barbieri quando falar de empresa. Use Bursztyn quando falar de política. Use Philippi quando precisar do panorama. Use Seiffert quando ligar instrumento e educação.",
+            "startSeconds": 72.12
+          },
+          {
+            "text": "Os princípios que você recita, e explica em uma linha cada.",
+            "startSeconds": 118.032
+          },
+          {
+            "text": "Prevenção: agir diante do risco conhecido, antes do dano.",
+            "startSeconds": 123.6
+          },
+          {
+            "text": "Precaução: agir quando o dano grave é plausível, mesmo sem certeza científica completa. Não é a mesma coisa que prevenção. Prevenção conhece o risco. Precaução decide sob incerteza.",
+            "startSeconds": 129.456
+          },
+          {
+            "text": "Poluidor-pagador: quem gera o dano não transfere a conta inteira para a sociedade.",
+            "startSeconds": 144.696
+          },
+          {
+            "text": "Protetor-recebedor: quem conserva pode ser reconhecido por isso. Não confunda com o poluidor-pagador. Um cobra o dano. O outro reconhece a proteção.",
+            "startSeconds": 151.728
+          },
+          {
+            "text": "Ubiquidade: a questão ambiental atravessa setores. Não fica presa numa secretaria.",
+            "startSeconds": 163.944
+          },
+          {
+            "text": "Participação comunitária: decidir com quem é afetado, não só comunicar depois.",
+            "startSeconds": 171.528
+          },
+          {
+            "text": "Melhoria contínua, o ciclo P D C A: planejar, fazer, checar, agir. É o princípio que depois reaparece no sistema de gestão da empresa.",
+            "startSeconds": 178.68
+          },
+          {
+            "text": "A história curta do campo: sai-se do comando e controle isolado, em que só o Estado multa, para a governança de múltiplos atores. Comando e controle não desaparece. Deixa de ser o único recurso.",
+            "startSeconds": 190.248
+          }
+        ]
+      },
+      {
+        "title": "Setor público",
+        "startSeconds": 205.344,
+        "paragraphs": [
+          {
+            "text": "Segundo bloco. A gestão ambiental pública no Brasil.",
+            "startSeconds": 205.344
+          },
+          {
+            "text": "A base constitucional está no artigo vinte e três, que reparte competências materiais entre União, estados e municípios, e no artigo duzentos e vinte e cinco, o direito ao meio ambiente ecologicamente equilibrado.",
+            "startSeconds": 210.84
+          },
+          {
+            "text": "A lei que organiza a política é a número seis mil novecentos e trinta e oito, de mil novecentos e oitenta e um. Política Nacional do Meio Ambiente. Dela nasce o SISNAMA, o Sistema Nacional do Meio Ambiente. Monte o sistema de cima a baixo, com os nomes que a banca do Sul reconhece.",
+            "startSeconds": 226.776
+          },
+          {
+            "text": "No plano consultivo e deliberativo, o CONAMA, Conselho Nacional do Meio Ambiente.",
+            "startSeconds": 247.44
+          },
+          {
+            "text": "No órgão central, o Ministério do Meio Ambiente.",
+            "startSeconds": 254.688
+          },
+          {
+            "text": "Nos executores federais, o IBAMA e o ICMBio. O ICMBio cuida das unidades de conservação federais. O IBAMA executa a política federal no que não ficou com o ICMBio, inclusive licenciamento federal e fiscalização.",
+            "startSeconds": 259.536
+          },
+          {
+            "text": "Nos órgãos seccionais do Rio Grande do Sul, a SEMA, secretaria estadual, e a FEPAM, fundação estadual de proteção ambiental. Não troque uma pela outra. Secretaria formula e coordena. Fundação executa licenciamento e fiscalização no âmbito estadual, nos termos da competência.",
+            "startSeconds": 276.912
+          },
+          {
+            "text": "Nos órgãos locais, as secretarias municipais de meio ambiente. A sigla que o plano usa é SMMA.",
+            "startSeconds": 298.2
+          },
+          {
+            "text": "A lei complementar número cento e quarenta, de dois mil e onze, reparte as competências administrativas de licenciamento e de fiscalização. É a lei que responde quem licencia o quê. Sem ela, o estudante cita o SISNAMA e não sabe quem assina a licença.",
+            "startSeconds": 307.416
+          },
+          {
+            "text": "O que o público faz, além de licenciar: fiscalizar, zonear, gerir unidade de conservação, e participar de saneamento e de recursos hídricos. O exemplo de bacia para falar com nome: o Comitê São Gonçalo e Mirim. Comitê de bacia é o parlamento das águas. Não é um órgão licenciador.",
+            "startSeconds": 326.088
+          },
+          {
+            "text": "Desafios que você admite, para não desenhar um Estado de manual: capacidade técnica municipal frágil, descontinuidade administrativa, e pouca articulação entre setores. A prefeitura que licencia sem equipe não é um detalhe. É um limite da gestão pública real.",
+            "startSeconds": 348.528
+          }
+        ]
+      },
+      {
+        "title": "Setor privado",
+        "startSeconds": 368.16,
+        "paragraphs": [
+          {
+            "text": "Terceiro bloco. A gestão ambiental privada, na empresa e na agropecuária.",
+            "startSeconds": 368.16
+          },
+          {
+            "text": "Barbieri, dois mil e onze, descreve três abordagens, e a ordem é histórica e conceitual. Não embaralhe.",
+            "startSeconds": 375.0
+          },
+          {
+            "text": "Primeira: controle da poluição. Reativa. O foco é o fim de tubo. A fábrica polui e depois trata o efluente na saída.",
+            "startSeconds": 384.192
+          },
+          {
+            "text": "Segunda: prevenção da poluição. Ecoeficiência. Produção mais limpa. Muda-se o processo para gerar menos resíduo e menos consumo, não só para tratar o que já saiu.",
+            "startSeconds": 394.944
+          },
+          {
+            "text": "Terceira: abordagem estratégica. Sistema de gestão ambiental, norma ISO catorze mil e um. Avaliação do ciclo de vida. Economia circular. Relatório de sustentabilidade. Governança chamada E S G. Aqui o ambiente entra na estratégia, não só na estação de tratamento.",
+            "startSeconds": 408.768
+          },
+          {
+            "text": "Na agropecuária, Gebler e Palhares, da Embrapa, trazem conservação de solo e de água, manejo integrado, Cadastro Ambiental Rural, programa de regularização ambiental, e boas práticas produtivas. O privado do ponto não é só a indústria do porto. É também o arroz e a pecuária do entorno da lagoa.",
+            "startSeconds": 430.992
+          },
+          {
+            "text": "Motivações legítimas: conformidade legal, redução de custo, acesso a crédito e a mercado. Limite: conformidade simbólica. A empresa tem política escrita e o processo continua o mesmo. Você já viu esse limite no ponto dois com o nome de greenwashing. Aqui o nome é conformidade meramente simbólica. É o mesmo problema, no vocabulário da gestão.",
+            "startSeconds": 453.96
+          }
+        ]
+      },
+      {
+        "title": "Terceiro setor",
+        "startSeconds": 480.552,
+        "paragraphs": [
+          {
+            "text": "Quarto bloco. Quem compõe e o que faz.",
+            "startSeconds": 480.552
+          },
+          {
+            "text": "Organizações não governamentais, fundações privadas sem fim lucrativo, organizações da sociedade civil de interesse público, cooperativas de catadores, associações de pescadores artesanais, institutos socioambientais e coletivos locais.",
+            "startSeconds": 485.016
+          },
+          {
+            "text": "Funções na gestão: monitoramento independente, incidência em conselhos e comitês, gestão compartilhada de projeto de conservação e de recuperação, educação ambiental, fortalecimento comunitário.",
+            "startSeconds": 503.352
+          },
+          {
+            "text": "O marco legal das organizações da sociedade civil é a lei número treze mil e dezenove, de dois mil e catorze. Ela organiza parcerias com o poder público. Não transforma a associação em órgão ambiental. Dá regra ao convênio e ao fomento.",
+            "startSeconds": 518.76
+          },
+          {
+            "text": "Desafios: sustentabilidade financeira, independência diante de quem financia, e profissionalização da gestão. Uma organização capturada pelo financiador perde a função de controle social. Diga isso em voz alta. É o limite ético do bloco.",
+            "startSeconds": 536.688
+          }
+        ]
+      },
+      {
+        "title": "Governança e caso",
+        "startSeconds": 555.48,
+        "paragraphs": [
+          {
+            "text": "Quinto bloco. O triângulo. Estado, mercado, sociedade civil. Você desenha no quadro e coloca setas nos dois sentidos, porque a relação não é hierarquia simples. O Estado regula o mercado. O mercado pressiona o Estado. A sociedade cobra os dois e às vezes cogere o território.",
+            "startSeconds": 555.48
+          },
+          {
+            "text": "O caso é a bacia da Lagoa dos Patos e o complexo portuário e urbano de Rio Grande.",
+            "startSeconds": 577.416
+          },
+          {
+            "text": "No poder público: IBAMA, FEPAM, secretaria municipal, comitê de bacia, saneamento municipal.",
+            "startSeconds": 584.736
+          },
+          {
+            "text": "No privado: terminais portuários, indústrias, agronegócio arrozeiro e pecuário do entorno.",
+            "startSeconds": 593.304
+          },
+          {
+            "text": "No terceiro setor: associações de pescadores, cooperativas de reciclagem, organizações costeiras, e a própria universidade.",
+            "startSeconds": 601.176
+          },
+          {
+            "text": "A atividade da turma é um mapa de atores. Para um problema local, resíduos em Rio Grande, qualidade da água no Canal São Gonçalo, ou dunas costeiras, o grupo responde quatro coisas. Quem atua em cada esfera. Qual a responsabilidade legal de cada um. Qual mecanismo de governança os conecta. Onde entra o tecnólogo em Gestão Ambiental.",
+            "startSeconds": 611.784
+          }
+        ]
+      },
+      {
+        "title": "Tempo da prova",
+        "startSeconds": 636.696,
+        "paragraphs": [
+          {
+            "text": "Do zero aos cinco, a pergunta do estuário. Dos cinco aos treze, definição e princípios, com o cuidado de separar prevenção e precaução, poluidor-pagador e protetor-recebedor. Dos treze aos trinta e um, as três esferas e o triângulo no quadro. Dos trinta e um aos quarenta, o caso de Rio Grande. Dos quarenta aos quarenta e cinco, quatro conclusões.",
+            "startSeconds": 636.696
+          },
+          {
+            "text": "As quatro. Gestão é arranjo, não departamento. O SISNAMA tem nome e endereço, do CONAMA à secretaria municipal. A empresa tem história: fim de tubo, prevenção, estratégia. O terceiro setor controla e cogere, e pode ser capturado.",
+            "startSeconds": 662.088
+          }
+        ]
+      },
+      {
+        "title": "Revisão lenta",
+        "startSeconds": 680.52,
+        "paragraphs": [
+          {
+            "text": "Princípios. Prevenção. Precaução. Poluidor-pagador. Protetor-recebedor. Ubiquidade. Participação. Melhoria contínua.",
+            "startSeconds": 680.52
+          },
+          {
+            "text": "Artigo vinte e três. Artigo duzentos e vinte e cinco.",
+            "startSeconds": 692.808
+          },
+          {
+            "text": "Lei seis mil novecentos e trinta e oito, de mil novecentos e oitenta e um. Política Nacional do Meio Ambiente.",
+            "startSeconds": 698.424
+          },
+          {
+            "text": "SISNAMA. CONAMA. Ministério. IBAMA. ICMBio. No Rio Grande do Sul, SEMA e FEPAM. No município, secretaria de meio ambiente.",
+            "startSeconds": 707.448
+          },
+          {
+            "text": "Lei complementar cento e quarenta, de dois mil e onze. Quem licencia.",
+            "startSeconds": 720.192
+          },
+          {
+            "text": "Comitê São Gonçalo e Mirim.",
+            "startSeconds": 726.48
+          },
+          {
+            "text": "Barbieri. Controle, fim de tubo. Prevenção, produção mais limpa. Estratégia, ISO catorze mil e um, ciclo de vida, economia circular.",
+            "startSeconds": 730.08
+          },
+          {
+            "text": "Gebler e Palhares. Agropecuária, solo, água, cadastro ambiental rural.",
+            "startSeconds": 742.608
+          },
+          {
+            "text": "Lei treze mil e dezenove, de dois mil e catorze. Marco das organizações da sociedade civil.",
+            "startSeconds": 749.712
+          },
+          {
+            "text": "Caso. Lagoa dos Patos. Porto, indústria, arroz, pesca, cooperativa, universidade, órgão federal, estadual e municipal.",
+            "startSeconds": 757.8
+          }
+        ]
+      },
+      {
+        "title": "Fixação falada",
+        "startSeconds": 769.536,
+        "paragraphs": [
+          {
+            "text": "Primeira. Qual a diferença entre prevenção e precaução? Prevenção age sobre risco conhecido. Precaução decide quando o dano grave ainda não está comprovado.",
+            "startSeconds": 769.536
+          },
+          {
+            "text": "Segunda. Quem executa a política ambiental federal de unidade de conservação, e quem licencia no estado? ICMBio nas unidades federais. No Rio Grande do Sul, a FEPAM no que for competência estadual. A SEMA não é o mesmo órgão.",
+            "startSeconds": 782.016
+          },
+          {
+            "text": "Terceira. Qual é a ordem de Barbieri? Controle da poluição. Prevenção da poluição. Abordagem estratégica.",
+            "startSeconds": 800.328
+          },
+          {
+            "text": "Quarta. O que a lei treze mil e dezenove não faz? Não transforma associação em órgão licenciador. Organiza a parceria com o Estado.",
+            "startSeconds": 810.528
+          },
+          {
+            "text": "Quinta. Por que a resposta ao estuário não é um único responsável? Porque o recurso é compartilhado. Estado, empresa e sociedade têm responsabilidades diferentes, e a gestão é a governança entre eles.",
+            "startSeconds": 821.88
+          },
+          {
+            "text": "O ponto quatro está fixado quando você monta o SISNAMA de memória e, no mesmo quadro, coloca uma empresa e uma associação sem confundir o que cada um pode assinar.",
+            "startSeconds": 837.48
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ponto-05",
+    "number": 5,
+    "title": "Ferramentas técnicas e legais",
+    "blurb": "Aula falada do ponto cinco: a caixa de ferramentas pública, privada e do terceiro setor, aplicada a solo e água.",
+    "src": "/podcasts/ponto-05.mp3",
+    "durationSeconds": 817.896,
+    "checks": [
+      {
+        "id": "taxonomia",
+        "prompt": "Classifique os instrumentos em quatro famílias."
+      },
+      {
+        "id": "pnma",
+        "prompt": "Cite o artigo nove da Política Nacional do Meio Ambiente e cinco instrumentos."
+      },
+      {
+        "id": "licenca",
+        "prompt": "Explique o licenciamento em três fases e duas resoluções do CONAMA."
+      },
+      {
+        "id": "privado",
+        "prompt": "Diferencie ISO catorze mil e um, auditoria, ciclo de vida, plano de resíduos e plano de recuperação."
+      },
+      {
+        "id": "terceiro",
+        "prompt": "Diga duas ferramentas jurídicas e duas técnicas do terceiro setor."
+      },
+      {
+        "id": "caso",
+        "prompt": "Combine ferramentas das três esferas num caso de contaminação."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Abertura",
+        "startSeconds": 0.0,
+        "paragraphs": [
+          {
+            "text": "Ponto cinco. Ferramentas técnicas e legais de suporte à gestão ambiental. Ainda na Introdução à Gestão Ambiental. O ponto quatro disse quem gere. Este ponto diz com quais instrumentos se gere. A banca não quer um desfile de siglas. Quer uma caixa de ferramentas classificada, e quer ver você combinar peças num caso.",
+            "startSeconds": 0.0
+          },
+          {
+            "text": "O objetivo geral é identificar, classificar e articular as principais ferramentas técnicas e legais, no público, no privado e no terceiro setor, para prevenir e enfrentar problemas socioambientais.",
+            "startSeconds": 24.048
+          },
+          {
+            "text": "A pergunta de abertura: basta existir uma boa lei para evitar contaminação de solo e de água, ou é preciso combinar ferramenta legal, técnica e social? A resposta é a combinação. Lei sem monitoramento não vê o dano. Monitoramento sem sanção não o interrompe. Sanção sem participação deixa de fora quem bebe a água.",
+            "startSeconds": 39.048
+          }
+        ]
+      },
+      {
+        "title": "Quatro famílias",
+        "startSeconds": 63.552,
+        "paragraphs": [
+          {
+            "text": "Primeiro bloco. A taxonomia. Quatro famílias, na linha de Bursztyn, Barbieri e Seiffert.",
+            "startSeconds": 63.552
+          },
+          {
+            "text": "Família um. Comando e controle. A obrigatoriedade legal. Padrão, licença, multa, embargo. O Estado manda e verifica.",
+            "startSeconds": 71.664
+          },
+          {
+            "text": "Família dois. Instrumentos econômicos. O incentivo. Pagamento por serviço ambiental. I C M S ecológico. Cobrança pelo uso da água. Crédito de carbono. Não substituem a lei. Mudam o custo de degradar e o ganho de conservar.",
+            "startSeconds": 82.608
+          },
+          {
+            "text": "Família três. Ferramentas técnicas e gerenciais. Diagnóstico, monitoramento, padronização, sistema de gestão. É o como medir e o como organizar a rotina.",
+            "startSeconds": 102.48
+          },
+          {
+            "text": "Família quatro. Comunicação e participação. Audiência, conselho, informação pública, ciência cidadã. Sem esta família, as outras três ficam opacas.",
+            "startSeconds": 115.848
+          },
+          {
+            "text": "A frase de síntese: as famílias se complementam. Quem só recita lei está na família um. Quem só cita certificação está na família três. O tecnólogo articula.",
+            "startSeconds": 128.736
+          }
+        ]
+      },
+      {
+        "title": "Ferramentas públicas",
+        "startSeconds": 141.72,
+        "paragraphs": [
+          {
+            "text": "Segundo bloco. O artigo nove da lei seis mil novecentos e trinta e oito, de mil novecentos e oitenta e um, lista os instrumentos da Política Nacional do Meio Ambiente. Você não precisa ler o artigo inteiro em voz alta. Precisa mostrar que conhece os que a aula seleciona, e a legislação que os completa.",
+            "startSeconds": 141.72
+          },
+          {
+            "text": "Padrões de qualidade ambiental, nas resoluções do CONAMA. Água: resolução trezentos e cinquenta e sete, de dois mil e cinco, e quatrocentos e trinta, de dois mil e onze. Solo: resolução quatrocentos e vinte, de dois mil e nove, também usada em área contaminada. Ar: resolução quatrocentos e noventa e um, de dois mil e dezoito.",
+            "startSeconds": 163.68
+          },
+          {
+            "text": "Zoneamento ambiental e zoneamento ecológico-econômico. Para a costa, o Plano Nacional de Gerenciamento Costeiro, lei sete mil seiscentos e sessenta e um, de mil novecentos e oitenta e oito. É estratégico para Rio Grande e para um instituto de oceanografia. Diga isso. Não é lei genérica. É a lei da zona onde o curso está.",
+            "startSeconds": 188.376
+          },
+          {
+            "text": "Avaliação de impacto ambiental. O estudo de impacto e o relatório de impacto, na resolução do CONAMA número um, de mil novecentos e oitenta e seis. Licenciamento trifásico, na resolução duzentos e trinta e sete, de mil novecentos e noventa e sete, e na lei complementar cento e quarenta. Três fases. Licença prévia, que avalia a viabilidade e localiza. Licença de instalação, que autoriza a obra. Licença de operação, que autoriza funcionar. Prévia, instalação, operação. Se você inverter, o empreendimento nasce torto na sua fala.",
+            "startSeconds": 212.88
+          },
+          {
+            "text": "Unidades de conservação, lei nove mil novecentos e oitenta e cinco, de dois mil.",
+            "startSeconds": 252.816
+          },
+          {
+            "text": "Código Florestal, lei doze mil seiscentos e cinquenta e um, de dois mil e doze. Três siglas: área de preservação permanente, reserva legal, e Cadastro Ambiental Rural com o programa de regularização.",
+            "startSeconds": 259.992
+          },
+          {
+            "text": "Política Nacional de Recursos Hídricos, lei nove mil quatrocentos e trinta e três. Três instrumentos para falar: outorga, enquadramento dos corpos de água, e cobrança pelo uso.",
+            "startSeconds": 275.496
+          },
+          {
+            "text": "Política Nacional de Resíduos Sólidos, lei doze mil trezentos e cinco. Planos de resíduos e logística reversa.",
+            "startSeconds": 289.32
+          },
+          {
+            "text": "Responsabilização. Lei de crimes ambientais, número nove mil seiscentos e cinco, de mil novecentos e noventa e oito. A responsabilidade é tríplice: administrativa, civil e penal. São esferas diferentes. A multa não exclui o crime, e o crime não exclui o dever de reparar. O termo de ajustamento de conduta, o T A C, é o acordo que o Ministério Público e os órgãos usam para ajustar a conduta sem encerrar tudo num processo longo. Não é anistia. É compromisso com obrigação.",
+            "startSeconds": 298.944
+          },
+          {
+            "text": "Suporte técnico do poder público, para não ficar só na lei: geoprocessamento e sistema de informação geográfica, sensoriamento remoto, rede de monitoramento hidrometeorológico, e rede de qualidade de solo e de água.",
+            "startSeconds": 334.632
+          }
+        ]
+      },
+      {
+        "title": "Ferramentas privadas",
+        "startSeconds": 351.336,
+        "paragraphs": [
+          {
+            "text": "Terceiro bloco. O que a empresa usa, em geral de adesão voluntária, às vezes exigida pelo mercado ou pelo contrato.",
+            "startSeconds": 351.336
+          },
+          {
+            "text": "Sistema de gestão ambiental. Norma brasileira ISO catorze mil e um, versão de dois mil e quinze. Base: ciclo planejar, fazer, checar, agir, e abordagem de risco e de ciclo de vida.",
+            "startSeconds": 361.296
+          },
+          {
+            "text": "Auditoria ambiental. Norma ISO dezenove mil e onze. Olha conformidade legal e desempenho. Ao lado dela, a diligência prévia ambiental, a investigação de passivo de solo e de água subterrânea antes de comprar um terreno ou um terminal. Auditoria olha o sistema. Diligência olha o passivo do lugar.",
+            "startSeconds": 376.776
+          },
+          {
+            "text": "Avaliação do ciclo de vida. Normas ISO catorze mil e quarenta, e catorze mil e quarenta e quatro. Pergunta o que o produto consome e emite do berço ao túmulo, não só dentro do muro da fábrica.",
+            "startSeconds": 400.152
+          },
+          {
+            "text": "Produção mais limpa. Plano de gerenciamento de resíduos sólidos. Plano de recuperação de áreas degradadas. Três peças diferentes. A primeira muda o processo. A segunda organiza o resíduo. A terceira recupera o lugar já danificado.",
+            "startSeconds": 415.176
+          },
+          {
+            "text": "Certificação e transparência. A família ISO catorze mil e vinte, de rótulos ambientais. O F S C na floresta. O M S C na pesca. O inventário de gases de efeito estufa, protocolo G H G. O relatório de sustentabilidade, na linha G R I. Não transforme essas siglas num feitiço. Diga o que cada uma torna visível.",
+            "startSeconds": 433.92
+          }
+        ]
+      },
+      {
+        "title": "Terceiro setor",
+        "startSeconds": 459.84,
+        "paragraphs": [
+          {
+            "text": "Quarto bloco. Ferramentas jurídicas de tutela coletiva.",
+            "startSeconds": 459.84
+          },
+          {
+            "text": "Ação civil pública. Lei sete mil trezentos e quarenta e sete, de mil novecentos e oitenta e cinco. Associação constituída há pelo menos um ano, com finalidade institucional compatível, pode legitimar a defesa do meio ambiente em juízo, nos termos da lei. Representação ao Ministério Público. Pedido pela Lei de Acesso à Informação, número doze mil quinhentos e vinte e sete, de dois mil e onze. Participação em audiência pública e em conselho.",
+            "startSeconds": 465.72
+          },
+          {
+            "text": "Ferramentas técnicas e participativas. Monitoramento comunitário e ciência cidadã. Cartografia social. Plataformas abertas: MapBiomas, para a mudança de uso da terra, e SEEG, para estimativa de emissão. Observatório socioambiental. Auditoria social. Selo independente.",
+            "startSeconds": 497.424
+          },
+          {
+            "text": "O terceiro setor não licencia. Ele lê o estudo, pede o dado, produz contraprova e, quando cabe, aciona a justiça.",
+            "startSeconds": 520.752
+          }
+        ]
+      },
+      {
+        "title": "Caso integrado",
+        "startSeconds": 530.184,
+        "paragraphs": [
+          {
+            "text": "Quinto bloco. Prevenção e remediação de contaminação de solo e de água, em área industrial e portuária e na planície costeira inundada. Rio Grande e Canal São Gonçalo.",
+            "startSeconds": 530.184
+          },
+          {
+            "text": "No público: resoluções do CONAMA sobre solo e sobre água, quatrocentos e vinte e trezentos e cinquenta e sete, mais o licenciamento da FEPAM ou do IBAMA, conforme a competência.",
+            "startSeconds": 543.816
+          },
+          {
+            "text": "No privado: sistema de gestão, plano de resíduos, monitoramento.",
+            "startSeconds": 557.784
+          },
+          {
+            "text": "No terceiro setor: lei de acesso à informação, ciência cidadã, acompanhamento do Ministério Público.",
+            "startSeconds": 564.024
+          },
+          {
+            "text": "A atividade pede um pacote mínimo de seis ferramentas. Duas públicas, duas privadas, duas do terceiro setor. Cada uma com base legal ou normativa e com finalidade técnica. O cenário pode ser um pátio logístico perto do estuário, um passivo de resíduos, ou um banhado em área de preservação permanente.",
+            "startSeconds": 572.688
+          },
+          {
+            "text": "Uma frase para fechar o caso. O zoneamento não substitui a licença. A certificação não substitui a fiscalização. O mapa comunitário não substitui a análise de laboratório. Cada ferramenta faz o que a outra não faz.",
+            "startSeconds": 595.68
+          }
+        ]
+      },
+      {
+        "title": "Tempo da prova",
+        "startSeconds": 613.128,
+        "paragraphs": [
+          {
+            "text": "Do zero aos cinco, a pergunta da lei que não basta. Dos cinco aos doze, as quatro famílias. Dos doze aos vinte e um, o artigo nove e o fluxo da licença em três fases. Dos vinte e um aos trinta e dois, privado e terceiro setor, com a matriz no quadro. Dos trinta e dois aos quarenta, o caso de solo e água. Dos quarenta aos quarenta e cinco, a síntese operacional.",
+            "startSeconds": 613.128
+          }
+        ]
+      },
+      {
+        "title": "Revisão lenta",
+        "startSeconds": 640.248,
+        "paragraphs": [
+          {
+            "text": "Quatro famílias. Comando e controle. Instrumento econômico. Ferramenta técnica. Participação.",
+            "startSeconds": 640.248
+          },
+          {
+            "text": "Artigo nove da lei seis mil novecentos e trinta e oito.",
+            "startSeconds": 649.416
+          },
+          {
+            "text": "CONAMA. Água, trezentos e cinquenta e sete e quatrocentos e trinta. Solo, quatrocentos e vinte. Ar, quatrocentos e noventa e um. Estudo de impacto, resolução um de oitenta e seis. Licença, resolução duzentos e trinta e sete.",
+            "startSeconds": 654.696
+          },
+          {
+            "text": "Licença prévia. Licença de instalação. Licença de operação.",
+            "startSeconds": 673.608
+          },
+          {
+            "text": "Gerenciamento costeiro, lei sete mil seiscentos e sessenta e um.",
+            "startSeconds": 680.088
+          },
+          {
+            "text": "Unidades de conservação, nove mil novecentos e oitenta e cinco. Código florestal, doze mil seiscentos e cinquenta e um. Águas, nove mil quatrocentos e trinta e três. Resíduos, doze mil trezentos e cinco.",
+            "startSeconds": 685.968
+          },
+          {
+            "text": "Crimes ambientais, nove mil seiscentos e cinco. Responsabilidade administrativa, civil e penal. Termo de ajustamento de conduta.",
+            "startSeconds": 702.432
+          },
+          {
+            "text": "ISO catorze mil e um, gestão. Dezenove mil e onze, auditoria. Catorze mil e quarenta, ciclo de vida. Plano de resíduos. Plano de recuperação de área degradada.",
+            "startSeconds": 713.616
+          },
+          {
+            "text": "Ação civil pública, lei sete mil trezentos e quarenta e sete. Acesso à informação, lei doze mil quinhentos e vinte e sete. MapBiomas. SEEG.",
+            "startSeconds": 727.536
+          }
+        ]
+      },
+      {
+        "title": "Fixação falada",
+        "startSeconds": 740.352,
+        "paragraphs": [
+          {
+            "text": "Primeira. Dê um instrumento de cada família. Licença, para o comando e controle. Cobrança pelo uso da água, para o econômico. Auditoria, para o técnico. Audiência pública, para a participação.",
+            "startSeconds": 740.352
+          },
+          {
+            "text": "Segunda. Qual é a ordem das três licenças? Prévia, instalação, operação.",
+            "startSeconds": 755.544
+          },
+          {
+            "text": "Terceira. O que a resolução quatrocentos e vinte do CONAMA faz na sua aula? Dá padrão e procedimento para qualidade do solo e para área contaminada. Não é a resolução da água. A da água é a trezentos e cinquenta e sete.",
+            "startSeconds": 763.248
+          },
+          {
+            "text": "Quarta. Qual a diferença entre plano de resíduos e plano de recuperação de área degradada? Um gere o resíduo que a atividade gera. O outro recupera o lugar já degradado.",
+            "startSeconds": 780.408
+          },
+          {
+            "text": "Quinta. Monte um pacote mínimo para contaminação no porto. Licenciamento e padrão de solo e água, no público. Sistema de gestão e monitoramento, no privado. Acesso à informação e ciência cidadã, no terceiro setor.",
+            "startSeconds": 793.848
+          },
+          {
+            "text": "O ponto cinco está fixado quando, diante de um caso, você escolhe seis ferramentas sem repetir a mesma função com outro nome.",
+            "startSeconds": 810.72
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ponto-06",
+    "number": 6,
+    "title": "Conflitos socioambientais",
+    "blurb": "Aula falada do ponto seis: conceito, ciclo, três esferas, mapa de atores e o conflito do estuário.",
+    "src": "/podcasts/ponto-06.mp3",
+    "durationSeconds": 771.696,
+    "checks": [
+      {
+        "id": "conceito",
+        "prompt": "Defina conflito socioambiental com Acselrad e Little, e cite a injustiça ambiental."
+      },
+      {
+        "id": "ciclo",
+        "prompt": "Ordene o ciclo do conflito e diferencie resolução, gestão e transformação."
+      },
+      {
+        "id": "esferas",
+        "prompt": "Dê um instrumento e um limite de cada esfera."
+      },
+      {
+        "id": "mapa",
+        "prompt": "Aplique os cinco passos do mapeamento."
+      },
+      {
+        "id": "caso",
+        "prompt": "Monte o conflito porto, pesca e banhado em Rio Grande."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Abertura",
+        "startSeconds": 0.0,
+        "paragraphs": [
+          {
+            "text": "Ponto seis. Gestão de conflitos socioambientais no setor público, no setor privado e no terceiro setor. O objetivo geral é compreender a natureza e a dinâmica desses conflitos, e analisar abordagens, arenas e estratégias de gestão e de mediação nas três esferas.",
+            "startSeconds": 0.0
+          },
+          {
+            "text": "A pergunta de abertura: conflito socioambiental é um problema a esconder, ou um sinal legítimo de disputa democrática pelo território? A resposta da aula é a segunda. Esconder o conflito não é gestão. É adiar o escalonamento.",
+            "startSeconds": 20.304
+          },
+          {
+            "text": "Você vai precisar de quatro autores, cada um com uma função. Henri Acselrad, para a injustiça ambiental. Andréa Zhouri, para a leitura dos conflitos ambientais brasileiros e para a crítica de processos que só simulam participação. Paul Little, para a definição de conflito socioambiental a partir de modos diferentes de apropriação do território. José Silva Quintas, para a educação e a gestão dentro do processo decisório. Não os cite como uma lista. Distribua.",
+            "startSeconds": 37.968
+          }
+        ]
+      },
+      {
+        "title": "Conceito e tipos",
+        "startSeconds": 70.608,
+        "paragraphs": [
+          {
+            "text": "Primeiro bloco. O que é o conflito.",
+            "startSeconds": 70.608
+          },
+          {
+            "text": "A definição que você fala com calma, a partir de Acselrad, dois mil e quatro, e de Little, dois mil e um. Conflito socioambiental é a disputa entre grupos sociais com modos diferentes de apropriar, usar e significar o território. Pelo menos um desses grupos vê ameaçada a continuidade das suas formas sociais, por impactos indesejáveis das práticas de outros grupos. Não é desavença pessoal. Não é falta de educação das partes. É disputa por território e por sentido.",
+            "startSeconds": 74.88
+          },
+          {
+            "text": "Injustiça ambiental, em Acselrad: a distribuição desigual dos ônus e dos bônus. Poluição, alagamento e falta de saneamento de um lado. Lucro, emprego qualificado e decisão de outro. Racismo ambiental é a forma dessa injustiça quando o ônus cai, de modo desproporcional, sobre grupos racializados e periféricos. Use a expressão com precisão. Não é um adjetivo de efeito. É um conceito.",
+            "startSeconds": 108.696
+          },
+          {
+            "text": "As tipologias que o objetivo do ponto pede: conflitos distributivos, territoriais, espaciais e culturais ou valorativos. Distributivo: quem leva o dano e quem leva o benefício. Territorial: quem permanece no lugar. Espacial: como o uso do espaço é desenhado, inclusive pela obra e pelo zoneamento. Cultural: qual modo de vida e qual saber conta como legítimo.",
+            "startSeconds": 138.696
+          },
+          {
+            "text": "O conteúdo da aula também organiza quatro famílias de objeto, para você não ficar só no adjetivo. Acesso e controle de recurso natural, como água, pesca e solo. Impacto de grande empreendimento. Criação e gestão de área protegida. Conflito urbano, sanitário e climático. As duas listas se cruzam. Um conflito de porto e pesca é territorial, distributivo e cultural ao mesmo tempo.",
+            "startSeconds": 166.56
+          }
+        ]
+      },
+      {
+        "title": "Ciclo e abordagens",
+        "startSeconds": 195.72,
+        "paragraphs": [
+          {
+            "text": "Segundo bloco. O conflito tem história.",
+            "startSeconds": 195.72
+          },
+          {
+            "text": "O ciclo, na ordem. Latente: a tensão existe, ainda não está nomeada em arena pública. Emergente: os atores se reconhecem e o problema aparece. Manifesto: a disputa está aberta, em audiência, em protesto, em laudo. Escalonamento ou judicialização: sai da mesa e entra no processo, ou radicaliza. Negociação ou transformação: há acordo pontual, ou há mudança das causas.",
+            "startSeconds": 200.376
+          },
+          {
+            "text": "Três palavras que a banca confunde, e que você separa.",
+            "startSeconds": 229.824
+          },
+          {
+            "text": "Resolução: busca de um acordo pontual. Fecha aquele caso. Pode não mexer na causa.",
+            "startSeconds": 235.176
+          },
+          {
+            "text": "Gestão: administração contínua da tensão, em arena institucional. O conflito não acaba. Passa a ter regra, prazo e registro.",
+            "startSeconds": 243.36
+          },
+          {
+            "text": "Transformação: enfrentamento das causas estruturais e das assimetrias. É a mais difícil, e é a que não cabe num termo de acordo de uma página.",
+            "startSeconds": 254.016
+          },
+          {
+            "text": "Métodos. Do lado consensual: negociação direta, mediação, conciliação. Do lado adversarial: arbitragem e judicialização. Mediação não é ausência de conflito. É um método, com terceira pessoa, que não apaga a assimetria se ninguém a nomear. Informação transparente e escuta ativa são condições do método. Sem elas, a mesa é teatro.",
+            "startSeconds": 265.392
+          }
+        ]
+      },
+      {
+        "title": "Três esferas",
+        "startSeconds": 291.936,
+        "paragraphs": [
+          {
+            "text": "Terceiro bloco. Onde cada esfera trabalha o conflito, e onde falha.",
+            "startSeconds": 291.936
+          },
+          {
+            "text": "Gestão pública. Espaços e instrumentos: conselhos de meio ambiente, do CONAMA ao conselho estadual e ao conselho municipal. Comitês de bacia, o parlamento das águas. Conselhos gestores de unidades de conservação. Audiências públicas do licenciamento. Câmaras de mediação. Ministério Público. Termo de ajustamento de conduta.",
+            "startSeconds": 298.368
+          },
+          {
+            "text": "Limites do público: captura do regulador por quem ele deveria regular. Assimetria técnica na audiência, em que a comunidade não consegue ler o estudo. Baixa efetividade da fiscalização, que faz o acordo virar papel.",
+            "startSeconds": 323.784
+          },
+          {
+            "text": "Gestão privada. Instrumentos: licença social para operar, que não é a licença do órgão, é a aceitação social, sempre instável. Plano de relacionamento com a comunidade. Canal de escuta e ouvidoria. Avaliação prévia de risco social. Medida mitigadora e compensatória. Acordo extrajudicial.",
+            "startSeconds": 340.56
+          },
+          {
+            "text": "Limites do privado: visão apenas reputacional. Assimetria econômica diante da comunidade. Resistência a alterar projeto que já foi desenhado. Ouvidoria que não muda o traçado não é gestão de conflito. É relação pública.",
+            "startSeconds": 363.768
+          },
+          {
+            "text": "Terceiro setor. Instrumentos: assessoria técnica independente a quem foi atingido. Observatório e mapa de conflitos. O exemplo nacional é o mapa de conflitos envolvendo injustiça ambiental, da Fiocruz. Rede de apoio jurídico. Mediação facilitada. Mobilização pública.",
+            "startSeconds": 381.192
+          },
+          {
+            "text": "Limites: pouco recurso, e vulnerabilidade política quando a polarização está alta. A organização que assessora a comunidade não é neutra, e não precisa fingir que é. Neutra, no ponto, é a mesa de mediação quando há facilitador com mandato. A assessoria tem lado. Diga isso com clareza ética.",
+            "startSeconds": 403.008
+          }
+        ]
+      },
+      {
+        "title": "Cinco passos do mapa",
+        "startSeconds": 425.52,
+        "paragraphs": [
+          {
+            "text": "Quarto bloco. A ferramenta prática. Mapeamento em cinco passos.",
+            "startSeconds": 425.52
+          },
+          {
+            "text": "Passo um. Objeto e recorte territorial. Sobre o que é a disputa, e onde ela acontece no mapa.",
+            "startSeconds": 432.096
+          },
+          {
+            "text": "Passo dois. Atores e recursos de poder. Quem está na mesa, quem não está, e o que cada um tem: terra, laudo, voto, barco, dinheiro, tempo, norma.",
+            "startSeconds": 440.856
+          },
+          {
+            "text": "Passo três. Posição declarada e interesse real. O que a parte diz querer, e o que precisa para continuar existindo. Posição e interesse não são a mesma coisa.",
+            "startSeconds": 453.072
+          },
+          {
+            "text": "Passo quatro. Impactos e assimetrias. Quem sofre o dano, quem decide, quem fala mais alto.",
+            "startSeconds": 465.912
+          },
+          {
+            "text": "Passo cinco. Arenas e cenários. Onde isso pode ser tratado, e que acordo é possível sem apagar a assimetria. Também o cenário em que o acordo não é possível, e a disputa segue para outra arena.",
+            "startSeconds": 474.192
+          },
+          {
+            "text": "A atividade da turma é uma simulação de câmara técnica. Quatro grupos. Órgão ambiental ou comitê. Empreendedor. Comunidade pesqueira, moradores e organização de apoio. Equipe de mediação, no papel do gestor ambiental. O dossiê pode ser ampliação portuária ou drenagem em área alagável. O produto é um mapa de conflito e três cláusulas de um acordo mínimo. A rubrica olha o mapa, o uso dos instrumentos das três esferas, e a postura de escuta.",
+            "startSeconds": 489.624
+          }
+        ]
+      },
+      {
+        "title": "Caso do estuário",
+        "startSeconds": 523.608,
+        "paragraphs": [
+          {
+            "text": "Quinto bloco. Rio Grande, zona costeira e estuarina da Lagoa dos Patos.",
+            "startSeconds": 523.608
+          },
+          {
+            "text": "Os fios do conflito, ditos com nome. Expansão portuária, dragagem e logística industrial. Pesca artesanal. Conservação de marisma e de banhado. Vulnerabilidade urbana a alagamento e a contaminação.",
+            "startSeconds": 530.4
+          },
+          {
+            "text": "Os atores institucionais. Estado: IBAMA, FEPAM, Ministério Público, comitê de bacia. Empresas dos terminais. Associações de pescadores e organizações da sociedade civil.",
+            "startSeconds": 546.888
+          },
+          {
+            "text": "Na aula, você não escolhe um herói. Você mapeia. Qual é o objeto. Quem tem qual poder. Qual posição está declarada e qual interesse está por baixo. Qual arena cabe: audiência, comitê, termo de ajustamento, mediação. Onde a mediação seria falsa, porque a assimetria não foi nem sequer registrada.",
+            "startSeconds": 561.648
+          },
+          {
+            "text": "Quatro princípios éticos para o fechamento. Não esconder o conflito. Não usar educação e mediação para silenciar. Nomear a assimetria. Registrar a disputa em arena pública.",
+            "startSeconds": 584.28
+          }
+        ]
+      },
+      {
+        "title": "Tempo da prova",
+        "startSeconds": 598.272,
+        "paragraphs": [
+          {
+            "text": "Do zero aos cinco, a pergunta. Dos cinco aos catorze, conceito, injustiça, tipos e ciclo. Dos catorze aos trinta e um, as três esferas e o mapa no quadro. Dos trinta e um aos quarenta, o caso do estuário. Dos quarenta aos quarenta e cinco, os quatro princípios.",
+            "startSeconds": 598.272
+          }
+        ]
+      },
+      {
+        "title": "Revisão lenta",
+        "startSeconds": 618.456,
+        "paragraphs": [
+          {
+            "text": "Acselrad, injustiça ambiental. Zhouri, conflito e participação que não pode ser só simulada. Little, modos diferentes de apropriar o território. Quintas, educação no processo de gestão.",
+            "startSeconds": 618.456
+          },
+          {
+            "text": "Tipos: distributivo, territorial, espacial, cultural.",
+            "startSeconds": 633.264
+          },
+          {
+            "text": "Ciclo: latente, emergente, manifesto, escalonamento, negociação ou transformação.",
+            "startSeconds": 639.12
+          },
+          {
+            "text": "Resolução é acordo pontual. Gestão é arena contínua. Transformação mexe na causa.",
+            "startSeconds": 647.328
+          },
+          {
+            "text": "Público: conselho, comitê, audiência, Ministério Público, termo de ajustamento. Limite: captura e assimetria técnica.",
+            "startSeconds": 655.368
+          },
+          {
+            "text": "Privado: licença social para operar, ouvidoria, mitigação. Limite: reputação sem mudar o projeto.",
+            "startSeconds": 665.976
+          },
+          {
+            "text": "Terceiro setor: assessoria independente, mapa da Fiocruz. Limite: recurso e polarização.",
+            "startSeconds": 675.576
+          },
+          {
+            "text": "Cinco passos: objeto, atores e poder, posição e interesse, impacto e assimetria, arena e cenário.",
+            "startSeconds": 684.24
+          },
+          {
+            "text": "Caso: porto, dragagem, pesca artesanal, marisma, alagamento. Rio Grande. Lagoa dos Patos.",
+            "startSeconds": 693.528
+          }
+        ]
+      },
+      {
+        "title": "Fixação falada",
+        "startSeconds": 702.792,
+        "paragraphs": [
+          {
+            "text": "Primeira. Defina em uma frase. Disputa entre modos diferentes de usar e significar o território, com ameaça à continuidade de um grupo.",
+            "startSeconds": 702.792
+          },
+          {
+            "text": "Segunda. Qual a diferença entre resolução e transformação? Resolução fecha um acordo. Transformação enfrenta a causa e a assimetria.",
+            "startSeconds": 713.904
+          },
+          {
+            "text": "Terceira. A licença social para operar é a licença da FEPAM? Não. É a aceitação social da atividade. A licença do órgão é outra coisa. As duas podem existir uma sem a outra.",
+            "startSeconds": 725.4
+          },
+          {
+            "text": "Quarta. Quais são os cinco passos do mapa? Objeto. Atores e poder. Posição e interesse. Impacto e assimetria. Arena.",
+            "startSeconds": 740.352
+          },
+          {
+            "text": "Quinta. Por que a mediação pode ser um limite, e não só uma virtude? Porque, sem nomear a assimetria, a mesa só reproduz quem já fala mais alto.",
+            "startSeconds": 751.992
+          },
+          {
+            "text": "O ponto seis está fixado quando você preenche o mapa de cinco passos para o porto e a pesca sem tratar o pescador como público de uma palestra.",
+            "startSeconds": 763.728
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ponto-07",
+    "number": 7,
+    "title": "Ciência e saber tradicional",
+    "blurb": "Aula falada do ponto sete: limites e possibilidades dos dois saberes, ética, coprodução e o Fórum da Lagoa dos Patos.",
+    "src": "/podcasts/ponto-07.mp3",
+    "durationSeconds": 738.552,
+    "checks": [
+      {
+        "id": "saberes",
+        "prompt": "Diferencie informação científica e conhecimento tradicional, com os autores."
+      },
+      {
+        "id": "limites",
+        "prompt": "Dê um limite e uma possibilidade de cada saber."
+      },
+      {
+        "id": "normas",
+        "prompt": "Cite os marcos de proteção do conhecimento tradicional."
+      },
+      {
+        "id": "metodos",
+        "prompt": "Liste quatro estratégias de coprodução."
+      },
+      {
+        "id": "caso",
+        "prompt": "Una pesca artesanal e monitoramento científico na Lagoa dos Patos."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Abertura",
+        "startSeconds": 0.0,
+        "paragraphs": [
+          {
+            "text": "Ponto sete. Informação científica e informação tradicional como base da gestão ambiental. O objetivo geral é compreender limites e possibilidades das duas bases, e as formas éticas de integrá-las na decisão.",
+            "startSeconds": 0.0
+          },
+          {
+            "text": "A pergunta de abertura: para definir o defeso da pesca, ou para mapear o risco de inundação no estuário, basta o satélite e o laboratório, ou é preciso ouvir quem vive ali há gerações? A resposta da aula é a integração. Não é a média entre os dois. É coprodução, com regra ética.",
+            "startSeconds": 16.464
+          },
+          {
+            "text": "O erro de prova tem dois polos. O primeiro hierarquiza: o saber tradicional só vale quando a ciência confirma. O segundo romantiza: o saber tradicional não tem limite. Os dois empobrecem a gestão. Você vai nomear possibilidade e limite dos dois lados.",
+            "startSeconds": 37.68
+          }
+        ]
+      },
+      {
+        "title": "Dois sistemas",
+        "startSeconds": 57.384,
+        "paragraphs": [
+          {
+            "text": "Primeiro bloco. O que cada sistema é.",
+            "startSeconds": 57.384
+          },
+          {
+            "text": "Informação científica: produção sistemática, hipótese que pode ser testada, instrumento analítico, sensoriamento, padronização, capacidade de prever e de comparar escalas. Serve para sair do caso único e conversar com a norma, com o laboratório e com outra bacia.",
+            "startSeconds": 61.92
+          },
+          {
+            "text": "Conhecimento tradicional e local. As siglas em inglês são T E K e L E K. Em português, diga conhecimento ecológico tradicional e conhecimento ecológico local. São saberes acumulados na convivência histórica com o território. Povos indígenas, quilombolas, pescadores artesanais, agricultores familiares, extrativistas. A transmissão é oral e prática. Antônio Carlos Diegues, dois mil, e Fikret Berkes, dois mil e dezoito, são as referências para não tratar esse saber como folclore.",
+            "startSeconds": 82.416
+          },
+          {
+            "text": "A superação da hierarquia tem dois nomes. Enrique Leff, diálogo de saberes. Boaventura de Sousa Santos, ecologia de saberes. A frase que você leva: não se trata de validar o saber tradicional só quando a ciência concorda, nem de romantizá-lo sem crítica. Os dois entram conforme a pergunta de gestão. Qual decisão este saber melhora?",
+            "startSeconds": 118.344
+          }
+        ]
+      },
+      {
+        "title": "O que a ciência pode e não pode",
+        "startSeconds": 144.0,
+        "paragraphs": [
+          {
+            "text": "Segundo bloco. Limites e possibilidades da informação científica.",
+            "startSeconds": 144.0
+          },
+          {
+            "text": "Possibilidades. Detectar o que os sentidos não veem: elemento-traço no solo, patógeno na água, gás de efeito estufa, mudança climática global. Modelar no espaço e no tempo, com sistema de informação geográfica e série histórica. Padronizar, para a norma e para o direito. Um laudo atravessa uma licença. Uma memória, sozinha, pode não atravessar.",
+            "startSeconds": 150.624
+          },
+          {
+            "text": "Limites. Custo alto. Série histórica furada na escala local. Fragmentação disciplinar: o químico não fala com o antropólogo, e o problema está no meio. Linguagem fechada. Tecnocracia, a decisão de cima para baixo, desconectada de quem vive o efeito. Incerteza em sistema socioecológico complexo. Aqui entra a ciência pós-normal, de Silvio Funtowicz e Jerome Ravetz: quando a decisão é urgente, o valor está em disputa e a incerteza é alta, o especialista não basta. É preciso ampliar quem entra na avaliação.",
+            "startSeconds": 176.472
+          }
+        ]
+      },
+      {
+        "title": "O que o saber tradicional pode e não pode",
+        "startSeconds": 215.616,
+        "paragraphs": [
+          {
+            "text": "Terceiro bloco. Limites e possibilidades do conhecimento tradicional.",
+            "startSeconds": 215.616
+          },
+          {
+            "text": "Possibilidades. Memória ambiental de longo prazo: ciclo de cheia, maré, safra pesqueira, espécie que indica mudança. Observação fina de micro-habitat. Prática histórica de manejo. Legitimidade comunitária. Custo baixo de um monitoramento que já acontece todo dia, no trabalho.",
+            "startSeconds": 222.24
+          },
+          {
+            "text": "Limites. Especificidade territorial: o que vale num estuário não se copia noutro como se fosse protocolo universal. Vulnerabilidade a mudança abrupta e inédita: contaminante novo, extremo climático sem precedente na memória. Erosão do saber entre gerações, quando o jovem sai e a prática se interrompe. Risco de apropriação indevida, a biopirataria, levar o saber e o recurso sem retorno e sem consentimento.",
+            "startSeconds": 244.56
+          },
+          {
+            "text": "Duas frases para não errar o tom. Possibilidade não é superioridade. Limite não é desqualificação.",
+            "startSeconds": 275.208
+          }
+        ]
+      },
+      {
+        "title": "Ética e métodos",
+        "startSeconds": 284.184,
+        "paragraphs": [
+          {
+            "text": "Quarto bloco. Marcos legais e estratégias de coprodução.",
+            "startSeconds": 284.184
+          },
+          {
+            "text": "Proteção jurídica. Artigos duzentos e dezesseis e duzentos e vinte e cinco da Constituição. O duzentos e dezesseis protege o patrimônio cultural, e o saber tradicional cabe nessa proteção. O duzentos e vinte e cinco protege o ambiente. Os dois juntos impedem separar cultura e natureza como se o pescador fosse um detalhe do ecossistema.",
+            "startSeconds": 289.968
+          },
+          {
+            "text": "Decreto número seis mil e quarenta, de dois mil e sete. Política Nacional de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais.",
+            "startSeconds": 314.544
+          },
+          {
+            "text": "Lei número treze mil cento e vinte e três, de dois mil e quinze. Acesso ao patrimônio genético e ao conhecimento tradicional associado. É a lei que enfrenta a biopirataria no regime brasileiro. Não é uma lei de pesca. É uma lei de acesso e de repartição.",
+            "startSeconds": 325.824
+          },
+          {
+            "text": "Convenção número cento e sessenta e nove da Organização Internacional do Trabalho. Consulta livre, prévia e informada. Antes da decisão que afeta o povo ou a comunidade, não depois, e não como audiência de uma noite para cumprir etapa.",
+            "startSeconds": 344.808
+          },
+          {
+            "text": "No campo científico internacional, a plataforma de biodiversidade, a IPBES, trabalha a base múltipla de evidências, na linha de Maria Tengö e colegas, dois mil e catorze. Várias evidências, critérios explícitos, sem obrigar um saber a se traduzir até desaparecer.",
+            "startSeconds": 362.568
+          },
+          {
+            "text": "Estratégias operacionais, quatro, para aplicar e não só citar.",
+            "startSeconds": 382.584
+          },
+          {
+            "text": "Cogestão, ou comanejo participativo. O exemplo regional é o Fórum da Lagoa dos Patos, na gestão da pesca artesanal.",
+            "startSeconds": 388.248
+          },
+          {
+            "text": "Etnoecologia e etnopedologia. A classificação local de solos, de águas e de áreas de pesca, ao lado da classificação científica.",
+            "startSeconds": 398.376
+          },
+          {
+            "text": "Cartografia social junto com o sistema de informação geográfica participativo. O mapa da comunidade e o mapa do laboratório no mesmo plano.",
+            "startSeconds": 409.872
+          },
+          {
+            "text": "Monitoramento comunitário e ciência cidadã. Quem vive o lugar registra, com protocolo, e o dado entra na gestão.",
+            "startSeconds": 421.32
+          },
+          {
+            "text": "A atividade da turma é um protocolo de coprodução em quatro campos. Quais dados científicos são indispensáveis. Quais saberes locais completam o diagnóstico. Qual cuidado ético e legal, inclusive consulta e devolução. Qual método integrador. Os temas regionais: manejo pesqueiro, solo da agricultura familiar da Zona Sul, alerta comunitário de cheia e de qualidade da água.",
+            "startSeconds": 430.536
+          }
+        ]
+      },
+      {
+        "title": "Caso",
+        "startSeconds": 458.664,
+        "paragraphs": [
+          {
+            "text": "Quinto bloco. Estuário da Lagoa dos Patos, planície costeira, e a enchente de dois mil e vinte e quatro.",
+            "startSeconds": 458.664
+          },
+          {
+            "text": "Do lado do saber tradicional dos pescadores e dos ribeirinhos: leitura de vento, de salinização, de deslocamento de cardume. Três nomes de espécie para o caso ficar concreto: camarão-rosa, tainha e corvina. Memória histórica da cota de cheia. Isso não é cor local. É dado de gestão.",
+            "startSeconds": 467.16
+          },
+          {
+            "text": "Do lado da informação científica, FURG e Universidade Federal de Pelotas: monitoramento hidrológico, modelagem climática, análise de qualidade da água, mobilidade de elemento-traço em solo inundado.",
+            "startSeconds": 489.288
+          },
+          {
+            "text": "O resultado da integração, dito sem euforia: gestão costeira e sanitária mais precisa, mais legítima e mais justa. Precisa, porque vê o que o olho não mede. Legítima, porque quem pesca reconhece a regra. Justa, porque o saber não foi extraído sem retorno.",
+            "startSeconds": 504.816
+          },
+          {
+            "text": "Se a banca perguntar o cuidado ético nesse caso, a resposta é: consentimento, devolução do resultado, e recusa de usar o depoimento só como enfeite do estudo.",
+            "startSeconds": 524.832
+          }
+        ]
+      },
+      {
+        "title": "Tempo da prova",
+        "startSeconds": 537.576,
+        "paragraphs": [
+          {
+            "text": "Do zero aos cinco, a pergunta do defeso. Dos cinco aos treze, os dois sistemas e a ecologia de saberes. Dos treze aos vinte e cinco, o quadro de duas colunas, limite e possibilidade. Dos vinte e cinco aos trinta e três, as normas e os quatro métodos. Dos trinta e três aos quarenta, o Fórum e a enchente. Dos quarenta aos quarenta e cinco, a síntese crítica.",
+            "startSeconds": 537.576
+          }
+        ]
+      },
+      {
+        "title": "Revisão lenta",
+        "startSeconds": 564.648,
+        "paragraphs": [
+          {
+            "text": "Ciência: hipótese, instrumento, padrão, comparação de escala.",
+            "startSeconds": 564.648
+          },
+          {
+            "text": "Saber tradicional: Diegues e Berkes. Memória, prática, oralidade. Povos indígenas, quilombolas, pesca artesanal, agricultura familiar.",
+            "startSeconds": 570.792
+          },
+          {
+            "text": "Leff, diálogo de saberes. Santos, ecologia de saberes. Funtowicz e Ravetz, ciência pós-normal.",
+            "startSeconds": 582.936
+          },
+          {
+            "text": "Ciência pode: elemento-traço, patógeno, clima, série, norma.",
+            "startSeconds": 592.416
+          },
+          {
+            "text": "Ciência não pode sozinha: custo, série local furada, tecnocracia, incerteza.",
+            "startSeconds": 598.872
+          },
+          {
+            "text": "Saber tradicional pode: cheia, maré, cardume, manejo, monitoramento barato.",
+            "startSeconds": 606.624
+          },
+          {
+            "text": "Saber tradicional não pode sozinho: transferência cega, extremo inédito, erosão entre gerações, biopirataria.",
+            "startSeconds": 614.064
+          },
+          {
+            "text": "Decreto seis mil e quarenta. Lei treze mil cento e vinte e três. Convenção cento e sessenta e nove. Consulta livre, prévia e informada.",
+            "startSeconds": 623.808
+          },
+          {
+            "text": "Métodos: cogestão, etnoecologia, cartografia social, ciência cidadã.",
+            "startSeconds": 635.112
+          },
+          {
+            "text": "Caso: Fórum da Lagoa dos Patos. Camarão-rosa, tainha, corvina. FURG e UFPel. Enchente de dois mil e vinte e quatro.",
+            "startSeconds": 642.336
+          }
+        ]
+      },
+      {
+        "title": "Fixação falada",
+        "startSeconds": 653.064,
+        "paragraphs": [
+          {
+            "text": "Primeira. O que é validar o saber tradicional só quando a ciência concorda? É manter a hierarquia que Leff e Santos recusam.",
+            "startSeconds": 653.064
+          },
+          {
+            "text": "Segunda. Dê um limite da ciência que o saber tradicional não tem, e um limite do saber tradicional que a ciência trata melhor. A ciência, sozinha, decide de cima e custa caro na escala local. O saber tradicional, sozinho, não vê o contaminante novo nem se transfere como protocolo universal. O elemento-traço pede laboratório. A memória da cheia pede quem viveu o estuário.",
+            "startSeconds": 663.432
+          },
+          {
+            "text": "Terceira. Qual lei trata do conhecimento tradicional associado ao patrimônio genético? A lei treze mil cento e vinte e três, de dois mil e quinze.",
+            "startSeconds": 691.032
+          },
+          {
+            "text": "Quarta. O que a convenção cento e sessenta e nove exige, e quando? Consulta livre, prévia e informada, antes da decisão.",
+            "startSeconds": 702.768
+          },
+          {
+            "text": "Quinta. Una os dois saberes numa decisão de defeso. O pescador lê vento, sal e cardume. O laboratório lê água, estoque e série. A regra do defeso fica melhor, e mais legítima, quando os dois entram no Fórum, com devolução do que foi estudado.",
+            "startSeconds": 712.872
+          },
+          {
+            "text": "O ponto sete está fixado quando você preenche as duas colunas sem humilhar nenhum dos saberes, e ainda cita o cuidado ético.",
+            "startSeconds": 731.424
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ponto-08",
+    "number": 8,
+    "title": "Comunidades, atividades e impactos",
+    "blurb": "Aula falada do ponto oito: metabolismo social, cadeias de impacto, vulnerabilidade e a matriz FPEIR na enchente.",
+    "src": "/podcasts/ponto-08.mp3",
+    "durationSeconds": 785.52,
+    "checks": [
+      {
+        "id": "desenvolvimento",
+        "prompt": "Diferencie crescimento e desenvolvimento sustentável, com as dimensões de Sachs."
+      },
+      {
+        "id": "impacto",
+        "prompt": "Defina impacto ambiental e amplie para impacto socioambiental."
+      },
+      {
+        "id": "setores",
+        "prompt": "Relacione urbanização, agropecuária e porto com seus impactos."
+      },
+      {
+        "id": "vulnerabilidade",
+        "prompt": "Escreva a fórmula da vulnerabilidade e explique cada termo."
+      },
+      {
+        "id": "fpeir",
+        "prompt": "Monte a cadeia FPEIR e aplique à enchente de dois mil e vinte e quatro."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Abertura",
+        "startSeconds": 0.0,
+        "paragraphs": [
+          {
+            "text": "Ponto oito. Inter-relações entre comunidades, atividades humanas e impactos socioambientais. O objetivo geral é analisar como atividades humanas, em diferentes escalas, produzem impactos sobre comunidades e sobre o ambiente, e como a gestão ambiental responde a essa cadeia.",
+            "startSeconds": 0.0
+          },
+          {
+            "text": "A pergunta de abertura: um desastre como a enchente de dois mil e vinte e quatro no Rio Grande do Sul é um evento puramente natural, ou o resultado de inter-relações entre atividades humanas e o meio? A resposta da aula é a inter-relação. Chuva extrema é um fator. O desastre, na forma como atingiu casas, trabalho e saúde, é socioambiental.",
+            "startSeconds": 21.168
+          },
+          {
+            "text": "Impacto não é uma mancha no mapa. É o efeito de uma atividade sobre um modo de viver, e o efeito desse modo de viver sobre o ambiente. A comunidade não é plateia. É parte do sistema.",
+            "startSeconds": 46.008
+          }
+        ]
+      },
+      {
+        "title": "Sociedade e natureza",
+        "startSeconds": 60.696,
+        "paragraphs": [
+          {
+            "text": "Primeiro bloco. Modelos de desenvolvimento.",
+            "startSeconds": 60.696
+          },
+          {
+            "text": "Há uma ruptura histórica na relação entre sociedade e natureza. Dois conceitos ajudam a nomear a escala dessa ruptura. Antropoceno: a época em que a atividade humana se tornou força geológica. Fronteiras planetárias: os limites do sistema Terra que não convém ultrapassar. As que você cita, porque a aula as destaca: clima, integridade da biosfera, ciclos biogeoquímicos de nitrogênio e de fósforo, mudança no uso do solo, água doce. Não precisa listar as nove fronteiras se não estiver seguro. Precisa não tratar o planeta como cenário ilimitado.",
+            "startSeconds": 65.592
+          },
+          {
+            "text": "Crescimento econômico não é o mesmo que desenvolvimento sustentável. José Eli da Veiga, dois mil e seis, e Gabriela Scotto, Isabel Carvalho e Roberto Guimarães, dois mil e sete, sustentam essa diferença. Crescer é aumentar produto. Desenvolver, no sentido que a aula usa, é melhorar condições sem destruir a base. Ignacy Sachs desdobra o desenvolvimento em dimensões: social, ambiental, econômica, espacial e cultural. Cinco. Se você só falar nas três clássicas, falta espaço e cultura, e o território costeiro precisa das duas.",
+            "startSeconds": 105.6
+          },
+          {
+            "text": "Metabolismo social, na linha de Peter May e de Carlos Walter Porto-Gonçalves. A sociedade extrai, transforma, distribui, consome e descarta. Cada etapa gera externalidade. Externalidade é o custo que não entra no preço e cai sobre outro: o bairro, o estuário, a geração seguinte. Gestão ambiental é, em boa parte, trazer essa externalidade para a decisão.",
+            "startSeconds": 145.992
+          }
+        ]
+      },
+      {
+        "title": "Atividades e impactos",
+        "startSeconds": 172.824,
+        "paragraphs": [
+          {
+            "text": "Segundo bloco. A definição e as cadeias.",
+            "startSeconds": 172.824
+          },
+          {
+            "text": "A definição técnico-legal de impacto ambiental está na resolução do CONAMA número um, de mil novecentos e oitenta e seis. É a alteração das propriedades físicas, químicas e biológicas do meio, causada por atividade humana, que afeta a saúde, a segurança, o bem-estar, as atividades sociais e econômicas, a biota, a estética e a qualidade dos recursos. A aula pede a ampliação para impacto socioambiental: entram, de modo explícito, os efeitos ecológicos, sanitários, econômicos e culturais sobre as comunidades. Não fique só na definição de oitenta e seis. Dê o passo seguinte.",
+            "startSeconds": 177.84
+          },
+          {
+            "text": "Três setores e suas cadeias, para falar completos.",
+            "startSeconds": 220.608
+          },
+          {
+            "text": "Urbanização acelerada e déficit de saneamento. Impermeabilização do solo. Drenagem precária. Esgoto inadequado. Resíduo sólido. Doença de veiculação hídrica. Uma atividade, cinco efeitos encadeados.",
+            "startSeconds": 225.744
+          },
+          {
+            "text": "Uso intensivo do solo e agropecuária. Erosão. Compactação. Perda de matéria orgânica. Contaminação difusa por agroquímico e por nutriente. Supressão de banhado e de vegetação nativa.",
+            "startSeconds": 243.456
+          },
+          {
+            "text": "Indústria, mineração e logística portuária e costeira. Efluente. Emissão atmosférica. Dragagem. Alteração hidrodinâmica. Contaminação por elemento-traço.",
+            "startSeconds": 259.344
+          },
+          {
+            "text": "A tipologia do impacto, para classificar e não só descrever. Positivo ou negativo. Direto ou indireto. Imediato ou tardio. Reversível ou irreversível. Cumulativo. Sinérgico. Cumulativo é a soma. Sinérgico é a combinação que produz efeito maior do que a soma. Dragagem mais ocupação de banhado mais chuva extrema não é três problemas lado a lado. É um efeito que se amplifica.",
+            "startSeconds": 273.312
+          }
+        ]
+      },
+      {
+        "title": "Escala e vulnerabilidade",
+        "startSeconds": 303.792,
+        "paragraphs": [
+          {
+            "text": "Terceiro bloco. Do global ao bairro.",
+            "startSeconds": 303.792
+          },
+          {
+            "text": "A cadeia de escalas, dita de uma vez. Desmatamento e emissão global intensificam extremos climáticos. O extremo vira inundação regional. A inundação cai de modo desigual sobre comunidade periférica, ribeirinha e pesqueira. Quem menos contribuiu para a pressão muitas vezes absorve o pior impacto. Isso é injustiça ambiental, e conversa com o ponto seis. Não repita o ponto seis inteiro. Use o conceito e volte para a cadeia.",
+            "startSeconds": 308.328
+          },
+          {
+            "text": "A fórmula da vulnerabilidade socioambiental. Exposição, vezes sensibilidade, dividido pela capacidade adaptativa. Três termos.",
+            "startSeconds": 339.936
+          },
+          {
+            "text": "Exposição: o quanto o lugar e a pessoa estão no caminho do perigo. A casa na planície alagável está exposta.",
+            "startSeconds": 351.432
+          },
+          {
+            "text": "Sensibilidade: o quanto aquele grupo sofre quando o perigo chega. Idoso, criança, quem depende da pesca diária, quem não tem outro abrigo.",
+            "startSeconds": 360.528
+          },
+          {
+            "text": "Capacidade adaptativa: o quanto se consegue antecipar, responder e se reorganizar. Alerta, renda, rede de apoio, política pública, conhecimento do lugar.",
+            "startSeconds": 371.496
+          },
+          {
+            "text": "Se a exposição é alta e a capacidade é baixa, a vulnerabilidade sobe. A gestão pode atuar nos três termos. Não só na obra depois do desastre.",
+            "startSeconds": 383.88
+          }
+        ]
+      },
+      {
+        "title": "Matriz FPEIR",
+        "startSeconds": 396.0,
+        "paragraphs": [
+          {
+            "text": "Quarto bloco. A ferramenta integradora, da OCDE e do programa das Nações Unidas para o meio ambiente. Em português, FPEIR. Forças motrizes, pressões, estado, impactos, respostas. Em inglês, a sigla é D P S I R. Na prova, fale FPEIR e, se quiser, diga que é a mesma cadeia.",
+            "startSeconds": 396.0
+          },
+          {
+            "text": "Forças motrizes. O modelo econômico, a urbanização, a demanda por mercadoria e por logística. É a causa estrutural, não o cano quebrado.",
+            "startSeconds": 418.944
+          },
+          {
+            "text": "Pressões. Emissão, desmatamento, impermeabilização, lançamento de efluente. É o que as forças fazem no ambiente, de modo mensurável.",
+            "startSeconds": 430.416
+          },
+          {
+            "text": "Estado. A qualidade da água, a saúde do solo, a biodiversidade, o regime climático. É como o sistema está.",
+            "startSeconds": 441.984
+          },
+          {
+            "text": "Impactos. Dano à saúde pública, perda de renda pesqueira ou agrícola, deslocamento de pessoas. É o que o estado alterado faz na vida.",
+            "startSeconds": 452.136
+          },
+          {
+            "text": "Respostas da gestão ambiental. Ordenamento territorial. Saneamento universal. Conservação de solo e de bacia. Licenciamento. Adaptação climática. Participação comunitária.",
+            "startSeconds": 463.344
+          },
+          {
+            "text": "O ponto didático do quadro é mostrar onde a gestão intervém. Resposta só em impacto é remediação. Resposta em força motriz e em pressão é prevenção. A atividade da turma pede as duas: pelo menos duas respostas preventivas, atuando em força e pressão, e duas mitigadoras ou adaptativas, atuando em estado e impacto.",
+            "startSeconds": 479.16
+          },
+          {
+            "text": "Os temas locais para o diagrama: rizicultura irrigada na planície, expansão urbana sobre banhado, atividade portuária, resíduo sólido urbano.",
+            "startSeconds": 503.352
+          }
+        ]
+      },
+      {
+        "title": "A enchente",
+        "startSeconds": 514.968,
+        "paragraphs": [
+          {
+            "text": "Quinto bloco. Aplicação completa. Maio de dois mil e vinte e quatro, Sul do Rio Grande do Sul. O número que o plano usa: quatrocentos e setenta e oito de quatrocentos e noventa e sete municípios gaúchos afetados. Não transforme o número em troféu de memória se ele te atrapalhar na fala. Use para mostrar escala. Quase todo o estado.",
+            "startSeconds": 514.968
+          },
+          {
+            "text": "Força motriz: mudança climática global e o modelo de uso do território.",
+            "startSeconds": 539.52
+          },
+          {
+            "text": "Pressão: uso do solo, supressão de área úmida, impermeabilização urbana.",
+            "startSeconds": 546.408
+          },
+          {
+            "text": "Estado: alagamento prolongado, mobilização de elemento-traço e de patógeno em solo e em água costeira.",
+            "startSeconds": 553.512
+          },
+          {
+            "text": "Impacto: risco sanitário, perda de moradia, perda econômica de comunidade ribeirinha.",
+            "startSeconds": 562.464
+          },
+          {
+            "text": "Resposta: gestão ambiental integrada, saneamento, manejo conservacionista do solo, planejamento urbano que não volte a ocupar do mesmo modo a área alagável.",
+            "startSeconds": 570.48
+          },
+          {
+            "text": "Se você contar só a água, falta a comunidade. Se contar só a comunidade, falta a cadeia. O FPEIR obriga as duas coisas.",
+            "startSeconds": 583.008
+          }
+        ]
+      },
+      {
+        "title": "Tempo da prova",
+        "startSeconds": 593.472,
+        "paragraphs": [
+          {
+            "text": "Do zero aos cinco, a pergunta da enchente. Dos cinco aos catorze, antropoceno, fronteiras, Sachs e metabolismo. Dos catorze aos vinte e cinco, os três setores e a vulnerabilidade. Dos vinte e cinco aos trinta e quatro, o FPEIR desenhado no quadro. Dos trinta e quatro aos quarenta, o caso. Dos quarenta aos quarenta e cinco, a síntese.",
+            "startSeconds": 593.472
+          }
+        ]
+      },
+      {
+        "title": "Revisão lenta",
+        "startSeconds": 618.96,
+        "paragraphs": [
+          {
+            "text": "Antropoceno. Fronteiras: clima, biosfera, nitrogênio e fósforo, uso do solo, água doce.",
+            "startSeconds": 618.96
+          },
+          {
+            "text": "Crescimento não é desenvolvimento. Veiga. Scotto, Carvalho e Guimarães. Sachs: social, ambiental, econômica, espacial, cultural.",
+            "startSeconds": 627.72
+          },
+          {
+            "text": "Metabolismo: extrair, transformar, distribuir, consumir, descartar. Externalidade.",
+            "startSeconds": 640.104
+          },
+          {
+            "text": "Impacto, resolução um do CONAMA, de oitenta e seis. Impacto socioambiental acrescenta comunidade, saúde, trabalho e cultura.",
+            "startSeconds": 649.008
+          },
+          {
+            "text": "Urbanização: impermeabilização, drenagem, esgoto, resíduo, doença.",
+            "startSeconds": 659.736
+          },
+          {
+            "text": "Agropecuária: erosão, compactação, matéria orgânica, agroquímico, banhado.",
+            "startSeconds": 667.08
+          },
+          {
+            "text": "Porto e indústria: efluente, emissão, dragagem, hidrodinâmica, elemento-traço.",
+            "startSeconds": 674.4
+          },
+          {
+            "text": "Tipos: direto, indireto, imediato, tardio, reversível, irreversível, cumulativo, sinérgico.",
+            "startSeconds": 681.984
+          },
+          {
+            "text": "Vulnerabilidade igual a exposição, vezes sensibilidade, dividido pela capacidade adaptativa.",
+            "startSeconds": 691.464
+          },
+          {
+            "text": "FPEIR. Força. Pressão. Estado. Impacto. Resposta.",
+            "startSeconds": 700.032
+          },
+          {
+            "text": "Enchente de dois mil e vinte e quatro. Quatrocentos e setenta e oito municípios. Lagoa dos Patos. Canal São Gonçalo.",
+            "startSeconds": 707.304
+          }
+        ]
+      },
+      {
+        "title": "Fixação falada",
+        "startSeconds": 717.312,
+        "paragraphs": [
+          {
+            "text": "Primeira. Diga as cinco dimensões de Sachs. Social, ambiental, econômica, espacial, cultural.",
+            "startSeconds": 717.312
+          },
+          {
+            "text": "Segunda. O que a resolução um de oitenta e seis não esgota? Ela define impacto ambiental. O ponto pede o socioambiental: o efeito sobre a comunidade, a saúde, a renda e a cultura.",
+            "startSeconds": 726.576
+          },
+          {
+            "text": "Terceira. Recite a fórmula. Exposição vezes sensibilidade, dividido pela capacidade adaptativa.",
+            "startSeconds": 741.648
+          },
+          {
+            "text": "Quarta. Onde está a prevenção no FPEIR? Nas respostas que atuam na força motriz e na pressão, não só no impacto já sofrido.",
+            "startSeconds": 751.056
+          },
+          {
+            "text": "Quinta. Monte a enchente em cinco palavras, na ordem. Clima e modelo de uso. Supressão de área úmida. Água e solo contaminados pelo alagamento. Casa e renda. Saneamento, solo e planejamento.",
+            "startSeconds": 761.328
+          },
+          {
+            "text": "O ponto oito está fixado quando você desenha a cadeia no quadro e aponta, com o dedo, o lugar da prevenção e o lugar da remediação.",
+            "startSeconds": 778.224
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ponto-09",
+    "number": 9,
+    "title": "Energia, produção, consumo e impactos",
+    "blurb": "Aula falada do ponto nove: matrizes, impactos de cada fonte, instrumentos de gestão e a transição na costa gaúcha.",
+    "src": "/podcasts/ponto-09.mp3",
+    "durationSeconds": 734.832,
+    "checks": [
+      {
+        "id": "matrizes",
+        "prompt": "Diferencie matriz energética e matriz elétrica, no mundo e no Brasil."
+      },
+      {
+        "id": "fontes",
+        "prompt": "Dê um impacto de fóssil, de hidrelétrica, de biomassa, de eólica e de solar."
+      },
+      {
+        "id": "hierarquia",
+        "prompt": "Ordene a hierarquia da gestão: eficiência, planejamento, licenciamento, economia circular."
+      },
+      {
+        "id": "justa",
+        "prompt": "Explique transição energética justa em uma frase."
+      },
+      {
+        "id": "caso",
+        "prompt": "Aplique o ponto à eólica e ao hidrogênio no litoral sul."
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Abertura",
+        "startSeconds": 0.0,
+        "paragraphs": [
+          {
+            "text": "Ponto nove. Energia, produção, consumo e impactos, diante da gestão ambiental. O objetivo geral é analisar as relações entre a matriz energética, os padrões de produção e de consumo, os impactos socioambientais das fontes, e as ações de gestão que tornam uma transição digna desse nome.",
+            "startSeconds": 0.0
+          },
+          {
+            "text": "A pergunta de abertura: energia renovável significa energia sem impacto socioambiental? A resposta é não. Renovável descreve a reposição da fonte, não a inocência do projeto. Hidrelétrica alaga. Eólica ocupa duna, rota de ave e pesqueiro. Solar ocupa solo e deixa painel no fim da vida. Biomassa pode competir com comida e com mata. A gestão ambiental começa quando essa frase é dita sem medo de estragar o discurso da transição.",
+            "startSeconds": 22.128
+          }
+        ]
+      },
+      {
+        "title": "Matrizes",
+        "startSeconds": 55.44,
+        "paragraphs": [
+          {
+            "text": "Primeiro bloco. Energia como base biofísica da economia e da vida. O objetivo de desenvolvimento sustentável número sete pede energia limpa e acessível. Ao lado dele está a pobreza energética: gente sem energia suficiente para cozinhar, estudar e se aquecer, enquanto outro consumo cresce sem limite. Os dois problemas cabem na mesma aula.",
+            "startSeconds": 55.44
+          },
+          {
+            "text": "Diferença que não pode falhar. Matriz energética é o conjunto de todas as fontes que a sociedade usa: eletricidade, combustível de transporte, calor industrial, lenha. Matriz elétrica é só a eletricidade. O Brasil parece muito renovável se você olha só a tomada. Parece menos renovável se você olha o caminhão.",
+            "startSeconds": 81.72
+          },
+          {
+            "text": "Os números de referência, falados com prudência, como ordem de grandeza do material do curso. No mundo, cerca de oitenta por cento da energia ainda vem de combustível fóssil: petróleo, carvão e gás natural. Essa queima responde pela maior parte das emissões globais de gases de efeito estufa, na casa de setenta e três por cento. No Brasil, segundo o balanço energético nacional, da Empresa de Pesquisa Energética, a matriz energética fica em torno de quarenta e nove por cento renovável, e a matriz elétrica em torno de oitenta e oito a oitenta e nove por cento renovável, com hidráulica, eólica, solar e biomassa. O transporte rodoviário continua altamente dependente de derivado de petróleo. Por isso a frase: não confunda a tomada com a economia inteira.",
+            "startSeconds": 105.48
+          },
+          {
+            "text": "Produção e consumo. Sociedade hiperconsumista, cadeia global intensiva em energia, demanda que cresce na indústria, no transporte e em centro de dados. Desigualdade de consumo por pessoa. Gestão ambiental da energia que não fala de consumo só fala de oferta. E oferta sem limite de demanda empurra o impacto para o território seguinte.",
+            "startSeconds": 157.632
+          }
+        ]
+      },
+      {
+        "title": "Fontes e impactos",
+        "startSeconds": 182.496,
+        "paragraphs": [
+          {
+            "text": "Segundo bloco. Cada fonte, com o impacto que lhe é próprio. Fale em ciclo de vida, não só na hora em que a usina está bonita na foto.",
+            "startSeconds": 182.496
+          },
+          {
+            "text": "Combustíveis fósseis. Petróleo, carvão mineral, gás natural. No Rio Grande do Sul, o exemplo do carvão é Candiota. Impactos: emissão de gases de efeito estufa, chuva ácida, material particulado, contaminação de solo e de água por hidrocarboneto e por cinza, vazamento na costa. O fóssil não é o passado remoto. É a base que a transição ainda carrega, sobretudo no transporte.",
+            "startSeconds": 193.248
+          },
+          {
+            "text": "Hidrelétricas. Alagamento de ecossistema e de terra fértil. Deslocamento compulsório de comunidade. Alteração do regime dos rios. Emissão de metano em reservatório, sobretudo onde a biomassa ficou submersa. Energia renovável com impacto irreversível sobre o lugar e sobre quem morava nele.",
+            "startSeconds": 222.312
+          },
+          {
+            "text": "Biomassa e biocombustível. Cana, soja, lenha, biogás. O balanço de carbono pode ser favorável quando a gestão é séria. O risco é competição por solo, desmatamento indireto e pressão sobre a água. A possibilidade que interessa à gestão ambiental, e que conversa com saneamento, é o aproveitamento energético do resíduo: biogás de aterro, de estação de tratamento de esgoto e de dejeto da agropecuária. Aqui a energia resolve um passivo, em vez de abrir uma nova fronteira.",
+            "startSeconds": 245.232
+          },
+          {
+            "text": "Eólica e solar fotovoltaica. Emissão operacional de gases de efeito estufa muito baixa. Impactos reais na implantação e no fim da vida. Ocupação de território, de duna e de banhado. Ruído. Colisão de ave. Conflito fundiário. Conflito com a pesca, no caso da eólica no mar. Mineração de mineral crítico. Resíduo futuro de pá e de painel. Dizer que não há impacto é marketing. Dizer que o impacto é igual ao do carvão é falso. A aula compara. Não iguala, e não absolve.",
+            "startSeconds": 280.056
+          }
+        ]
+      },
+      {
+        "title": "Instrumentos",
+        "startSeconds": 317.016,
+        "paragraphs": [
+          {
+            "text": "Terceiro bloco. O que a gestão faz. A hierarquia que você desenha no quadro, nesta ordem.",
+            "startSeconds": 317.016
+          },
+          {
+            "text": "Primeiro, o lado da demanda. Reduzir e eficientizar antes de expandir a oferta. Eficiência energética. O programa nacional de conservação, o PROCEL. Etiquetagem. Sistema de gestão de energia, norma ISO cinquenta mil e um. Arquitetura bioclimática. Mobilidade que não dependa só do combustível. Economia circular. A frase de ouro: reduzir consumo antes de inaugurar usina.",
+            "startSeconds": 325.2
+          },
+          {
+            "text": "Segundo, o lado da oferta e do território. Planejamento energético integrado. Avaliação ambiental estratégica, que olha o conjunto de projetos, não uma licença isolada. Zoneamento ecológico-econômico. Planejamento espacial marinho, indispensável se a conversa chegar ao mar. Licenciamento rigoroso, com estudo de impacto. A resolução do CONAMA número um, de oitenta e seis, e a resolução quatrocentos e sessenta e dois, de dois mil e catorze, específica para empreendimentos eólicos.",
+            "startSeconds": 355.176
+          },
+          {
+            "text": "Terceiro, a economia circular no encontro entre saneamento e energia. Geração distribuída. Biodigestão. Biogás em estação de tratamento, em aterro e em propriedade rural. O biofertilizante devolve matéria ao solo. Um instrumento, três políticas: resíduo, solo e energia.",
+            "startSeconds": 391.08
+          },
+          {
+            "text": "Quarto, o nome do conjunto: transição energética justa. Descarbonizar com participação comunitária, com repartição de benefício, com proteção dos meios de vida tradicionais e com combate à pobreza energética. Sem justiça, a transição troca o poluente e mantém o expulsor.",
+            "startSeconds": 413.184
+          }
+        ]
+      },
+      {
+        "title": "Caso do litoral sul",
+        "startSeconds": 434.04,
+        "paragraphs": [
+          {
+            "text": "Quarto caso, quinto bloco. Litoral sul do Rio Grande do Sul. Rio Grande, Santa Vitória do Palmar, Chuí. Expansão da energia eólica em terra e projetos no mar. Hidrogênio verde no porto de Rio Grande. São José do Norte entra quando o exemplo é o parque costeiro.",
+            "startSeconds": 434.04
+          },
+          {
+            "text": "Oportunidades, ditas sem ironia. Potencial de vento alto. Descarbonização da indústria. Emprego. Arrecadação local.",
+            "startSeconds": 454.512
+          },
+          {
+            "text": "Desafios, ditos sem alarmismo vazio. Sobreposição com duna, com banhado costeiro, com rota migratória de ave, com área de pesca artesanal e com uso comunitário da costa.",
+            "startSeconds": 465.864
+          },
+          {
+            "text": "O papel da gestão ambiental, no espírito de um curso do Instituto de Oceanografia: avaliação ambiental estratégica, planejamento espacial marinho, monitoramento da biodiversidade, consulta prévia, mediação de conflito. O produto da atividade de turma é um parecer. Impactos diretos e indiretos no ciclo de vida. Comunidades afetadas. Instrumentos: avaliação estratégica, licenciamento, norma de gestão de energia, logística reversa. Três salvaguardas para a transição ser justa.",
+            "startSeconds": 479.616
+          },
+          {
+            "text": "Uma frase de fecho. Gestão ambiental da energia decide a fonte, o consumo e o território no mesmo plano. Sem um dos três, a resposta está incompleta.",
+            "startSeconds": 515.304
+          }
+        ]
+      },
+      {
+        "title": "Tempo da prova",
+        "startSeconds": 527.736,
+        "paragraphs": [
+          {
+            "text": "Do zero aos cinco, a pergunta da renovável sem impacto. Dos cinco aos catorze, as duas matrizes e o consumo. Dos catorze aos vinte e cinco, as fontes comparadas. Dos vinte e cinco aos trinta e quatro, a hierarquia no quadro. Dos trinta e quatro aos quarenta, o litoral sul. Dos quarenta aos quarenta e cinco, quatro mensagens.",
+            "startSeconds": 527.736
+          },
+          {
+            "text": "As quatro. Tomada não é matriz energética. Toda fonte tem território. Eficiência vem antes da usina nova. Transição sem justiça é troca de marketing.",
+            "startSeconds": 552.48
+          }
+        ]
+      },
+      {
+        "title": "Revisão lenta",
+        "startSeconds": 565.392,
+        "paragraphs": [
+          {
+            "text": "Objetivo sete: energia limpa e acessível, e pobreza energética.",
+            "startSeconds": 565.392
+          },
+          {
+            "text": "Matriz energética, tudo. Matriz elétrica, só a eletricidade.",
+            "startSeconds": 572.376
+          },
+          {
+            "text": "Mundo: cerca de oitenta por cento fóssil. Cerca de setenta e três por cento das emissões.",
+            "startSeconds": 578.904
+          },
+          {
+            "text": "Brasil: cerca de quarenta e nove por cento renovável na energia. Cerca de oitenta e oito por cento renovável na eletricidade. Transporte ainda fóssil.",
+            "startSeconds": 586.776
+          },
+          {
+            "text": "Fóssil e Candiota: clima, chuva ácida, particulado, solo, água, costa.",
+            "startSeconds": 599.088
+          },
+          {
+            "text": "Hidrelétrica: alagamento, deslocamento, regime do rio, metano.",
+            "startSeconds": 606.72
+          },
+          {
+            "text": "Biomassa: solo, desmatamento indireto, água. Biogás de aterro, de esgoto e de dejeto como possibilidade.",
+            "startSeconds": 613.128
+          },
+          {
+            "text": "Eólica e solar: baixa emissão operacional. Duna, banhado, ave, pesca, mineral crítico, resíduo de pá e de painel.",
+            "startSeconds": 622.824
+          },
+          {
+            "text": "Hierarquia. Eficiência e ISO cinquenta mil e um. Planejamento: avaliação estratégica, zoneamento, planejamento espacial marinho. Licenciamento, inclusive a resolução quatrocentos e sessenta e dois para eólica. Economia circular e biogás. Transição justa.",
+            "startSeconds": 632.832
+          },
+          {
+            "text": "Caso. Vento no litoral sul. Hidrogênio verde no porto de Rio Grande. Consulta, mar e biodiversidade.",
+            "startSeconds": 653.952
+          }
+        ]
+      },
+      {
+        "title": "Fixação falada",
+        "startSeconds": 663.072,
+        "paragraphs": [
+          {
+            "text": "Primeira. Por que o Brasil não é oitenta e oito por cento renovável em tudo? Porque esse número é da matriz elétrica. A matriz energética, que inclui transporte e calor, fica perto de quarenta e nove por cento.",
+            "startSeconds": 663.072
+          },
+          {
+            "text": "Segunda. Dê um impacto da eólica que não é emissão de chaminé. Ocupação de duna ou de banhado, risco para ave, ou conflito com a pesca.",
+            "startSeconds": 678.528
+          },
+          {
+            "text": "Terceira. O que vem antes de inaugurar outra usina? Reduzir e eficientizar o consumo. Norma ISO cinquenta mil e um. PROCEL.",
+            "startSeconds": 690.36
+          },
+          {
+            "text": "Quarta. O que torna a transição justa? Participação, repartição de benefício, proteção de modo de vida tradicional e combate à pobreza energética.",
+            "startSeconds": 701.544
+          },
+          {
+            "text": "Quinta. Qual instrumento olha o conjunto de parques, e não um projeto isolado? A avaliação ambiental estratégica. No mar, o planejamento espacial marinho.",
+            "startSeconds": 713.808
+          },
+          {
+            "text": "O ponto nove está fixado quando você compara duas fontes sem absolver nenhuma, e ainda diz quem, no território, pagaria o custo do projeto.",
+            "startSeconds": 726.192
+          }
+        ]
+      }
+    ]
+  }
+]

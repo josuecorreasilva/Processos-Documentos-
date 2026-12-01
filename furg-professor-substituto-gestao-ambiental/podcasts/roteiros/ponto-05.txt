@@ -1,0 +1,128 @@
+TITLE: Ferramentas técnicas e legais
+BLURB: Aula falada do ponto cinco: a caixa de ferramentas pública, privada e do terceiro setor, aplicada a solo e água.
+CHECK: taxonomia | Classifique os instrumentos em quatro famílias.
+CHECK: pnma | Cite o artigo nove da Política Nacional do Meio Ambiente e cinco instrumentos.
+CHECK: licenca | Explique o licenciamento em três fases e duas resoluções do CONAMA.
+CHECK: privado | Diferencie ISO catorze mil e um, auditoria, ciclo de vida, plano de resíduos e plano de recuperação.
+CHECK: terceiro | Diga duas ferramentas jurídicas e duas técnicas do terceiro setor.
+CHECK: caso | Combine ferramentas das três esferas num caso de contaminação.
+---
+## Abertura
+
+Ponto cinco. Ferramentas técnicas e legais de suporte à gestão ambiental. Ainda na Introdução à Gestão Ambiental. O ponto quatro disse quem gere. Este ponto diz com quais instrumentos se gere. A banca não quer um desfile de siglas. Quer uma caixa de ferramentas classificada, e quer ver você combinar peças num caso.
+
+O objetivo geral é identificar, classificar e articular as principais ferramentas técnicas e legais, no público, no privado e no terceiro setor, para prevenir e enfrentar problemas socioambientais.
+
+A pergunta de abertura: basta existir uma boa lei para evitar contaminação de solo e de água, ou é preciso combinar ferramenta legal, técnica e social? A resposta é a combinação. Lei sem monitoramento não vê o dano. Monitoramento sem sanção não o interrompe. Sanção sem participação deixa de fora quem bebe a água.
+
+## Quatro famílias
+
+Primeiro bloco. A taxonomia. Quatro famílias, na linha de Bursztyn, Barbieri e Seiffert.
+
+Família um. Comando e controle. A obrigatoriedade legal. Padrão, licença, multa, embargo. O Estado manda e verifica.
+
+Família dois. Instrumentos econômicos. O incentivo. Pagamento por serviço ambiental. I C M S ecológico. Cobrança pelo uso da água. Crédito de carbono. Não substituem a lei. Mudam o custo de degradar e o ganho de conservar.
+
+Família três. Ferramentas técnicas e gerenciais. Diagnóstico, monitoramento, padronização, sistema de gestão. É o como medir e o como organizar a rotina.
+
+Família quatro. Comunicação e participação. Audiência, conselho, informação pública, ciência cidadã. Sem esta família, as outras três ficam opacas.
+
+A frase de síntese: as famílias se complementam. Quem só recita lei está na família um. Quem só cita certificação está na família três. O tecnólogo articula.
+
+## Ferramentas públicas
+
+Segundo bloco. O artigo nove da lei seis mil novecentos e trinta e oito, de mil novecentos e oitenta e um, lista os instrumentos da Política Nacional do Meio Ambiente. Você não precisa ler o artigo inteiro em voz alta. Precisa mostrar que conhece os que a aula seleciona, e a legislação que os completa.
+
+Padrões de qualidade ambiental, nas resoluções do CONAMA. Água: resolução trezentos e cinquenta e sete, de dois mil e cinco, e quatrocentos e trinta, de dois mil e onze. Solo: resolução quatrocentos e vinte, de dois mil e nove, também usada em área contaminada. Ar: resolução quatrocentos e noventa e um, de dois mil e dezoito.
+
+Zoneamento ambiental e zoneamento ecológico-econômico. Para a costa, o Plano Nacional de Gerenciamento Costeiro, lei sete mil seiscentos e sessenta e um, de mil novecentos e oitenta e oito. É estratégico para Rio Grande e para um instituto de oceanografia. Diga isso. Não é lei genérica. É a lei da zona onde o curso está.
+
+Avaliação de impacto ambiental. O estudo de impacto e o relatório de impacto, na resolução do CONAMA número um, de mil novecentos e oitenta e seis. Licenciamento trifásico, na resolução duzentos e trinta e sete, de mil novecentos e noventa e sete, e na lei complementar cento e quarenta. Três fases. Licença prévia, que avalia a viabilidade e localiza. Licença de instalação, que autoriza a obra. Licença de operação, que autoriza funcionar. Prévia, instalação, operação. Se você inverter, o empreendimento nasce torto na sua fala.
+
+Unidades de conservação, lei nove mil novecentos e oitenta e cinco, de dois mil.
+
+Código Florestal, lei doze mil seiscentos e cinquenta e um, de dois mil e doze. Três siglas: área de preservação permanente, reserva legal, e Cadastro Ambiental Rural com o programa de regularização.
+
+Política Nacional de Recursos Hídricos, lei nove mil quatrocentos e trinta e três. Três instrumentos para falar: outorga, enquadramento dos corpos de água, e cobrança pelo uso.
+
+Política Nacional de Resíduos Sólidos, lei doze mil trezentos e cinco. Planos de resíduos e logística reversa.
+
+Responsabilização. Lei de crimes ambientais, número nove mil seiscentos e cinco, de mil novecentos e noventa e oito. A responsabilidade é tríplice: administrativa, civil e penal. São esferas diferentes. A multa não exclui o crime, e o crime não exclui o dever de reparar. O termo de ajustamento de conduta, o T A C, é o acordo que o Ministério Público e os órgãos usam para ajustar a conduta sem encerrar tudo num processo longo. Não é anistia. É compromisso com obrigação.
+
+Suporte técnico do poder público, para não ficar só na lei: geoprocessamento e sistema de informação geográfica, sensoriamento remoto, rede de monitoramento hidrometeorológico, e rede de qualidade de solo e de água.
+
+## Ferramentas privadas
+
+Terceiro bloco. O que a empresa usa, em geral de adesão voluntária, às vezes exigida pelo mercado ou pelo contrato.
+
+Sistema de gestão ambiental. Norma brasileira ISO catorze mil e um, versão de dois mil e quinze. Base: ciclo planejar, fazer, checar, agir, e abordagem de risco e de ciclo de vida.
+
+Auditoria ambiental. Norma ISO dezenove mil e onze. Olha conformidade legal e desempenho. Ao lado dela, a diligência prévia ambiental, a investigação de passivo de solo e de água subterrânea antes de comprar um terreno ou um terminal. Auditoria olha o sistema. Diligência olha o passivo do lugar.
+
+Avaliação do ciclo de vida. Normas ISO catorze mil e quarenta, e catorze mil e quarenta e quatro. Pergunta o que o produto consome e emite do berço ao túmulo, não só dentro do muro da fábrica.
+
+Produção mais limpa. Plano de gerenciamento de resíduos sólidos. Plano de recuperação de áreas degradadas. Três peças diferentes. A primeira muda o processo. A segunda organiza o resíduo. A terceira recupera o lugar já danificado.
+
+Certificação e transparência. A família ISO catorze mil e vinte, de rótulos ambientais. O F S C na floresta. O M S C na pesca. O inventário de gases de efeito estufa, protocolo G H G. O relatório de sustentabilidade, na linha G R I. Não transforme essas siglas num feitiço. Diga o que cada uma torna visível.
+
+## Terceiro setor
+
+Quarto bloco. Ferramentas jurídicas de tutela coletiva.
+
+Ação civil pública. Lei sete mil trezentos e quarenta e sete, de mil novecentos e oitenta e cinco. Associação constituída há pelo menos um ano, com finalidade institucional compatível, pode legitimar a defesa do meio ambiente em juízo, nos termos da lei. Representação ao Ministério Público. Pedido pela Lei de Acesso à Informação, número doze mil quinhentos e vinte e sete, de dois mil e onze. Participação em audiência pública e em conselho.
+
+Ferramentas técnicas e participativas. Monitoramento comunitário e ciência cidadã. Cartografia social. Plataformas abertas: MapBiomas, para a mudança de uso da terra, e SEEG, para estimativa de emissão. Observatório socioambiental. Auditoria social. Selo independente.
+
+O terceiro setor não licencia. Ele lê o estudo, pede o dado, produz contraprova e, quando cabe, aciona a justiça.
+
+## Caso integrado
+
+Quinto bloco. Prevenção e remediação de contaminação de solo e de água, em área industrial e portuária e na planície costeira inundada. Rio Grande e Canal São Gonçalo.
+
+No público: resoluções do CONAMA sobre solo e sobre água, quatrocentos e vinte e trezentos e cinquenta e sete, mais o licenciamento da FEPAM ou do IBAMA, conforme a competência.
+
+No privado: sistema de gestão, plano de resíduos, monitoramento.
+
+No terceiro setor: lei de acesso à informação, ciência cidadã, acompanhamento do Ministério Público.
+
+A atividade pede um pacote mínimo de seis ferramentas. Duas públicas, duas privadas, duas do terceiro setor. Cada uma com base legal ou normativa e com finalidade técnica. O cenário pode ser um pátio logístico perto do estuário, um passivo de resíduos, ou um banhado em área de preservação permanente.
+
+Uma frase para fechar o caso. O zoneamento não substitui a licença. A certificação não substitui a fiscalização. O mapa comunitário não substitui a análise de laboratório. Cada ferramenta faz o que a outra não faz.
+
+## Tempo da prova
+
+Do zero aos cinco, a pergunta da lei que não basta. Dos cinco aos doze, as quatro famílias. Dos doze aos vinte e um, o artigo nove e o fluxo da licença em três fases. Dos vinte e um aos trinta e dois, privado e terceiro setor, com a matriz no quadro. Dos trinta e dois aos quarenta, o caso de solo e água. Dos quarenta aos quarenta e cinco, a síntese operacional.
+
+## Revisão lenta
+
+Quatro famílias. Comando e controle. Instrumento econômico. Ferramenta técnica. Participação.
+
+Artigo nove da lei seis mil novecentos e trinta e oito.
+
+CONAMA. Água, trezentos e cinquenta e sete e quatrocentos e trinta. Solo, quatrocentos e vinte. Ar, quatrocentos e noventa e um. Estudo de impacto, resolução um de oitenta e seis. Licença, resolução duzentos e trinta e sete.
+
+Licença prévia. Licença de instalação. Licença de operação.
+
+Gerenciamento costeiro, lei sete mil seiscentos e sessenta e um.
+
+Unidades de conservação, nove mil novecentos e oitenta e cinco. Código florestal, doze mil seiscentos e cinquenta e um. Águas, nove mil quatrocentos e trinta e três. Resíduos, doze mil trezentos e cinco.
+
+Crimes ambientais, nove mil seiscentos e cinco. Responsabilidade administrativa, civil e penal. Termo de ajustamento de conduta.
+
+ISO catorze mil e um, gestão. Dezenove mil e onze, auditoria. Catorze mil e quarenta, ciclo de vida. Plano de resíduos. Plano de recuperação de área degradada.
+
+Ação civil pública, lei sete mil trezentos e quarenta e sete. Acesso à informação, lei doze mil quinhentos e vinte e sete. MapBiomas. SEEG.
+
+## Fixação falada
+
+Primeira. Dê um instrumento de cada família. Licença, para o comando e controle. Cobrança pelo uso da água, para o econômico. Auditoria, para o técnico. Audiência pública, para a participação.
+
+Segunda. Qual é a ordem das três licenças? Prévia, instalação, operação.
+
+Terceira. O que a resolução quatrocentos e vinte do CONAMA faz na sua aula? Dá padrão e procedimento para qualidade do solo e para área contaminada. Não é a resolução da água. A da água é a trezentos e cinquenta e sete.
+
+Quarta. Qual a diferença entre plano de resíduos e plano de recuperação de área degradada? Um gere o resíduo que a atividade gera. O outro recupera o lugar já degradado.
+
+Quinta. Monte um pacote mínimo para contaminação no porto. Licenciamento e padrão de solo e água, no público. Sistema de gestão e monitoramento, no privado. Acesso à informação e ciência cidadã, no terceiro setor.
+
+O ponto cinco está fixado quando, diante de um caso, você escolhe seis ferramentas sem repetir a mesma função com outro nome.

@@ -146,7 +146,7 @@ export interface StudySessionLog {
   dateKey: string; // YYYY-MM-DD
   topicId: string;
   minutes: number;
-  activity: 'leitura' | 'slides' | 'flashcards' | 'quiz' | 'ensaio';
+  activity: 'leitura' | 'slides' | 'flashcards' | 'quiz' | 'ensaio' | 'podcast';
 }
 
 export interface TopicProgressState {
@@ -159,6 +159,7 @@ export interface TopicProgressState {
   rubric: RubricScores;
   personalNotes: string;
   lastStudiedISO: string | null;
+  podcastRecallIds: string[];
 }
 
 export interface StudyStoreData {
@@ -170,4 +171,4 @@ export interface StudyStoreData {
   dailyGoalMinutes: number;
 }
 
-export type AppView = 'dashboard' | 'topics' | 'topic-detail' | 'rehearsal' | 'action-plan';
+export type AppView = 'dashboard' | 'topics' | 'topic-detail' | 'rehearsal' | 'action-plan' | 'podcasts';

@@ -1,0 +1,121 @@
+TITLE: Ciência e saber tradicional
+BLURB: Aula falada do ponto sete: limites e possibilidades dos dois saberes, ética, coprodução e o Fórum da Lagoa dos Patos.
+CHECK: saberes | Diferencie informação científica e conhecimento tradicional, com os autores.
+CHECK: limites | Dê um limite e uma possibilidade de cada saber.
+CHECK: normas | Cite os marcos de proteção do conhecimento tradicional.
+CHECK: metodos | Liste quatro estratégias de coprodução.
+CHECK: caso | Una pesca artesanal e monitoramento científico na Lagoa dos Patos.
+---
+## Abertura
+
+Ponto sete. Informação científica e informação tradicional como base da gestão ambiental. O objetivo geral é compreender limites e possibilidades das duas bases, e as formas éticas de integrá-las na decisão.
+
+A pergunta de abertura: para definir o defeso da pesca, ou para mapear o risco de inundação no estuário, basta o satélite e o laboratório, ou é preciso ouvir quem vive ali há gerações? A resposta da aula é a integração. Não é a média entre os dois. É coprodução, com regra ética.
+
+O erro de prova tem dois polos. O primeiro hierarquiza: o saber tradicional só vale quando a ciência confirma. O segundo romantiza: o saber tradicional não tem limite. Os dois empobrecem a gestão. Você vai nomear possibilidade e limite dos dois lados.
+
+## Dois sistemas
+
+Primeiro bloco. O que cada sistema é.
+
+Informação científica: produção sistemática, hipótese que pode ser testada, instrumento analítico, sensoriamento, padronização, capacidade de prever e de comparar escalas. Serve para sair do caso único e conversar com a norma, com o laboratório e com outra bacia.
+
+Conhecimento tradicional e local. As siglas em inglês são T E K e L E K. Em português, diga conhecimento ecológico tradicional e conhecimento ecológico local. São saberes acumulados na convivência histórica com o território. Povos indígenas, quilombolas, pescadores artesanais, agricultores familiares, extrativistas. A transmissão é oral e prática. Antônio Carlos Diegues, dois mil, e Fikret Berkes, dois mil e dezoito, são as referências para não tratar esse saber como folclore.
+
+A superação da hierarquia tem dois nomes. Enrique Leff, diálogo de saberes. Boaventura de Sousa Santos, ecologia de saberes. A frase que você leva: não se trata de validar o saber tradicional só quando a ciência concorda, nem de romantizá-lo sem crítica. Os dois entram conforme a pergunta de gestão. Qual decisão este saber melhora?
+
+## O que a ciência pode e não pode
+
+Segundo bloco. Limites e possibilidades da informação científica.
+
+Possibilidades. Detectar o que os sentidos não veem: elemento-traço no solo, patógeno na água, gás de efeito estufa, mudança climática global. Modelar no espaço e no tempo, com sistema de informação geográfica e série histórica. Padronizar, para a norma e para o direito. Um laudo atravessa uma licença. Uma memória, sozinha, pode não atravessar.
+
+Limites. Custo alto. Série histórica furada na escala local. Fragmentação disciplinar: o químico não fala com o antropólogo, e o problema está no meio. Linguagem fechada. Tecnocracia, a decisão de cima para baixo, desconectada de quem vive o efeito. Incerteza em sistema socioecológico complexo. Aqui entra a ciência pós-normal, de Silvio Funtowicz e Jerome Ravetz: quando a decisão é urgente, o valor está em disputa e a incerteza é alta, o especialista não basta. É preciso ampliar quem entra na avaliação.
+
+## O que o saber tradicional pode e não pode
+
+Terceiro bloco. Limites e possibilidades do conhecimento tradicional.
+
+Possibilidades. Memória ambiental de longo prazo: ciclo de cheia, maré, safra pesqueira, espécie que indica mudança. Observação fina de micro-habitat. Prática histórica de manejo. Legitimidade comunitária. Custo baixo de um monitoramento que já acontece todo dia, no trabalho.
+
+Limites. Especificidade territorial: o que vale num estuário não se copia noutro como se fosse protocolo universal. Vulnerabilidade a mudança abrupta e inédita: contaminante novo, extremo climático sem precedente na memória. Erosão do saber entre gerações, quando o jovem sai e a prática se interrompe. Risco de apropriação indevida, a biopirataria, levar o saber e o recurso sem retorno e sem consentimento.
+
+Duas frases para não errar o tom. Possibilidade não é superioridade. Limite não é desqualificação.
+
+## Ética e métodos
+
+Quarto bloco. Marcos legais e estratégias de coprodução.
+
+Proteção jurídica. Artigos duzentos e dezesseis e duzentos e vinte e cinco da Constituição. O duzentos e dezesseis protege o patrimônio cultural, e o saber tradicional cabe nessa proteção. O duzentos e vinte e cinco protege o ambiente. Os dois juntos impedem separar cultura e natureza como se o pescador fosse um detalhe do ecossistema.
+
+Decreto número seis mil e quarenta, de dois mil e sete. Política Nacional de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais.
+
+Lei número treze mil cento e vinte e três, de dois mil e quinze. Acesso ao patrimônio genético e ao conhecimento tradicional associado. É a lei que enfrenta a biopirataria no regime brasileiro. Não é uma lei de pesca. É uma lei de acesso e de repartição.
+
+Convenção número cento e sessenta e nove da Organização Internacional do Trabalho. Consulta livre, prévia e informada. Antes da decisão que afeta o povo ou a comunidade, não depois, e não como audiência de uma noite para cumprir etapa.
+
+No campo científico internacional, a plataforma de biodiversidade, a IPBES, trabalha a base múltipla de evidências, na linha de Maria Tengö e colegas, dois mil e catorze. Várias evidências, critérios explícitos, sem obrigar um saber a se traduzir até desaparecer.
+
+Estratégias operacionais, quatro, para aplicar e não só citar.
+
+Cogestão, ou comanejo participativo. O exemplo regional é o Fórum da Lagoa dos Patos, na gestão da pesca artesanal.
+
+Etnoecologia e etnopedologia. A classificação local de solos, de águas e de áreas de pesca, ao lado da classificação científica.
+
+Cartografia social junto com o sistema de informação geográfica participativo. O mapa da comunidade e o mapa do laboratório no mesmo plano.
+
+Monitoramento comunitário e ciência cidadã. Quem vive o lugar registra, com protocolo, e o dado entra na gestão.
+
+A atividade da turma é um protocolo de coprodução em quatro campos. Quais dados científicos são indispensáveis. Quais saberes locais completam o diagnóstico. Qual cuidado ético e legal, inclusive consulta e devolução. Qual método integrador. Os temas regionais: manejo pesqueiro, solo da agricultura familiar da Zona Sul, alerta comunitário de cheia e de qualidade da água.
+
+## Caso
+
+Quinto bloco. Estuário da Lagoa dos Patos, planície costeira, e a enchente de dois mil e vinte e quatro.
+
+Do lado do saber tradicional dos pescadores e dos ribeirinhos: leitura de vento, de salinização, de deslocamento de cardume. Três nomes de espécie para o caso ficar concreto: camarão-rosa, tainha e corvina. Memória histórica da cota de cheia. Isso não é cor local. É dado de gestão.
+
+Do lado da informação científica, FURG e Universidade Federal de Pelotas: monitoramento hidrológico, modelagem climática, análise de qualidade da água, mobilidade de elemento-traço em solo inundado.
+
+O resultado da integração, dito sem euforia: gestão costeira e sanitária mais precisa, mais legítima e mais justa. Precisa, porque vê o que o olho não mede. Legítima, porque quem pesca reconhece a regra. Justa, porque o saber não foi extraído sem retorno.
+
+Se a banca perguntar o cuidado ético nesse caso, a resposta é: consentimento, devolução do resultado, e recusa de usar o depoimento só como enfeite do estudo.
+
+## Tempo da prova
+
+Do zero aos cinco, a pergunta do defeso. Dos cinco aos treze, os dois sistemas e a ecologia de saberes. Dos treze aos vinte e cinco, o quadro de duas colunas, limite e possibilidade. Dos vinte e cinco aos trinta e três, as normas e os quatro métodos. Dos trinta e três aos quarenta, o Fórum e a enchente. Dos quarenta aos quarenta e cinco, a síntese crítica.
+
+## Revisão lenta
+
+Ciência: hipótese, instrumento, padrão, comparação de escala.
+
+Saber tradicional: Diegues e Berkes. Memória, prática, oralidade. Povos indígenas, quilombolas, pesca artesanal, agricultura familiar.
+
+Leff, diálogo de saberes. Santos, ecologia de saberes. Funtowicz e Ravetz, ciência pós-normal.
+
+Ciência pode: elemento-traço, patógeno, clima, série, norma.
+
+Ciência não pode sozinha: custo, série local furada, tecnocracia, incerteza.
+
+Saber tradicional pode: cheia, maré, cardume, manejo, monitoramento barato.
+
+Saber tradicional não pode sozinho: transferência cega, extremo inédito, erosão entre gerações, biopirataria.
+
+Decreto seis mil e quarenta. Lei treze mil cento e vinte e três. Convenção cento e sessenta e nove. Consulta livre, prévia e informada.
+
+Métodos: cogestão, etnoecologia, cartografia social, ciência cidadã.
+
+Caso: Fórum da Lagoa dos Patos. Camarão-rosa, tainha, corvina. FURG e UFPel. Enchente de dois mil e vinte e quatro.
+
+## Fixação falada
+
+Primeira. O que é validar o saber tradicional só quando a ciência concorda? É manter a hierarquia que Leff e Santos recusam.
+
+Segunda. Dê um limite da ciência que o saber tradicional não tem, e um limite do saber tradicional que a ciência trata melhor. A ciência, sozinha, decide de cima e custa caro na escala local. O saber tradicional, sozinho, não vê o contaminante novo nem se transfere como protocolo universal. O elemento-traço pede laboratório. A memória da cheia pede quem viveu o estuário.
+
+Terceira. Qual lei trata do conhecimento tradicional associado ao patrimônio genético? A lei treze mil cento e vinte e três, de dois mil e quinze.
+
+Quarta. O que a convenção cento e sessenta e nove exige, e quando? Consulta livre, prévia e informada, antes da decisão.
+
+Quinta. Una os dois saberes numa decisão de defeso. O pescador lê vento, sal e cardume. O laboratório lê água, estoque e série. A regra do defeso fica melhor, e mais legítima, quando os dois entram no Fórum, com devolução do que foi estudado.
+
+O ponto sete está fixado quando você preenche as duas colunas sem humilhar nenhum dos saberes, e ainda cita o cuidado ético.

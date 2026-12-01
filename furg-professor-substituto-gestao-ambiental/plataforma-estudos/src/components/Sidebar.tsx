@@ -4,6 +4,7 @@ import {
   Map,
   Timer,
   ClipboardCheck,
+  Headphones,
   Download,
   Upload,
   RotateCcw,
@@ -129,6 +130,18 @@ export const Sidebar: React.FC<SidebarProps> = ({
 
         <div className="rail-rule" />
 
+        <button
+          type="button"
+          className={itemClass(activeView === 'podcasts')}
+          onClick={() => onNavigate('podcasts', selectedTopicId)}
+        >
+          <Headphones className="w-5 h-5" />
+          <span>Áudios</span>
+          <em className="rail-flyout">
+            <strong>Podcasts de fixação</strong>
+            Um episódio longo por ponto, com o conteúdo e a ficha.
+          </em>
+        </button>
         <button
           type="button"
           className={itemClass(activeView === 'rehearsal')}

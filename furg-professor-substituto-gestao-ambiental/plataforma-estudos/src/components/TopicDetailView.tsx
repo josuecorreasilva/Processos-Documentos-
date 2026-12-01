@@ -14,7 +14,8 @@ import {
   Sparkles,
   CheckCheck,
 } from 'lucide-react';
-import { RUBRIC_CRITERIA } from '../data';
+import { RUBRIC_CRITERIA, podcastByTopic } from '../data';
+import { PodcastPlayer } from './PodcastPlayer';
 import { SlidePreviewCard } from './SlidePreviewCard';
 import type {
   AppView,
@@ -38,9 +39,12 @@ interface TopicDetailViewProps {
   onSaveQuiz: (scorePct: number, answers: Record<string, number>) => void;
   onUpdateRubric: (rubric: RubricScores) => void;
   onUpdateNotes: (notes: string) => void;
+  recalledIds: string[];
+  onToggleRecall: (checkId: string) => void;
+  onPodcastHeard: (minutes: number) => void;
 }
 
-type FunnelStage = 'panorama' | 'nucleo' | 'aula' | 'slides' | 'treino' | 'rubrica';
+type FunnelStage = 'panorama' | 'nucleo' | 'aula' | 'slides' | 'podcast' | 'treino' | 'rubrica';
 
 export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
   topic,
@@ -55,6 +59,9 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
   onSaveQuiz,
   onUpdateRubric,
   onUpdateNotes,
+  recalledIds,
+  onToggleRecall,
+  onPodcastHeard,
 }) => {
   const [stage, setStage] = useState<FunnelStage>('panorama');
   const [treinoMode, setTreinoMode] = useState<'cards' | 'quiz'>('cards');
@@ -143,11 +150,18 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
   const currentCard = topic.flashcards[cardIdx];
   const currentCardRating = currentCard ? progress.flashcardRatings[currentCard.id] : undefined;
 
+  const episode = podcastByTopic(topic.id);
   const funnel: Array<{ id: FunnelStage; label: string; narrows: string; stat: string }> = [
     { id: 'panorama', label: 'Panorama', narrows: 'O ponto inteiro: contexto e objetivo da aula.', stat: 'amplo' },
     { id: 'nucleo', label: 'Núcleo', narrows: 'Os eixos do conteúdo que a aula precisa sustentar.', stat: `${metrics.syllabusPct}%` },
     { id: 'aula', label: 'Aula 45 min', narrows: 'O tempo da prova, minuto a minuto.', stat: `${progress.completedTimelineIndexes.length}/${topic.plan.timeline.length}` },
     { id: 'slides', label: 'Slides', narrows: 'O que a banca vê, com o roteiro de fala.', stat: `${progress.viewedSlideIndexes.length}/${topic.slides.length}` },
+    {
+      id: 'podcast',
+      label: 'Podcast',
+      narrows: 'O conteúdo falado, longo, para fixar antes do treino.',
+      stat: episode ? `${recalledIds.length}/${episode.checks.length}` : '—',
+    },
     { id: 'treino', label: 'Treino', narrows: 'Flashcards e questões no perfil da banca.', stat: progress.quizBestScore !== null ? `${progress.quizBestScore}%` : '—' },
   ];
 
@@ -250,7 +264,7 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                 type="button"
                 onClick={() => setStage(step.id)}
                 className={active ? 'funnel-step funnel-step-active' : 'funnel-step'}
-                style={{ width: `${100 - index * 10}%` }}
+                style={{ width: `${100 - index * 8}%` }}
               >
                 <span>{step.label}</span>
                 <small>{step.narrows}</small>
@@ -446,6 +460,15 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
             </div>
           </div>}
         </div>
+      )}
+
+      {stage === 'podcast' && episode && (
+        <PodcastPlayer
+          episode={episode}
+          recalledIds={recalledIds}
+          onToggleRecall={onToggleRecall}
+          onHeard={onPodcastHeard}
+        />
       )}
 
       {/* TAB 2: SLIDES & ROTEIRO DE FALA */}

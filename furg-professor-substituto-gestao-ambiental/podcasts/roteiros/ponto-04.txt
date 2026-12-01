@@ -1,0 +1,147 @@
+TITLE: Gestão ambiental nos três setores
+BLURB: Aula falada do ponto quatro: princípios, SISNAMA, empresa, terceiro setor e governança na Lagoa dos Patos.
+CHECK: principios | Liste os princípios da gestão ambiental que a aula pede.
+CHECK: sisnama | Monte o SISNAMA do nacional ao municipal, com os nomes do Rio Grande do Sul.
+CHECK: barbieri | Explique as três abordagens empresariais de Barbieri, na ordem.
+CHECK: terceiro | Diga a função do terceiro setor e a lei do marco das organizações da sociedade civil.
+CHECK: caso | Distribua Estado, mercado e sociedade num problema do estuário.
+---
+## Abertura
+
+Ponto quatro. Gestão ambiental nos processos público, privado e do terceiro setor. A disciplina é Introdução à Gestão Ambiental, código onze mil duzentos e quarenta e dois, no primeiro semestre. A aula precisa de rigor e de clareza. Não adianta empilhar sigla sem dizer o que cada esfera decide.
+
+O objetivo geral é compreender princípios, objetivos e arranjos institucionais da gestão ambiental, diferenciando e articulando processos, responsabilidades e dinâmicas de decisão no setor público, no setor privado e no terceiro setor.
+
+A pergunta de abertura: quem é responsável por gerir um recurso compartilhado como o estuário da Lagoa dos Patos? O Estado, as empresas ou a sociedade? A resposta madura não escolhe um. Mostra o arranjo, e mostra a tensão dentro do arranjo. Gestão ambiental é o modo de decidir sobre o uso dos bens naturais e sobre o dano. Não é um departamento. Não é um carimbo.
+
+## Conceito e princípios
+
+Primeiro bloco. O que é gestão ambiental.
+
+José Carlos Barbieri, Bursztyn e Bursztyn, e Philippi Júnior convergem numa definição operacional. Gestão ambiental é o conjunto articulado de diretrizes, políticas, práticas e processos de decisão voltados ao uso sustentável dos recursos naturais, à prevenção e à mitigação de impactos, e à qualidade socioambiental. Seiffert ajuda a lembrar que instrumento, esfera de ação e educação ambiental andam juntos. Não decore os quatro autores como lista morta. Use Barbieri quando falar de empresa. Use Bursztyn quando falar de política. Use Philippi quando precisar do panorama. Use Seiffert quando ligar instrumento e educação.
+
+Os princípios que você recita, e explica em uma linha cada.
+
+Prevenção: agir diante do risco conhecido, antes do dano.
+
+Precaução: agir quando o dano grave é plausível, mesmo sem certeza científica completa. Não é a mesma coisa que prevenção. Prevenção conhece o risco. Precaução decide sob incerteza.
+
+Poluidor-pagador: quem gera o dano não transfere a conta inteira para a sociedade.
+
+Protetor-recebedor: quem conserva pode ser reconhecido por isso. Não confunda com o poluidor-pagador. Um cobra o dano. O outro reconhece a proteção.
+
+Ubiquidade: a questão ambiental atravessa setores. Não fica presa numa secretaria.
+
+Participação comunitária: decidir com quem é afetado, não só comunicar depois.
+
+Melhoria contínua, o ciclo P D C A: planejar, fazer, checar, agir. É o princípio que depois reaparece no sistema de gestão da empresa.
+
+A história curta do campo: sai-se do comando e controle isolado, em que só o Estado multa, para a governança de múltiplos atores. Comando e controle não desaparece. Deixa de ser o único recurso.
+
+## Setor público
+
+Segundo bloco. A gestão ambiental pública no Brasil.
+
+A base constitucional está no artigo vinte e três, que reparte competências materiais entre União, estados e municípios, e no artigo duzentos e vinte e cinco, o direito ao meio ambiente ecologicamente equilibrado.
+
+A lei que organiza a política é a número seis mil novecentos e trinta e oito, de mil novecentos e oitenta e um. Política Nacional do Meio Ambiente. Dela nasce o SISNAMA, o Sistema Nacional do Meio Ambiente. Monte o sistema de cima a baixo, com os nomes que a banca do Sul reconhece.
+
+No plano consultivo e deliberativo, o CONAMA, Conselho Nacional do Meio Ambiente.
+
+No órgão central, o Ministério do Meio Ambiente.
+
+Nos executores federais, o IBAMA e o ICMBio. O ICMBio cuida das unidades de conservação federais. O IBAMA executa a política federal no que não ficou com o ICMBio, inclusive licenciamento federal e fiscalização.
+
+Nos órgãos seccionais do Rio Grande do Sul, a SEMA, secretaria estadual, e a FEPAM, fundação estadual de proteção ambiental. Não troque uma pela outra. Secretaria formula e coordena. Fundação executa licenciamento e fiscalização no âmbito estadual, nos termos da competência.
+
+Nos órgãos locais, as secretarias municipais de meio ambiente. A sigla que o plano usa é SMMA.
+
+A lei complementar número cento e quarenta, de dois mil e onze, reparte as competências administrativas de licenciamento e de fiscalização. É a lei que responde quem licencia o quê. Sem ela, o estudante cita o SISNAMA e não sabe quem assina a licença.
+
+O que o público faz, além de licenciar: fiscalizar, zonear, gerir unidade de conservação, e participar de saneamento e de recursos hídricos. O exemplo de bacia para falar com nome: o Comitê São Gonçalo e Mirim. Comitê de bacia é o parlamento das águas. Não é um órgão licenciador.
+
+Desafios que você admite, para não desenhar um Estado de manual: capacidade técnica municipal frágil, descontinuidade administrativa, e pouca articulação entre setores. A prefeitura que licencia sem equipe não é um detalhe. É um limite da gestão pública real.
+
+## Setor privado
+
+Terceiro bloco. A gestão ambiental privada, na empresa e na agropecuária.
+
+Barbieri, dois mil e onze, descreve três abordagens, e a ordem é histórica e conceitual. Não embaralhe.
+
+Primeira: controle da poluição. Reativa. O foco é o fim de tubo. A fábrica polui e depois trata o efluente na saída.
+
+Segunda: prevenção da poluição. Ecoeficiência. Produção mais limpa. Muda-se o processo para gerar menos resíduo e menos consumo, não só para tratar o que já saiu.
+
+Terceira: abordagem estratégica. Sistema de gestão ambiental, norma ISO catorze mil e um. Avaliação do ciclo de vida. Economia circular. Relatório de sustentabilidade. Governança chamada E S G. Aqui o ambiente entra na estratégia, não só na estação de tratamento.
+
+Na agropecuária, Gebler e Palhares, da Embrapa, trazem conservação de solo e de água, manejo integrado, Cadastro Ambiental Rural, programa de regularização ambiental, e boas práticas produtivas. O privado do ponto não é só a indústria do porto. É também o arroz e a pecuária do entorno da lagoa.
+
+Motivações legítimas: conformidade legal, redução de custo, acesso a crédito e a mercado. Limite: conformidade simbólica. A empresa tem política escrita e o processo continua o mesmo. Você já viu esse limite no ponto dois com o nome de greenwashing. Aqui o nome é conformidade meramente simbólica. É o mesmo problema, no vocabulário da gestão.
+
+## Terceiro setor
+
+Quarto bloco. Quem compõe e o que faz.
+
+Organizações não governamentais, fundações privadas sem fim lucrativo, organizações da sociedade civil de interesse público, cooperativas de catadores, associações de pescadores artesanais, institutos socioambientais e coletivos locais.
+
+Funções na gestão: monitoramento independente, incidência em conselhos e comitês, gestão compartilhada de projeto de conservação e de recuperação, educação ambiental, fortalecimento comunitário.
+
+O marco legal das organizações da sociedade civil é a lei número treze mil e dezenove, de dois mil e catorze. Ela organiza parcerias com o poder público. Não transforma a associação em órgão ambiental. Dá regra ao convênio e ao fomento.
+
+Desafios: sustentabilidade financeira, independência diante de quem financia, e profissionalização da gestão. Uma organização capturada pelo financiador perde a função de controle social. Diga isso em voz alta. É o limite ético do bloco.
+
+## Governança e caso
+
+Quinto bloco. O triângulo. Estado, mercado, sociedade civil. Você desenha no quadro e coloca setas nos dois sentidos, porque a relação não é hierarquia simples. O Estado regula o mercado. O mercado pressiona o Estado. A sociedade cobra os dois e às vezes cogere o território.
+
+O caso é a bacia da Lagoa dos Patos e o complexo portuário e urbano de Rio Grande.
+
+No poder público: IBAMA, FEPAM, secretaria municipal, comitê de bacia, saneamento municipal.
+
+No privado: terminais portuários, indústrias, agronegócio arrozeiro e pecuário do entorno.
+
+No terceiro setor: associações de pescadores, cooperativas de reciclagem, organizações costeiras, e a própria universidade.
+
+A atividade da turma é um mapa de atores. Para um problema local, resíduos em Rio Grande, qualidade da água no Canal São Gonçalo, ou dunas costeiras, o grupo responde quatro coisas. Quem atua em cada esfera. Qual a responsabilidade legal de cada um. Qual mecanismo de governança os conecta. Onde entra o tecnólogo em Gestão Ambiental.
+
+## Tempo da prova
+
+Do zero aos cinco, a pergunta do estuário. Dos cinco aos treze, definição e princípios, com o cuidado de separar prevenção e precaução, poluidor-pagador e protetor-recebedor. Dos treze aos trinta e um, as três esferas e o triângulo no quadro. Dos trinta e um aos quarenta, o caso de Rio Grande. Dos quarenta aos quarenta e cinco, quatro conclusões.
+
+As quatro. Gestão é arranjo, não departamento. O SISNAMA tem nome e endereço, do CONAMA à secretaria municipal. A empresa tem história: fim de tubo, prevenção, estratégia. O terceiro setor controla e cogere, e pode ser capturado.
+
+## Revisão lenta
+
+Princípios. Prevenção. Precaução. Poluidor-pagador. Protetor-recebedor. Ubiquidade. Participação. Melhoria contínua.
+
+Artigo vinte e três. Artigo duzentos e vinte e cinco.
+
+Lei seis mil novecentos e trinta e oito, de mil novecentos e oitenta e um. Política Nacional do Meio Ambiente.
+
+SISNAMA. CONAMA. Ministério. IBAMA. ICMBio. No Rio Grande do Sul, SEMA e FEPAM. No município, secretaria de meio ambiente.
+
+Lei complementar cento e quarenta, de dois mil e onze. Quem licencia.
+
+Comitê São Gonçalo e Mirim.
+
+Barbieri. Controle, fim de tubo. Prevenção, produção mais limpa. Estratégia, ISO catorze mil e um, ciclo de vida, economia circular.
+
+Gebler e Palhares. Agropecuária, solo, água, cadastro ambiental rural.
+
+Lei treze mil e dezenove, de dois mil e catorze. Marco das organizações da sociedade civil.
+
+Caso. Lagoa dos Patos. Porto, indústria, arroz, pesca, cooperativa, universidade, órgão federal, estadual e municipal.
+
+## Fixação falada
+
+Primeira. Qual a diferença entre prevenção e precaução? Prevenção age sobre risco conhecido. Precaução decide quando o dano grave ainda não está comprovado.
+
+Segunda. Quem executa a política ambiental federal de unidade de conservação, e quem licencia no estado? ICMBio nas unidades federais. No Rio Grande do Sul, a FEPAM no que for competência estadual. A SEMA não é o mesmo órgão.
+
+Terceira. Qual é a ordem de Barbieri? Controle da poluição. Prevenção da poluição. Abordagem estratégica.
+
+Quarta. O que a lei treze mil e dezenove não faz? Não transforma associação em órgão licenciador. Organiza a parceria com o Estado.
+
+Quinta. Por que a resposta ao estuário não é um único responsável? Porque o recurso é compartilhado. Estado, empresa e sociedade têm responsabilidades diferentes, e a gestão é a governança entre eles.
+
+O ponto quatro está fixado quando você monta o SISNAMA de memória e, no mesmo quadro, coloca uma empresa e uma associação sem confundir o que cada um pode assinar.

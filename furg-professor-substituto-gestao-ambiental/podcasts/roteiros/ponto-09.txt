@@ -1,0 +1,101 @@
+TITLE: Energia, produção, consumo e impactos
+BLURB: Aula falada do ponto nove: matrizes, impactos de cada fonte, instrumentos de gestão e a transição na costa gaúcha.
+CHECK: matrizes | Diferencie matriz energética e matriz elétrica, no mundo e no Brasil.
+CHECK: fontes | Dê um impacto de fóssil, de hidrelétrica, de biomassa, de eólica e de solar.
+CHECK: hierarquia | Ordene a hierarquia da gestão: eficiência, planejamento, licenciamento, economia circular.
+CHECK: justa | Explique transição energética justa em uma frase.
+CHECK: caso | Aplique o ponto à eólica e ao hidrogênio no litoral sul.
+---
+## Abertura
+
+Ponto nove. Energia, produção, consumo e impactos, diante da gestão ambiental. O objetivo geral é analisar as relações entre a matriz energética, os padrões de produção e de consumo, os impactos socioambientais das fontes, e as ações de gestão que tornam uma transição digna desse nome.
+
+A pergunta de abertura: energia renovável significa energia sem impacto socioambiental? A resposta é não. Renovável descreve a reposição da fonte, não a inocência do projeto. Hidrelétrica alaga. Eólica ocupa duna, rota de ave e pesqueiro. Solar ocupa solo e deixa painel no fim da vida. Biomassa pode competir com comida e com mata. A gestão ambiental começa quando essa frase é dita sem medo de estragar o discurso da transição.
+
+## Matrizes
+
+Primeiro bloco. Energia como base biofísica da economia e da vida. O objetivo de desenvolvimento sustentável número sete pede energia limpa e acessível. Ao lado dele está a pobreza energética: gente sem energia suficiente para cozinhar, estudar e se aquecer, enquanto outro consumo cresce sem limite. Os dois problemas cabem na mesma aula.
+
+Diferença que não pode falhar. Matriz energética é o conjunto de todas as fontes que a sociedade usa: eletricidade, combustível de transporte, calor industrial, lenha. Matriz elétrica é só a eletricidade. O Brasil parece muito renovável se você olha só a tomada. Parece menos renovável se você olha o caminhão.
+
+Os números de referência, falados com prudência, como ordem de grandeza do material do curso. No mundo, cerca de oitenta por cento da energia ainda vem de combustível fóssil: petróleo, carvão e gás natural. Essa queima responde pela maior parte das emissões globais de gases de efeito estufa, na casa de setenta e três por cento. No Brasil, segundo o balanço energético nacional, da Empresa de Pesquisa Energética, a matriz energética fica em torno de quarenta e nove por cento renovável, e a matriz elétrica em torno de oitenta e oito a oitenta e nove por cento renovável, com hidráulica, eólica, solar e biomassa. O transporte rodoviário continua altamente dependente de derivado de petróleo. Por isso a frase: não confunda a tomada com a economia inteira.
+
+Produção e consumo. Sociedade hiperconsumista, cadeia global intensiva em energia, demanda que cresce na indústria, no transporte e em centro de dados. Desigualdade de consumo por pessoa. Gestão ambiental da energia que não fala de consumo só fala de oferta. E oferta sem limite de demanda empurra o impacto para o território seguinte.
+
+## Fontes e impactos
+
+Segundo bloco. Cada fonte, com o impacto que lhe é próprio. Fale em ciclo de vida, não só na hora em que a usina está bonita na foto.
+
+Combustíveis fósseis. Petróleo, carvão mineral, gás natural. No Rio Grande do Sul, o exemplo do carvão é Candiota. Impactos: emissão de gases de efeito estufa, chuva ácida, material particulado, contaminação de solo e de água por hidrocarboneto e por cinza, vazamento na costa. O fóssil não é o passado remoto. É a base que a transição ainda carrega, sobretudo no transporte.
+
+Hidrelétricas. Alagamento de ecossistema e de terra fértil. Deslocamento compulsório de comunidade. Alteração do regime dos rios. Emissão de metano em reservatório, sobretudo onde a biomassa ficou submersa. Energia renovável com impacto irreversível sobre o lugar e sobre quem morava nele.
+
+Biomassa e biocombustível. Cana, soja, lenha, biogás. O balanço de carbono pode ser favorável quando a gestão é séria. O risco é competição por solo, desmatamento indireto e pressão sobre a água. A possibilidade que interessa à gestão ambiental, e que conversa com saneamento, é o aproveitamento energético do resíduo: biogás de aterro, de estação de tratamento de esgoto e de dejeto da agropecuária. Aqui a energia resolve um passivo, em vez de abrir uma nova fronteira.
+
+Eólica e solar fotovoltaica. Emissão operacional de gases de efeito estufa muito baixa. Impactos reais na implantação e no fim da vida. Ocupação de território, de duna e de banhado. Ruído. Colisão de ave. Conflito fundiário. Conflito com a pesca, no caso da eólica no mar. Mineração de mineral crítico. Resíduo futuro de pá e de painel. Dizer que não há impacto é marketing. Dizer que o impacto é igual ao do carvão é falso. A aula compara. Não iguala, e não absolve.
+
+## Instrumentos
+
+Terceiro bloco. O que a gestão faz. A hierarquia que você desenha no quadro, nesta ordem.
+
+Primeiro, o lado da demanda. Reduzir e eficientizar antes de expandir a oferta. Eficiência energética. O programa nacional de conservação, o PROCEL. Etiquetagem. Sistema de gestão de energia, norma ISO cinquenta mil e um. Arquitetura bioclimática. Mobilidade que não dependa só do combustível. Economia circular. A frase de ouro: reduzir consumo antes de inaugurar usina.
+
+Segundo, o lado da oferta e do território. Planejamento energético integrado. Avaliação ambiental estratégica, que olha o conjunto de projetos, não uma licença isolada. Zoneamento ecológico-econômico. Planejamento espacial marinho, indispensável se a conversa chegar ao mar. Licenciamento rigoroso, com estudo de impacto. A resolução do CONAMA número um, de oitenta e seis, e a resolução quatrocentos e sessenta e dois, de dois mil e catorze, específica para empreendimentos eólicos.
+
+Terceiro, a economia circular no encontro entre saneamento e energia. Geração distribuída. Biodigestão. Biogás em estação de tratamento, em aterro e em propriedade rural. O biofertilizante devolve matéria ao solo. Um instrumento, três políticas: resíduo, solo e energia.
+
+Quarto, o nome do conjunto: transição energética justa. Descarbonizar com participação comunitária, com repartição de benefício, com proteção dos meios de vida tradicionais e com combate à pobreza energética. Sem justiça, a transição troca o poluente e mantém o expulsor.
+
+## Caso do litoral sul
+
+Quarto caso, quinto bloco. Litoral sul do Rio Grande do Sul. Rio Grande, Santa Vitória do Palmar, Chuí. Expansão da energia eólica em terra e projetos no mar. Hidrogênio verde no porto de Rio Grande. São José do Norte entra quando o exemplo é o parque costeiro.
+
+Oportunidades, ditas sem ironia. Potencial de vento alto. Descarbonização da indústria. Emprego. Arrecadação local.
+
+Desafios, ditos sem alarmismo vazio. Sobreposição com duna, com banhado costeiro, com rota migratória de ave, com área de pesca artesanal e com uso comunitário da costa.
+
+O papel da gestão ambiental, no espírito de um curso do Instituto de Oceanografia: avaliação ambiental estratégica, planejamento espacial marinho, monitoramento da biodiversidade, consulta prévia, mediação de conflito. O produto da atividade de turma é um parecer. Impactos diretos e indiretos no ciclo de vida. Comunidades afetadas. Instrumentos: avaliação estratégica, licenciamento, norma de gestão de energia, logística reversa. Três salvaguardas para a transição ser justa.
+
+Uma frase de fecho. Gestão ambiental da energia decide a fonte, o consumo e o território no mesmo plano. Sem um dos três, a resposta está incompleta.
+
+## Tempo da prova
+
+Do zero aos cinco, a pergunta da renovável sem impacto. Dos cinco aos catorze, as duas matrizes e o consumo. Dos catorze aos vinte e cinco, as fontes comparadas. Dos vinte e cinco aos trinta e quatro, a hierarquia no quadro. Dos trinta e quatro aos quarenta, o litoral sul. Dos quarenta aos quarenta e cinco, quatro mensagens.
+
+As quatro. Tomada não é matriz energética. Toda fonte tem território. Eficiência vem antes da usina nova. Transição sem justiça é troca de marketing.
+
+## Revisão lenta
+
+Objetivo sete: energia limpa e acessível, e pobreza energética.
+
+Matriz energética, tudo. Matriz elétrica, só a eletricidade.
+
+Mundo: cerca de oitenta por cento fóssil. Cerca de setenta e três por cento das emissões.
+
+Brasil: cerca de quarenta e nove por cento renovável na energia. Cerca de oitenta e oito por cento renovável na eletricidade. Transporte ainda fóssil.
+
+Fóssil e Candiota: clima, chuva ácida, particulado, solo, água, costa.
+
+Hidrelétrica: alagamento, deslocamento, regime do rio, metano.
+
+Biomassa: solo, desmatamento indireto, água. Biogás de aterro, de esgoto e de dejeto como possibilidade.
+
+Eólica e solar: baixa emissão operacional. Duna, banhado, ave, pesca, mineral crítico, resíduo de pá e de painel.
+
+Hierarquia. Eficiência e ISO cinquenta mil e um. Planejamento: avaliação estratégica, zoneamento, planejamento espacial marinho. Licenciamento, inclusive a resolução quatrocentos e sessenta e dois para eólica. Economia circular e biogás. Transição justa.
+
+Caso. Vento no litoral sul. Hidrogênio verde no porto de Rio Grande. Consulta, mar e biodiversidade.
+
+## Fixação falada
+
+Primeira. Por que o Brasil não é oitenta e oito por cento renovável em tudo? Porque esse número é da matriz elétrica. A matriz energética, que inclui transporte e calor, fica perto de quarenta e nove por cento.
+
+Segunda. Dê um impacto da eólica que não é emissão de chaminé. Ocupação de duna ou de banhado, risco para ave, ou conflito com a pesca.
+
+Terceira. O que vem antes de inaugurar outra usina? Reduzir e eficientizar o consumo. Norma ISO cinquenta mil e um. PROCEL.
+
+Quarta. O que torna a transição justa? Participação, repartição de benefício, proteção de modo de vida tradicional e combate à pobreza energética.
+
+Quinta. Qual instrumento olha o conjunto de parques, e não um projeto isolado? A avaliação ambiental estratégica. No mar, o planejamento espacial marinho.
+
+O ponto nove está fixado quando você compara duas fontes sem absolver nenhuma, e ainda diz quem, no território, pagaria o custo do projeto.
