@@ -1,8 +1,14 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import {
   ArrowLeft,
   BookOpen,
   Layers,
+  Headphones,
+  Radio,
+  Play,
+  Pause,
+  Download,
+  Clock,
   Brain,
   HelpCircle,
   FileText,
@@ -18,7 +24,9 @@ import {
   Sparkles,
   CheckCheck,
 } from 'lucide-react';
-import { RUBRIC_CRITERIA } from '../data';
+import { getTopicAudioTracks, RUBRIC_CRITERIA } from '../data';
+import { useAudioPlayer } from '../context/AudioPlayerContext';
+import { formatAudioTime } from './FloatingAudioPlayer';
 import { SlidePreviewCard } from './SlidePreviewCard';
 import type {
   AppView,
@@ -33,6 +41,7 @@ interface TopicDetailViewProps {
   topic: StudyTopic;
   progress: TopicProgressState;
   metrics: TopicMetrics;
+  listenedAudioIds: string[];
   onNavigate: (view: AppView, topicId?: string) => void;
   onToggleSyllabus: (modId: string) => void;
   onToggleTimeline: (idx: number) => void;
@@ -44,12 +53,13 @@ interface TopicDetailViewProps {
   onUpdateNotes: (notes: string) => void;
 }
 
-type DetailTab = 'plan' | 'slides' | 'flashcards' | 'quiz' | 'rubric';
+type DetailTab = 'plan' | 'slides' | 'audio' | 'flashcards' | 'quiz' | 'rubric';
 
 export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
   topic,
   progress,
   metrics,
+  listenedAudioIds,
   onNavigate,
   onToggleSyllabus,
   onToggleTimeline,
@@ -61,6 +71,34 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
   onUpdateNotes,
 }) => {
   const [activeTab, setActiveTab] = useState<DetailTab>('plan');
+  const { currentTrack, isPlaying, currentTime, playTrack, seekTo, setSheetOpen } = useAudioPlayer();
+  const topicAudioTracks = getTopicAudioTracks(topic.id);
+  const topicPodcast = topicAudioTracks.find((t) => t.format === 'podcast');
+
+  // Touch swipe tracking for Slides & Flashcards on mobile
+  const touchStartX = useRef<number | null>(null);
+  const handleSwipeStart = (e: React.TouchEvent) => {
+    touchStartX.current = e.touches[0].clientX;
+  };
+  const handleSlideSwipeEnd = (e: React.TouchEvent) => {
+    if (touchStartX.current === null) return;
+    const dx = e.changedTouches[0].clientX - touchStartX.current;
+    touchStartX.current = null;
+    if (dx < -45) setSlideIdx((i) => Math.min(topic.slides.length - 1, i + 1));
+    else if (dx > 45) setSlideIdx((i) => Math.max(0, i - 1));
+  };
+  const handleCardSwipeEnd = (e: React.TouchEvent) => {
+    if (touchStartX.current === null) return;
+    const dx = e.changedTouches[0].clientX - touchStartX.current;
+    touchStartX.current = null;
+    if (dx < -45) {
+      setFlipped(false);
+      setCardIdx((i) => (i + 1) % topic.flashcards.length);
+    } else if (dx > 45) {
+      setFlipped(false);
+      setCardIdx((i) => (i - 1 + topic.flashcards.length) % topic.flashcards.length);
+    }
+  };
 
   // Slides state
   const [slideIdx, setSlideIdx] = useState(0);
@@ -144,13 +182,21 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
   const currentCard = topic.flashcards[cardIdx];
   const currentCardRating = currentCard ? progress.flashcardRatings[currentCard.id] : undefined;
 
+  const topicListenedCount = topicAudioTracks.filter((t) => listenedAudioIds.includes(t.id)).length;
+
   const tabs: Array<{ id: DetailTab; label: string; icon: React.ReactNode; stat: string }> = [
-    { id: 'plan', label: 'Plano de Aula', icon: <BookOpen className="w-4 h-4" />, stat: `${metrics.syllabusPct}%` },
+    { id: 'plan', label: 'Plano', icon: <BookOpen className="w-4 h-4" />, stat: `${metrics.syllabusPct}%` },
     {
       id: 'slides',
-      label: 'Slides & Fala',
+      label: 'Slides',
       icon: <Layers className="w-4 h-4" />,
       stat: `${progress.viewedSlideIndexes.length}/${topic.slides.length}`,
+    },
+    {
+      id: 'audio',
+      label: 'Podcast & Áudio',
+      icon: <Headphones className="w-4 h-4" />,
+      stat: `${topicListenedCount}/${topicAudioTracks.length}`,
     },
     {
       id: 'flashcards',
@@ -166,7 +212,7 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
     },
     {
       id: 'rubric',
-      label: 'Notas & Rubrica',
+      label: 'Rubrica',
       icon: <FileText className="w-4 h-4" />,
       stat: `${metrics.rubricTotal.toFixed(1)}/10`,
     },
@@ -195,7 +241,7 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
 
           <div className="flex flex-wrap items-center gap-2">
             <span
-              className="text-[11px] font-mono px-2.5 py-1 rounded-full text-white font-semibold"
+              className="hidden sm:inline-block text-[11px] font-mono px-2.5 py-1 rounded-full text-white font-semibold"
               style={{
                 backgroundColor: `${topic.theme.secondaryHex}99`,
                 border: `1px solid ${topic.theme.accentHex}77`,
@@ -203,15 +249,21 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
             >
               Tema Visual: {topic.theme.themeName}
             </span>
-            <span className="text-[11px] font-mono px-2.5 py-1 rounded-full bg-slate-900/90 border border-slate-700 text-slate-300">
-              {topic.blockName}
-            </span>
+            {topicPodcast && (
+              <button
+                onClick={() => playTrack(topicPodcast, topicAudioTracks)}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-teal-500/20 hover:bg-teal-500/30 text-teal-200 text-xs font-bold border border-teal-400/40 transition active:scale-95 cursor-pointer"
+              >
+                <Headphones className="w-3.5 h-3.5" />
+                {currentTrack?.id === topicPodcast.id && isPlaying ? 'Tocando' : 'Ouvir Podcast'}
+              </button>
+            )}
             <button
               onClick={() => onNavigate('rehearsal', topic.id)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 text-xs font-bold border border-amber-500/35 transition cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 text-xs font-bold border border-amber-500/35 transition active:scale-95 cursor-pointer"
             >
               <Timer className="w-3.5 h-3.5" />
-              Ensaiar 45 min
+              45 min
             </button>
           </div>
         </div>
@@ -251,15 +303,15 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
           </div>
         </div>
 
-        {/* 5 Workspace Tabs */}
-        <div className="mt-5 flex flex-wrap gap-1.5 pt-3 border-t border-slate-800/80">
+        {/* 6 Workspace Tabs — Horizontally Scrollable Snap Rail on Mobile */}
+        <div className="mt-4 flex overflow-x-auto no-scrollbar snap-x gap-1.5 pt-3 border-t border-slate-800/80 -mx-1 px-1 pb-0.5">
           {tabs.map((tab) => {
             const active = activeTab === tab.id;
             return (
               <button
                 key={tab.id}
                 onClick={() => setActiveTab(tab.id)}
-                className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-semibold transition cursor-pointer ${
+                className={`shrink-0 snap-start inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold transition active:scale-95 cursor-pointer ${
                   active
                     ? 'bg-teal-500 text-slate-950 shadow-md shadow-teal-950/50'
                     : 'bg-slate-900/80 text-slate-300 hover:bg-slate-800 border border-slate-800'
@@ -382,7 +434,44 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
                 <p className="text-xs text-slate-400 mt-1">{topic.plan.approach}</p>
               )}
             </div>
-            <div className="overflow-x-auto">
+            {/* Mobile Stacked Timeline Cards (< sm) */}
+            <div className="sm:hidden space-y-2.5">
+              {topic.plan.timeline.map((row, idx) => {
+                const checked = progress.completedTimelineIndexes.includes(idx);
+                return (
+                  <button
+                    key={idx}
+                    onClick={() => onToggleTimeline(idx)}
+                    className={`w-full text-left p-3.5 rounded-xl border transition cursor-pointer ${
+                      checked
+                        ? 'bg-teal-950/25 border-teal-500/40'
+                        : 'bg-[#0C1322] border-slate-800'
+                    }`}
+                  >
+                    <div className="flex items-center justify-between gap-2 mb-1.5">
+                      <span className="inline-flex items-center gap-1.5 font-mono text-xs font-bold text-amber-300">
+                        {checked ? (
+                          <CheckCircle2 className="w-4 h-4 text-teal-400" />
+                        ) : (
+                          <Circle className="w-4 h-4 text-slate-600" />
+                        )}
+                        {row.time} · {row.duration}
+                      </span>
+                      <span className="font-mono text-[10px] text-teal-300/90 truncate max-w-[140px]">
+                        {row.resources}
+                      </span>
+                    </div>
+                    <div className="text-xs font-semibold text-slate-100 leading-relaxed">
+                      {row.stage}
+                    </div>
+                    <div className="text-[11px] text-slate-400 mt-1">{row.strategy}</div>
+                  </button>
+                );
+              })}
+            </div>
+
+            {/* Desktop Timeline Table (sm+) */}
+            <div className="hidden sm:block overflow-x-auto">
               <table className="w-full text-left border-collapse text-xs">
                 <thead>
                   <tr className="bg-[#0B1221] text-teal-300 border-b border-slate-800">
@@ -539,17 +628,164 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
             })}
           </div>
 
-          <SlidePreviewCard
-            topic={topic}
-            slide={topic.slides[slideIdx]}
-            slideIndex={slideIdx}
-            totalSlides={topic.slides.length}
-            showNotes={showNotes}
-          />
+          <div onTouchStart={handleSwipeStart} onTouchEnd={handleSlideSwipeEnd}>
+            <SlidePreviewCard
+              topic={topic}
+              slide={topic.slides[slideIdx]}
+              slideIndex={slideIdx}
+              totalSlides={topic.slides.length}
+              showNotes={showNotes}
+            />
+          </div>
 
           <p className="text-center text-[11px] text-slate-500 font-mono">
-            Dica: use as teclas ← e → do teclado para navegar pelos slides rapidamente.
+            Dica: deslize para o lado no celular ou use ← e → no teclado para navegar pelos slides.
           </p>
+        </div>
+      )}
+
+      {/* TAB 2.5: PODCAST COMENTADO & ÁUDIO-AULA DO PONTO */}
+      {activeTab === 'audio' && (
+        <div className="space-y-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {topicAudioTracks.map((track) => {
+              const isCurrent = currentTrack?.id === track.id;
+              const isThisPlaying = isCurrent && isPlaying;
+              const listened = listenedAudioIds.includes(track.id);
+              const accent = topic.theme.accentHex;
+              return (
+                <div
+                  key={track.id}
+                  className={`rounded-2xl overflow-hidden border transition flex flex-col justify-between ${
+                    isCurrent ? 'bg-[#131F36] shadow-xl' : 'bg-[#11192B] border-slate-800/90'
+                  }`}
+                  style={isCurrent ? { borderColor: accent } : undefined}
+                >
+                  <div className="p-4 sm:p-5 space-y-3">
+                    <div className="flex items-center justify-between gap-2">
+                      <span
+                        className={`inline-flex items-center gap-1.5 text-[11px] font-mono font-bold px-2.5 py-1 rounded-full border ${
+                          track.format === 'podcast'
+                            ? 'bg-teal-500/15 text-teal-300 border-teal-500/35'
+                            : 'bg-amber-500/15 text-amber-300 border-amber-500/35'
+                        }`}
+                      >
+                        {track.format === 'podcast' ? (
+                          <Radio className="w-3.5 h-3.5" />
+                        ) : (
+                          <Headphones className="w-3.5 h-3.5" />
+                        )}
+                        {track.format === 'podcast'
+                          ? 'Podcast Comentado · 2 Vozes'
+                          : 'Áudio-Aula Guiada · Solo'}
+                      </span>
+                      <span className="font-mono text-xs text-slate-400 inline-flex items-center gap-1">
+                        <Clock className="w-3.5 h-3.5" />
+                        {formatAudioTime(track.durationSec)}
+                      </span>
+                    </div>
+
+                    <div>
+                      <h3 className="text-base font-bold text-white leading-snug">{track.title}</h3>
+                      <p className="text-xs text-slate-400 mt-1 leading-relaxed">{track.subtitle}</p>
+                    </div>
+
+                    <div className="flex flex-wrap items-center gap-2 pt-1">
+                      <button
+                        onClick={() => playTrack(track, topicAudioTracks)}
+                        className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs text-slate-950 transition active:scale-95 cursor-pointer"
+                        style={{ backgroundColor: accent }}
+                      >
+                        {isThisPlaying ? (
+                          <>
+                            <Pause className="w-4 h-4 fill-slate-950" />
+                            Pausar
+                          </>
+                        ) : (
+                          <>
+                            <Play className="w-4 h-4 fill-slate-950" />
+                            {isCurrent ? 'Retomar Áudio' : 'Reproduzir Agora'}
+                          </>
+                        )}
+                      </button>
+                      <button
+                        onClick={() => {
+                          playTrack(track, topicAudioTracks);
+                          setSheetOpen(true);
+                        }}
+                        className="px-3 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-white border border-slate-700 cursor-pointer"
+                      >
+                        Player Cheio
+                      </button>
+                      <a
+                        href={track.audioUrl}
+                        download={`${track.id}.mp3`}
+                        className="p-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-teal-300 border border-slate-800"
+                        title="Baixar MP3 offline"
+                      >
+                        <Download className="w-4 h-4" />
+                      </a>
+                    </div>
+
+                    {listened && (
+                      <div className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-emerald-300">
+                        <CheckCircle2 className="w-3.5 h-3.5" />
+                        Faixa concluída e registrada nos seus gráficos!
+                      </div>
+                    )}
+                  </div>
+
+                  {/* Interactive Dialogue / Section Transcript */}
+                  <div className="px-4 sm:px-5 py-3.5 bg-[#0B1221]/90 border-t border-slate-800/80 space-y-2 max-h-72 overflow-y-auto">
+                    <div className="text-[10px] font-mono uppercase tracking-wider text-slate-400 font-bold">
+                      Capítulos & Roteiro Comentado (toque para pular para o trecho)
+                    </div>
+                    {track.transcript.map((turn, idx) => {
+                      const activeLine =
+                        isCurrent &&
+                        currentTime >= turn.startSec - 0.15 &&
+                        currentTime <= turn.endSec + 0.35;
+                      return (
+                        <button
+                          key={idx}
+                          onClick={() => {
+                            if (!isCurrent) playTrack(track, topicAudioTracks);
+                            setTimeout(() => seekTo(turn.startSec), isCurrent ? 0 : 180);
+                          }}
+                          className={`w-full text-left p-2.5 rounded-xl border text-xs transition cursor-pointer ${
+                            activeLine
+                              ? 'bg-slate-800/95'
+                              : 'bg-[#0F172A]/60 border-slate-800/80 hover:border-slate-700'
+                          }`}
+                          style={activeLine ? { borderColor: accent } : undefined}
+                        >
+                          <div className="flex items-center justify-between gap-2 mb-0.5">
+                            <span
+                              className="font-bold text-[11px]"
+                              style={{
+                                color:
+                                  turn.role === 'host-b'
+                                    ? '#38BDF8'
+                                    : turn.role === 'host-a'
+                                    ? accent
+                                    : '#2DD4BF',
+                              }}
+                            >
+                              {turn.speaker} · {turn.chapter}
+                            </span>
+                            <span className="font-mono text-[10px] text-slate-500">
+                              {formatAudioTime(turn.startSec)}
+                            </span>
+                          </div>
+                          <p className="text-slate-300 leading-relaxed">{turn.text}</p>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
         </div>
       )}
 
@@ -567,18 +803,20 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
             </div>
           </div>
 
-          {/* 3D Flip Card */}
+          {/* 3D Flip Card — Touch Swipe & Scroll-Safe on Mobile */}
           <div
             onClick={() => setFlipped((f) => !f)}
+            onTouchStart={handleSwipeStart}
+            onTouchEnd={handleCardSwipeEnd}
             className="perspective-1000 cursor-pointer select-none"
           >
             <div
-              className={`relative w-full min-h-[300px] transition-transform duration-500 transform-style-3d ${
+              className={`relative w-full h-[350px] sm:h-[315px] transition-transform duration-500 transform-style-3d ${
                 flipped ? 'rotate-y-180' : ''
               }`}
             >
               {/* FRONT */}
-              <div className="absolute inset-0 backface-hidden rounded-2xl bg-gradient-to-br from-[#131D33] to-[#0D1424] border border-slate-700/80 p-7 flex flex-col justify-between shadow-2xl">
+              <div className="absolute inset-0 backface-hidden rounded-2xl bg-gradient-to-br from-[#131D33] to-[#0D1424] border border-slate-700/80 p-5 sm:p-7 flex flex-col justify-between shadow-2xl overflow-y-auto">
                 <div className="flex items-center justify-between">
                   <span className="text-[11px] font-mono font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-teal-500/15 text-teal-300 border border-teal-500/30">
                     {currentCard.tag}
@@ -621,7 +859,7 @@ export const TopicDetailView: React.FC<TopicDetailViewProps> = ({
               </div>
 
               {/* BACK */}
-              <div className="absolute inset-0 backface-hidden rotate-y-180 rounded-2xl bg-gradient-to-br from-[#0F2A44] to-[#0B1726] border border-teal-500/40 p-7 flex flex-col justify-between shadow-2xl">
+              <div className="absolute inset-0 backface-hidden rotate-y-180 rounded-2xl bg-gradient-to-br from-[#0F2A44] to-[#0B1726] border border-teal-500/40 p-5 sm:p-7 flex flex-col justify-between shadow-2xl overflow-y-auto">
                 <div className="flex items-center justify-between">
                   <span className="text-[11px] font-mono font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-amber-500/20 text-amber-300 border border-amber-500/35">
                     Resposta Fundamentada · {currentCard.tag}

@@ -8,8 +8,10 @@ import {
   Timer,
   ArrowUpRight,
   SlidersHorizontal,
+  Headphones,
 } from 'lucide-react';
-import { STUDY_TOPICS } from '../data';
+import { AUDIO_TRACKS, STUDY_TOPICS } from '../data';
+import { useAudioPlayer } from '../context/AudioPlayerContext';
 import type { AppView } from '../types';
 import type { TopicMetrics } from '../hooks/useStudyStore';
 
@@ -19,6 +21,7 @@ interface TopicListViewProps {
 }
 
 export const TopicListView: React.FC<TopicListViewProps> = ({ metricsByTopic, onNavigate }) => {
+  const { playTrack, currentTrack, isPlaying } = useAudioPlayer();
   const [query, setQuery] = useState('');
   const [blockFilter, setBlockFilter] = useState<'ALL' | 'A' | 'B' | 'C'>('ALL');
   const [statusFilter, setStatusFilter] = useState<'ALL' | TopicMetrics['status']>('ALL');
@@ -271,15 +274,36 @@ export const TopicListView: React.FC<TopicListViewProps> = ({ metricsByTopic, on
                     <div className="mt-5 pt-3.5 border-t border-slate-800/80 flex items-center gap-2">
                       <button
                         onClick={() => onNavigate('topic-detail', topic.id)}
-                        className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold text-xs transition cursor-pointer"
+                        className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold text-xs transition active:scale-95 cursor-pointer"
                       >
                         Estudar Ponto
                         <ArrowUpRight className="w-3.5 h-3.5" />
                       </button>
+                      {(() => {
+                        const pod = AUDIO_TRACKS.find(
+                          (a) => a.topicId === topic.id && a.format === 'podcast',
+                        );
+                        if (!pod) return null;
+                        const activePod = currentTrack?.id === pod.id && isPlaying;
+                        return (
+                          <button
+                            onClick={() => playTrack(pod)}
+                            title="Ouvir Podcast Comentado deste ponto"
+                            className={`inline-flex items-center justify-center gap-1 px-3 py-2.5 rounded-xl text-xs font-semibold border transition active:scale-95 cursor-pointer ${
+                              activePod
+                                ? 'bg-teal-500/20 text-teal-300 border-teal-400'
+                                : 'bg-slate-800 hover:bg-slate-700 text-teal-300 border-slate-700'
+                            }`}
+                          >
+                            <Headphones className="w-3.5 h-3.5" />
+                            <span>{activePod ? 'Tocando' : 'Ouvir'}</span>
+                          </button>
+                        );
+                      })()}
                       <button
                         onClick={() => onNavigate('rehearsal', topic.id)}
                         title="Iniciar ensaio cronometrado de 45 min para este ponto"
-                        className="inline-flex items-center justify-center gap-1 px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-300 text-xs font-semibold border border-slate-700 transition cursor-pointer"
+                        className="inline-flex items-center justify-center gap-1 px-3 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-300 text-xs font-semibold border border-slate-700 transition active:scale-95 cursor-pointer"
                       >
                         <Timer className="w-3.5 h-3.5" />
                         45m

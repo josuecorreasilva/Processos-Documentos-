@@ -2,6 +2,7 @@ import React, { useRef, useState } from 'react';
 import {
   LayoutDashboard,
   BookOpen,
+  Headphones,
   Timer,
   ClipboardCheck,
   Download,
@@ -71,6 +72,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
   const navItems: Array<{ id: AppView; label: string; icon: React.ReactNode; badge?: string }> = [
     { id: 'dashboard', label: 'Painel & Gráficos', icon: <LayoutDashboard className="w-4 h-4" /> },
     { id: 'topics', label: 'Trilha dos 9 Pontos', icon: <BookOpen className="w-4 h-4" />, badge: '9' },
+    { id: 'podcasts', label: 'Podcasts & Áudio-Aulas', icon: <Headphones className="w-4 h-4" />, badge: '18' },
     { id: 'rehearsal', label: 'Simulador 45 min', icon: <Timer className="w-4 h-4" />, badge: 'PROVA' },
     { id: 'action-plan', label: 'Edital, Banca & Títulos', icon: <ClipboardCheck className="w-4 h-4" /> },
   ];
@@ -268,6 +270,13 @@ export const Sidebar: React.FC<SidebarProps> = ({
           <span className="text-sm font-bold text-white">IO/FURG · Estudos GA</span>
         </div>
         <div className="flex items-center gap-2">
+          <button
+            onClick={() => onNavigate('podcasts')}
+            className="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-lg bg-amber-500/15 text-amber-300 border border-amber-500/35 active:scale-95 transition cursor-pointer"
+          >
+            <Headphones className="w-3.5 h-3.5" />
+            <span>Áudio</span>
+          </button>
           <span className="text-xs font-mono font-bold px-2 py-1 rounded-md bg-teal-500/15 text-teal-300 border border-teal-500/30">
             {overallPct}%
           </span>

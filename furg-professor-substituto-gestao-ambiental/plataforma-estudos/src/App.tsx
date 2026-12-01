@@ -1,17 +1,24 @@
 import React, { useState } from 'react';
 import { STUDY_TOPICS } from './data';
 import { createEmptyTopicProgress, useStudyStore } from './hooks/useStudyStore';
+import { AudioPlayerProvider, useAudioPlayer } from './context/AudioPlayerContext';
 import { Sidebar } from './components/Sidebar';
+import { MobileBottomNav } from './components/MobileBottomNav';
+import { FloatingAudioPlayer } from './components/FloatingAudioPlayer';
 import { DashboardView } from './components/DashboardView';
 import { TopicListView } from './components/TopicListView';
 import { TopicDetailView } from './components/TopicDetailView';
+import { PodcastHubView } from './components/PodcastHubView';
 import { RehearsalView } from './components/RehearsalView';
 import { ActionPlanView } from './components/ActionPlanView';
 import type { AppView } from './types';
 
-export default function App() {
+type StudyStore = ReturnType<typeof useStudyStore>;
+
+function AppShell({ store }: { store: StudyStore }) {
   const [activeView, setActiveView] = useState<AppView>('dashboard');
   const [selectedTopicId, setSelectedTopicId] = useState<string>(STUDY_TOPICS[0].id);
+  const { currentTrack } = useAudioPlayer();
 
   const {
     data,
@@ -30,7 +37,7 @@ export default function App() {
     exportProgressJSON,
     importProgressJSON,
     resetProgress,
-  } = useStudyStore();
+  } = store;
 
   const handleNavigate = (view: AppView, topicId?: string) => {
     if (topicId) setSelectedTopicId(topicId);
@@ -41,6 +48,8 @@ export default function App() {
   const selectedTopic = STUDY_TOPICS.find((t) => t.id === selectedTopicId) ?? STUDY_TOPICS[0];
   const selectedProgress = data.topics[selectedTopic.id] ?? createEmptyTopicProgress();
   const selectedMetrics = metricsByTopic[selectedTopic.id];
+
+  const bottomPadClass = currentTrack ? 'pb-44 lg:pb-24' : 'pb-24 lg:pb-10';
 
   return (
     <div className="min-h-screen bg-[#090D16] bg-grid-pattern text-slate-100 flex">
@@ -56,8 +65,8 @@ export default function App() {
         onReset={resetProgress}
       />
 
-      <main className="flex-1 min-w-0 pt-16 lg:pt-0">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+      <main className={`flex-1 min-w-0 pt-14 lg:pt-0 ${bottomPadClass}`}>
+        <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 py-4 sm:py-7">
           {activeView === 'dashboard' && (
             <DashboardView
               data={data}
@@ -71,11 +80,19 @@ export default function App() {
             <TopicListView metricsByTopic={metricsByTopic} onNavigate={handleNavigate} />
           )}
 
+          {activeView === 'podcasts' && (
+            <PodcastHubView
+              listenedAudioIds={data.listenedAudioIds}
+              onNavigate={handleNavigate}
+            />
+          )}
+
           {activeView === 'topic-detail' && (
             <TopicDetailView
               topic={selectedTopic}
               progress={selectedProgress}
               metrics={selectedMetrics}
+              listenedAudioIds={data.listenedAudioIds}
               onNavigate={handleNavigate}
               onToggleSyllabus={(modId) => toggleSyllabusModule(selectedTopic.id, modId)}
               onToggleTimeline={(idx) => toggleTimelineStep(selectedTopic.id, idx)}
@@ -107,6 +124,23 @@ export default function App() {
           )}
         </div>
       </main>
+
+      <FloatingAudioPlayer />
+      <MobileBottomNav activeView={activeView} onNavigate={(view) => handleNavigate(view)} />
     </div>
+  );
+}
+
+export default function App() {
+  const store = useStudyStore();
+
+  return (
+    <AudioPlayerProvider
+      onTrackCompleted={(track) =>
+        store.markAudioListened(track.id, track.topicId, track.durationSec)
+      }
+    >
+      <AppShell store={store} />
+    </AudioPlayerProvider>
   );
 }

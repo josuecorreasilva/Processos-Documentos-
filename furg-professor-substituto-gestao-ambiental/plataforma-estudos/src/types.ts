@@ -141,12 +141,41 @@ export interface RehearsalRecord {
   notes?: string;
 }
 
+export interface AudioChapter {
+  title: string;
+  startSec: number;
+  speaker: string;
+}
+
+export interface AudioTranscriptTurn {
+  speaker: string;
+  role: 'host-a' | 'host-b' | 'narrator';
+  chapter: string;
+  text: string;
+  startSec: number;
+  endSec: number;
+}
+
+export interface AudioTrack {
+  id: string;
+  topicId: string;
+  pontoNumber: number;
+  format: 'podcast' | 'audioaula';
+  title: string;
+  subtitle: string;
+  hosts: string;
+  audioUrl: string;
+  durationSec: number;
+  chapters: AudioChapter[];
+  transcript: AudioTranscriptTurn[];
+}
+
 export interface StudySessionLog {
   id: string;
   dateKey: string; // YYYY-MM-DD
   topicId: string;
   minutes: number;
-  activity: 'leitura' | 'slides' | 'flashcards' | 'quiz' | 'ensaio';
+  activity: 'leitura' | 'slides' | 'flashcards' | 'quiz' | 'ensaio' | 'audio';
 }
 
 export interface TopicProgressState {
@@ -167,7 +196,14 @@ export interface StudyStoreData {
   rehearsals: RehearsalRecord[];
   sessions: StudySessionLog[];
   actionChecklist: Record<string, boolean>;
+  listenedAudioIds: string[];
   dailyGoalMinutes: number;
 }
 
-export type AppView = 'dashboard' | 'topics' | 'topic-detail' | 'rehearsal' | 'action-plan';
+export type AppView =
+  | 'dashboard'
+  | 'topics'
+  | 'topic-detail'
+  | 'podcasts'
+  | 'rehearsal'
+  | 'action-plan';

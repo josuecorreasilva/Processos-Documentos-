@@ -46,6 +46,7 @@ function createInitialStore(): StudyStoreData {
     rehearsals: [],
     sessions: [],
     actionChecklist: {},
+    listenedAudioIds: [],
     dailyGoalMinutes: 60,
   };
 }
@@ -175,6 +176,7 @@ export function useStudyStore() {
         rehearsals: Array.isArray(parsed.rehearsals) ? parsed.rehearsals : [],
         sessions: Array.isArray(parsed.sessions) ? parsed.sessions : [],
         actionChecklist: parsed.actionChecklist ?? {},
+        listenedAudioIds: Array.isArray(parsed.listenedAudioIds) ? parsed.listenedAudioIds : [],
         dailyGoalMinutes: parsed.dailyGoalMinutes ?? 60,
       };
     } catch {
@@ -479,6 +481,35 @@ export function useStudyStore() {
     }));
   }, []);
 
+  const markAudioListened = useCallback((trackId: string, topicId: string, durationSec: number) => {
+    const mins = Math.max(1, Math.round(durationSec / 60));
+    setData((prev) => {
+      const already = prev.listenedAudioIds.includes(trackId);
+      const cur = prev.topics[topicId] ?? createEmptyTopicProgress();
+      return {
+        ...prev,
+        listenedAudioIds: already ? prev.listenedAudioIds : [...prev.listenedAudioIds, trackId],
+        sessions: [
+          ...prev.sessions,
+          {
+            id: `${Date.now()}-aud-${trackId}`,
+            dateKey: getTodayKey(),
+            topicId,
+            minutes: mins,
+            activity: 'audio',
+          },
+        ],
+        topics: {
+          ...prev.topics,
+          [topicId]: {
+            ...cur,
+            lastStudiedISO: new Date().toISOString(),
+          },
+        },
+      };
+    });
+  }, []);
+
   const exportProgressJSON = useCallback(() => {
     return JSON.stringify(data, null, 2);
   }, [data]);
@@ -504,6 +535,7 @@ export function useStudyStore() {
         rehearsals: Array.isArray(parsed.rehearsals) ? parsed.rehearsals : [],
         sessions: Array.isArray(parsed.sessions) ? parsed.sessions : [],
         actionChecklist: parsed.actionChecklist ?? {},
+        listenedAudioIds: Array.isArray(parsed.listenedAudioIds) ? parsed.listenedAudioIds : [],
         dailyGoalMinutes: parsed.dailyGoalMinutes ?? 60,
       });
       return true;
@@ -595,6 +627,7 @@ export function useStudyStore() {
     updateNotes,
     saveRehearsal,
     toggleActionItem,
+    markAudioListened,
     exportProgressJSON,
     importProgressJSON,
     resetProgress,

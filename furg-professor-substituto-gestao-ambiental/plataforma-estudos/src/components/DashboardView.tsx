@@ -30,8 +30,11 @@ import {
   Sparkles,
   CheckCircle2,
   BookOpen,
+  Headphones,
+  Radio,
 } from 'lucide-react';
-import { STUDY_TOPICS, ACTION_CHECKLIST } from '../data';
+import { STUDY_TOPICS, ACTION_CHECKLIST, AUDIO_TRACKS } from '../data';
+import { useAudioPlayer } from '../context/AudioPlayerContext';
 import type { AppView, StudyStoreData, StudyTopic } from '../types';
 import type { TopicMetrics } from '../hooks/useStudyStore';
 
@@ -60,6 +63,10 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   globalStats,
   onNavigate,
 }) => {
+  const { playTrack, setAutoAdvance } = useAudioPlayer();
+  const recommendedPodcast = AUDIO_TRACKS.find(
+    (t) => t.topicId === globalStats.recommendedTopic.id && t.format === 'podcast',
+  );
   // 1. Radar data across all 9 topics
   const radarData = useMemo(
     () =>
@@ -212,14 +219,27 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             <div className="flex gap-2">
               <button
                 onClick={() => onNavigate('topic-detail', globalStats.recommendedTopic.id)}
-                className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold text-xs transition cursor-pointer"
+                className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold text-xs transition cursor-pointer"
               >
                 <BookOpen className="w-3.5 h-3.5" />
-                Estudar Agora
+                Estudar
               </button>
+              {recommendedPodcast && (
+                <button
+                  onClick={() => {
+                    setAutoAdvance(true);
+                    playTrack(recommendedPodcast);
+                  }}
+                  title="Ouvir Podcast comentado deste ponto"
+                  className="inline-flex items-center justify-center gap-1 px-3 py-2.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 font-bold text-xs border border-amber-500/35 transition cursor-pointer"
+                >
+                  <Headphones className="w-3.5 h-3.5" />
+                  Ouvir
+                </button>
+              )}
               <button
                 onClick={() => onNavigate('rehearsal', globalStats.recommendedTopic.id)}
-                className="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-100 font-semibold text-xs border border-slate-700 transition cursor-pointer"
+                className="inline-flex items-center justify-center gap-1 px-3 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-100 font-semibold text-xs border border-slate-700 transition cursor-pointer"
               >
                 <Play className="w-3.5 h-3.5 text-amber-400" />
                 45m
@@ -227,6 +247,35 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             </div>
           </div>
         </div>
+      </div>
+
+      {/* Mobile-First Podcast & Audio-Aula Quick Banner */}
+      <div className="p-4 rounded-2xl bg-gradient-to-r from-[#131F36] via-[#11192B] to-[#0E182A] border border-teal-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-3.5">
+        <div className="flex items-center gap-3">
+          <div className="w-11 h-11 rounded-xl bg-teal-500/15 border border-teal-500/35 flex items-center justify-center text-teal-300 shrink-0">
+            <Radio className="w-5 h-5" />
+          </div>
+          <div>
+            <div className="flex items-center gap-2">
+              <span className="text-xs sm:text-sm font-bold text-white">
+                Estúdio Móvel · Podcasts & Áudio-Aulas
+              </span>
+              <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-teal-500/15 text-teal-300 border border-teal-500/30">
+                {data.listenedAudioIds.length}/{AUDIO_TRACKS.length}
+              </span>
+            </div>
+            <p className="text-xs text-slate-400 mt-0.5">
+              18 faixas em PT-BR (Podcasts em dupla + Áudio-Aulas solo) para ouvir no celular com tela bloqueada.
+            </p>
+          </div>
+        </div>
+        <button
+          onClick={() => onNavigate('podcasts')}
+          className="shrink-0 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold text-xs transition active:scale-95 cursor-pointer"
+        >
+          <Headphones className="w-4 h-4" />
+          Abrir Podcasts
+        </button>
       </div>
 
       {/* 4 Executive KPI Cards */}
