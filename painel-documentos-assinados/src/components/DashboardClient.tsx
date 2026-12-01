@@ -22,6 +22,7 @@ import type {
   DocumentsPostResponse,
   SignedDocument,
 } from "@/lib/types";
+import { MAX_PDF_BYTES } from "@/lib/validation";
 import { BarChart, PieChart } from "./Charts";
 import { DocumentModal, safeBlobUrl } from "./DocumentModal";
 
@@ -195,6 +196,45 @@ async function syncDocumentsToServer(
   };
 }
 
+async function uploadPdfBlobToServer(
+  docKey: string,
+  bytes: ArrayBuffer,
+): Promise<void> {
+  const res = await fetch(
+    `/api/documents/file?doc_key=${encodeURIComponent(docKey)}`,
+    {
+      method: "PUT",
+      headers: {
+        "content-type": "application/pdf",
+        "x-requested-with": "fetch",
+        "x-doc-key": docKey,
+      },
+      body: bytes,
+    },
+  );
+  if (!res.ok) {
+    const errData = (await res.json().catch(() => null)) as {
+      error?: string;
+    } | null;
+    throw new Error(
+      errData?.error ||
+        `Falha ao guardar PDF no banco privado (HTTP ${res.status}).`,
+    );
+  }
+}
+
+async function fetchPdfBlobUrl(docKey: string): Promise<string> {
+  const res = await fetch(
+    `/api/documents/file?doc_key=${encodeURIComponent(docKey)}`,
+    { cache: "no-store" },
+  );
+  if (!res.ok) {
+    throw new Error(`HTTP ${res.status}`);
+  }
+  const blob = await res.blob();
+  return URL.createObjectURL(blob);
+}
+
 export function DashboardClient() {
   const [rows, setRows] = useState<SignedDocument[]>([]);
   const [loading, setLoading] = useState(true);
@@ -214,7 +254,9 @@ export function DashboardClient() {
 
   const [pdfUrls, setPdfUrls] = useState<Record<string, string>>({});
   const pdfUrlsRef = useRef<Record<string, string>>({});
+  const [pdfLoadingKey, setPdfLoadingKey] = useState<string | null>(null);
   const folderInputRef = useRef<HTMLInputElement | null>(null);
+  const pdfFetchInFlight = useRef<Set<string>>(new Set());
 
   useEffect(() => {
     pdfUrlsRef.current = pdfUrls;
@@ -234,6 +276,18 @@ export function DashboardClient() {
         URL.revokeObjectURL(url);
       }
     };
+  }, []);
+
+  const rememberPdfUrl = useCallback((docKey: string, url: string) => {
+    setPdfUrls((prev) => {
+      const existing = prev[docKey];
+      if (existing && existing !== url) {
+        URL.revokeObjectURL(existing);
+      }
+      const next = { ...prev, [docKey]: url };
+      pdfUrlsRef.current = next;
+      return next;
+    });
   }, []);
 
   const loadDocuments = useCallback(async () => {
@@ -382,8 +436,9 @@ export function DashboardClient() {
         modificado: string;
         contentText: string;
         processNumber: string;
+        bytes: ArrayBuffer;
+        skippedOversized: boolean;
       }> = [];
-      const newBlobUrls: Record<string, string> = { ...pdfUrlsRef.current };
 
       for (let i = 0; i < files.length; i++) {
         const f = files[i];
@@ -395,10 +450,6 @@ export function DashboardClient() {
           sha256(buf),
           extractPdfText(buf),
         ]);
-        if (newBlobUrls[f.name]) {
-          URL.revokeObjectURL(newBlobUrls[f.name]);
-        }
-        newBlobUrls[f.name] = URL.createObjectURL(f);
         const modificado = new Date(f.lastModified).toISOString().slice(0, 10);
         const processNumber = extractProcessNumber({
           contentText,
@@ -414,14 +465,14 @@ export function DashboardClient() {
           modificado,
           contentText,
           processNumber,
+          bytes: buf,
+          skippedOversized: f.size > MAX_PDF_BYTES,
         });
         setBanner({
           text: `Indexado ${i + 1} de ${files.length} PDF(s)...`,
           tone: "info",
         });
       }
-
-      setPdfUrls(newBlobUrls);
 
       const bySha = new Map<string, SignedDocument>();
       const byName = new Map<string, SignedDocument>();
@@ -434,10 +485,13 @@ export function DashboardClient() {
       let ok = 0;
       let div = 0;
       let indexedCount = 0;
+      let oversizedCount = 0;
       const toSync: SignedDocument[] = [];
+      const blobByDocKey = new Map<string, ArrayBuffer>();
 
       for (const p of processed) {
         if (p.contentText) indexedCount++;
+        if (p.skippedOversized) oversizedCount++;
         const existing = bySha.get(p.sha256) ?? byName.get(p.nome);
         if (existing) {
           let verificacao = existing.verificacao;
@@ -464,9 +518,10 @@ export function DashboardClient() {
               relativePath: p.relativePath,
             });
 
+          const docKey = makeDocKey(finalSha, existing.nome);
           toSync.push({
             ...existing,
-            doc_key: makeDocKey(finalSha, existing.nome),
+            doc_key: docKey,
             sha256: finalSha,
             tamanho: p.tamanho,
             modificado: p.modificado,
@@ -474,9 +529,13 @@ export function DashboardClient() {
             process_number: finalProcess,
             content_text: p.contentText || existing.content_text,
           });
+          if (!p.skippedOversized) {
+            blobByDocKey.set(docKey, p.bytes);
+          }
         } else {
+          const docKey = makeDocKey(p.sha256, p.nome);
           toSync.push({
-            doc_key: makeDocKey(p.sha256, p.nome),
+            doc_key: docKey,
             nome: p.nome,
             data_hora: "",
             data: p.modificado,
@@ -493,6 +552,9 @@ export function DashboardClient() {
             process_number: p.processNumber,
             content_text: p.contentText,
           });
+          if (!p.skippedOversized) {
+            blobByDocKey.set(docKey, p.bytes);
+          }
           added++;
         }
       }
@@ -502,10 +564,50 @@ export function DashboardClient() {
         tone: "info",
       });
       const synced = await syncDocumentsToServer(toSync);
-      setRows(synced.documents);
+
+      let uploaded = 0;
+      let uploadFailed = 0;
+      const entries = Array.from(blobByDocKey.entries());
+      for (let i = 0; i < entries.length; i++) {
+        const [docKey, bytes] = entries[i];
+        setBanner({
+          text: `Guardando PDF ${i + 1} de ${entries.length} no banco privado...`,
+          tone: "info",
+        });
+        try {
+          await uploadPdfBlobToServer(docKey, bytes);
+          rememberPdfUrl(docKey, URL.createObjectURL(new Blob([bytes], { type: "application/pdf" })));
+          uploaded++;
+        } catch {
+          uploadFailed++;
+        }
+      }
+
+      const refreshed = await fetch("/api/documents", { cache: "no-store" });
+      if (refreshed.ok) {
+        const data = (await refreshed.json()) as DocumentsGetResponse;
+        setRows(Array.isArray(data.documents) ? data.documents : synced.documents);
+      } else {
+        setRows(
+          synced.documents.map((d) =>
+            blobByDocKey.has(d.doc_key) && uploaded > 0
+              ? { ...d, has_pdf: true }
+              : d,
+          ),
+        );
+      }
+
+      const sizeNote =
+        oversizedCount > 0
+          ? ` ${oversizedCount} PDF(s) acima de ${(MAX_PDF_BYTES / (1024 * 1024)).toFixed(1)} MB foram indexados sem guardar o arquivo.`
+          : "";
+      const failNote =
+        uploadFailed > 0
+          ? ` ${uploadFailed} PDF(s) não puderam ser gravados no banco.`
+          : "";
       setBanner({
-        text: `${files.length} PDF(s) processados (${indexedCount} com texto indexado para busca): ${ok} conferem com o CSV, ${div} divergentes, ${added} novos. Sincronizado no banco privado.`,
-        tone: div > 0 ? "err" : "ok",
+        text: `${files.length} PDF(s) processados (${indexedCount} com texto indexado): ${ok} conferem com o CSV, ${div} divergentes, ${added} novos. ${uploaded} arquivo(s) guardado(s) no banco privado para pré-visualização em qualquer dispositivo.${sizeNote}${failNote}`,
+        tone: div > 0 || uploadFailed > 0 ? "err" : "ok",
       });
     } catch (error: unknown) {
       const message =
@@ -519,7 +621,7 @@ export function DashboardClient() {
   const handleClear = async () => {
     if (
       !window.confirm(
-        "Apagar todos os documentos salvos no seu banco de dados privado?",
+        "Apagar todos os documentos e PDFs salvos no seu banco de dados privado?",
       )
     ) {
       return;
@@ -573,6 +675,7 @@ export function DashboardClient() {
     let nDup = 0;
     let nErr = 0;
     let indexedCount = 0;
+    let pdfStoredCount = 0;
     const processSet = new Set<string>();
 
     for (const r of rows) {
@@ -580,6 +683,7 @@ export function DashboardClient() {
       if (r.status === "JaExiste") nDup++;
       if (r.status === "Erro") nErr++;
       if (r.content_text) indexedCount++;
+      if (r.has_pdf) pdfStoredCount++;
       if (r.process_number) processSet.add(r.process_number);
     }
     let shaDup = 0;
@@ -598,6 +702,7 @@ export function DashboardClient() {
       nErr,
       shaDup,
       indexedCount,
+      pdfStoredCount,
       processesCount: processSet.size,
       anos,
       meses,
@@ -675,6 +780,49 @@ export function DashboardClient() {
         : null,
     [rows, selectedDocKey],
   );
+
+  useEffect(() => {
+    if (!selectedDoc) {
+      setPdfLoadingKey(null);
+      return;
+    }
+    const docKey = selectedDoc.doc_key;
+    if (pdfUrlsRef.current[docKey]) {
+      setPdfLoadingKey(null);
+      return;
+    }
+    if (!selectedDoc.has_pdf) {
+      setPdfLoadingKey(null);
+      return;
+    }
+    if (pdfFetchInFlight.current.has(docKey)) return;
+
+    let cancelled = false;
+    pdfFetchInFlight.current.add(docKey);
+    setPdfLoadingKey(docKey);
+
+    void (async () => {
+      try {
+        const url = await fetchPdfBlobUrl(docKey);
+        if (cancelled) {
+          URL.revokeObjectURL(url);
+          return;
+        }
+        rememberPdfUrl(docKey, url);
+      } catch {
+        // Modal shows fallback when URL is missing.
+      } finally {
+        pdfFetchInFlight.current.delete(docKey);
+        if (!cancelled) {
+          setPdfLoadingKey((prev) => (prev === docKey ? null : prev));
+        }
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [selectedDoc, rememberPdfUrl]);
 
   const handleSort = (key: SortKey) => {
     if (sortKey === key) {
@@ -835,38 +983,45 @@ export function DashboardClient() {
             </p>
             <p className="muted">
               Ao selecionar os PDFs (ou a pasta inteira) uma única vez, o painel
-              extrai localmente o número do processo e o texto interno de cada
-              documento para permitir buscas por itens ou materiais (como{" "}
-              <code>computador</code>) de qualquer computador ou celular.
+              extrai o número do processo e o texto interno, e também{" "}
+              <b>guarda o arquivo PDF no seu banco privado</b> para busca e
+              pré-visualização em qualquer computador ou celular.
             </p>
             <p className="muted" style={{ marginBottom: 0 }}>
-              Apenas os <b>metadados, identificação do processo, texto indexado e hashes SHA-256</b>{" "}
-              são salvos no seu banco privado. Os arquivos PDF permanecem no seu
-              dispositivo — a pré-visualização fica disponível na sessão em que
-              forem selecionados.
+              Ficam salvos no banco privado: metadados, processo, texto indexado,
+              hash SHA-256 e o <b>arquivo PDF</b> (até{" "}
+              {(MAX_PDF_BYTES / (1024 * 1024)).toFixed(1)} MB por arquivo). A
+              pré-visualização volta sozinha após religar o PC ou fechar o
+              navegador.
             </p>
           </div>
         ) : (
           <div>
             <p className="sync-note noprint">
               Banco privado sincronizado entre computador e celular · Apenas
-              documentos assinados · Pré-visualizações de PDF ficam locais nesta
-              sessão.
+              documentos assinados · PDFs guardados no banco privado para
+              pré-visualização em qualquer dispositivo ({stats.pdfStoredCount} de{" "}
+              {rows.length} com arquivo).
             </p>
 
-            {stats.indexedCount < rows.length && (
+            {(stats.indexedCount < rows.length ||
+              stats.pdfStoredCount < rows.length) && (
               <div className="hint-bar noprint">
                 <span>
-                  {stats.indexedCount === 0
-                    ? "Dica: selecione a pasta de PDFs uma vez para indexar o conteúdo completo e pesquisar itens ou materiais (como \"computador\") em qualquer dispositivo."
-                    : `${stats.indexedCount} de ${rows.length} documentos com texto indexado. Selecione os demais PDFs/pasta para incluir todo o acervo na busca por itens.`}
+                  {stats.pdfStoredCount === 0
+                    ? "Dica: selecione a pasta de PDFs uma vez para indexar o conteúdo e guardar os arquivos no banco privado — a pré-visualização fica disponível depois de religar o PC."
+                    : stats.pdfStoredCount < rows.length
+                      ? `${stats.pdfStoredCount} de ${rows.length} documentos com PDF no banco privado. Selecione os demais para liberar a pré-visualização remota.`
+                      : stats.indexedCount === 0
+                        ? "Dica: selecione a pasta de PDFs uma vez para indexar o conteúdo completo e pesquisar itens ou materiais (como \"computador\") em qualquer dispositivo."
+                        : `${stats.indexedCount} de ${rows.length} documentos com texto indexado. Selecione os demais PDFs/pasta para incluir todo o acervo na busca por itens.`}
                 </span>
                 <label
                   className="btn sec"
                   htmlFor="fPdfDir"
                   style={{ padding: "4px 10px", fontSize: 12 }}
                 >
-                  Indexar pasta de PDFs
+                  Guardar pasta de PDFs
                 </label>
               </div>
             )}
@@ -883,6 +1038,10 @@ export function DashboardClient() {
               <div className="kpi">
                 <b>{stats.indexedCount}</b>
                 <span>Indexados p/ busca</span>
+              </div>
+              <div className="kpi">
+                <b>{stats.pdfStoredCount}</b>
+                <span>PDFs no banco</span>
               </div>
               <div className="kpi ok">
                 <b>{stats.nCopied}</b>
@@ -1050,11 +1209,18 @@ export function DashboardClient() {
                             </td>
                             <td>
                               <div className="doc-title">{r.nome}</div>
-                              {r.content_text && (
+                              {(r.content_text || r.has_pdf) && (
                                 <div className="doc-meta">
-                                  <span className="indexed-pill">
-                                    Texto indexado
-                                  </span>
+                                  {r.content_text ? (
+                                    <span className="indexed-pill">
+                                      Texto indexado
+                                    </span>
+                                  ) : null}
+                                  {r.has_pdf ? (
+                                    <span className="indexed-pill">
+                                      PDF no banco
+                                    </span>
+                                  ) : null}
                                 </div>
                               )}
                               {snippet && (
@@ -1131,7 +1297,12 @@ export function DashboardClient() {
         duplicateCount={
           selectedDoc?.sha256 ? dupShaMap[selectedDoc.sha256] ?? 0 : 0
         }
-        pdfBlobUrl={selectedDoc ? safeBlobUrl(pdfUrls[selectedDoc.nome]) : ""}
+        pdfBlobUrl={
+          selectedDoc ? safeBlobUrl(pdfUrls[selectedDoc.doc_key]) : ""
+        }
+        pdfLoading={Boolean(
+          selectedDoc && pdfLoadingKey === selectedDoc.doc_key,
+        )}
         activeQuery={activeKeyword}
         onClose={() => setSelectedDocKey(null)}
       />

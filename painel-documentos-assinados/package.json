@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build && node scripts/migrate.mjs",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test:e2e:pdf": "node scripts/e2e-pdf-persist.mjs"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.3.14",

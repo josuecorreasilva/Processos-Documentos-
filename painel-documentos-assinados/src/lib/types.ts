@@ -15,6 +15,7 @@ export interface SignedDocument {
   verificacao: string;
   process_number: string;
   content_text: string;
+  has_pdf?: boolean;
   updated_at?: string;
 }
 

@@ -6,6 +6,14 @@ export const MAX_TOTAL_PER_OWNER = 20000;
 export const MAX_BODY_BYTES = 10 * 1024 * 1024; // 10 MB
 export const MAX_CONTENT_TEXT_CHARS = 40000;
 
+/** Stay under Vercel serverless body limit (~4.5 MB). */
+export const MAX_PDF_BYTES = 3.5 * 1024 * 1024;
+/** Cap total private PDF storage per signed-in owner. */
+export const MAX_TOTAL_PDF_BYTES_PER_OWNER = 200 * 1024 * 1024;
+/** Sequential upload batch size on the client (one request per file). */
+export const MAX_PDF_UPLOAD_BATCH = 25;
+export const MAX_DOC_KEY_LEN = 650;
+
 export interface SanitizedDocumentRow {
   doc_key: string;
   nome: string;

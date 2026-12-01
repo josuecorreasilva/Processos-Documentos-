@@ -8,6 +8,7 @@ interface DocumentModalProps {
   doc: SignedDocument | null;
   duplicateCount: number;
   pdfBlobUrl: string;
+  pdfLoading?: boolean;
   activeQuery: string;
   onClose: () => void;
 }
@@ -20,6 +21,7 @@ export function DocumentModal({
   doc,
   duplicateCount,
   pdfBlobUrl,
+  pdfLoading = false,
   activeQuery,
   onClose,
 }: DocumentModalProps) {
@@ -171,12 +173,26 @@ export function DocumentModal({
               >
                 Abrir PDF em nova aba
               </a>
+              {doc.has_pdf ? (
+                <span className="muted" style={{ marginLeft: 10, fontSize: 12 }}>
+                  Arquivo salvo no banco privado
+                </span>
+              ) : null}
             </p>
           </>
+        ) : pdfLoading ? (
+          <p className="muted noprint" style={{ marginBottom: 0, fontSize: 12.5 }}>
+            Carregando pré-visualização do banco privado...
+          </p>
+        ) : doc.has_pdf ? (
+          <p className="muted noprint" style={{ marginBottom: 0, fontSize: 12.5 }}>
+            Não foi possível carregar o PDF salvo no banco privado.
+          </p>
         ) : (
           <p className="muted noprint" style={{ marginBottom: 0, fontSize: 12.5 }}>
-            Pré-visualização disponível apenas nesta sessão após carregar o PDF
-            localmente.
+            PDF ainda não está no banco privado. Use <b>Carregar PDFs</b> ou{" "}
+            <b>Pasta de PDFs</b> para guardar o arquivo e liberar a pré-visualização
+            em qualquer dispositivo.
           </p>
         )}
       </div>
