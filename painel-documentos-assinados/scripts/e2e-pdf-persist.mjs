@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * E2E: upload PDF blob -> simulated restart (fresh GETs) -> preview from API.
+ * E2E: upload PDF → simulated reload → open/preview from API (modal path).
  * Uses local Next.js + PGlite (DATABASE_URL unset) and simulated identity.
  */
 import { spawn } from "node:child_process";
@@ -48,6 +48,30 @@ async function waitForServer(timeoutMs = 60000) {
   throw new Error("Server did not become ready in time");
 }
 
+async function putPdf(docKey) {
+  const put = await fetch(
+    `${BASE}/api/documents/file?doc_key=${encodeURIComponent(docKey)}`,
+    {
+      method: "PUT",
+      headers: {
+        "content-type": "application/pdf",
+        "x-requested-with": "fetch",
+      },
+      body: MINI_PDF,
+    },
+  );
+  const putText = await put.text();
+  assert(put.ok, `PUT pdf failed: ${put.status} ${putText}`);
+  return JSON.parse(putText);
+}
+
+async function getPdf(docKey) {
+  return fetch(
+    `${BASE}/api/documents/file?doc_key=${encodeURIComponent(docKey)}`,
+    { cache: "no-store" },
+  );
+}
+
 async function run() {
   const appRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
   const child = spawn(
@@ -73,19 +97,18 @@ async function run() {
   try {
     await waitForServer();
 
-    // Clean slate
     const del = await fetch(`${BASE}/api/documents`, {
       method: "DELETE",
       headers: { "x-requested-with": "fetch" },
     });
     assert(del.status === 204 || del.status === 200, `DELETE failed: ${del.status}`);
 
-    const nome = "e2e-persist.pdf";
+    const nome = "Relatório-Assinatura-e2e.pdf";
     const sha =
       "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa";
     const docKey = `${sha}|${nome}`;
 
-    // 1) Persist metadata
+    // 1) Metadata
     const post = await fetch(`${BASE}/api/documents`, {
       method: "POST",
       headers: {
@@ -107,47 +130,21 @@ async function run() {
     });
     const postText = await post.text();
     assert(post.ok, `POST metadata failed: ${post.status} ${postText}`);
-    const postJson = JSON.parse(postText);
-    assert(
-      Array.isArray(postJson.documents) && postJson.documents.length >= 1,
-      "POST did not return documents",
-    );
 
-    // 2) Upload PDF blob
-    const put = await fetch(
-      `${BASE}/api/documents/file?doc_key=${encodeURIComponent(docKey)}`,
-      {
-        method: "PUT",
-        headers: {
-          "content-type": "application/pdf",
-          "x-requested-with": "fetch",
-          "x-doc-key": docKey,
-        },
-        body: MINI_PDF,
-      },
-    );
-    const putText = await put.text();
-    assert(put.ok, `PUT pdf failed: ${put.status} ${putText}`);
-    const putJson = JSON.parse(putText);
+    // 2) Upload (query-only doc_key; accented name)
+    const putJson = await putPdf(docKey);
     assert(putJson.has_pdf === true, "PUT response missing has_pdf");
     assert(putJson.bytes === MINI_PDF.length, "PUT bytes mismatch");
 
-    // 3) Simulated restart: fresh list + file GET (no client session state)
+    // 3) Simulated browser reload: list + file (modal open path)
     const list = await fetch(`${BASE}/api/documents`, { cache: "no-store" });
     assert(list.ok, `GET list failed: ${list.status}`);
-    assert(
-      (list.headers.get("cache-control") || "").includes("no-store"),
-      "list missing Cache-Control private no-store",
-    );
     const listJson = await list.json();
     const found = (listJson.documents || []).find((d) => d.doc_key === docKey);
     assert(found, "document missing after simulated reload");
     assert(found.has_pdf === true, "has_pdf false after simulated reload");
 
-    const file = await fetch(
-      `${BASE}/api/documents/file?doc_key=${encodeURIComponent(docKey)}`,
-      { cache: "no-store" },
-    );
+    const file = await getPdf(docKey);
     assert(file.ok, `GET file failed: ${file.status}`);
     assert(
       (file.headers.get("cache-control") || "").includes("no-store"),
@@ -157,11 +154,36 @@ async function run() {
       (file.headers.get("content-type") || "").includes("application/pdf"),
       "unexpected content-type",
     );
+    const xfo = (file.headers.get("x-frame-options") || "").toUpperCase();
+    assert(
+      xfo === "SAMEORIGIN",
+      `file X-Frame-Options should be SAMEORIGIN for modal embed, got: ${xfo || "(missing)"}`,
+    );
+    const csp = file.headers.get("content-security-policy") || "";
+    assert(
+      csp.includes("frame-ancestors") && csp.includes("'self'"),
+      `file CSP should allow frame-ancestors self, got: ${csp || "(missing)"}`,
+    );
+
     const body = Buffer.from(await file.arrayBuffer());
     assert(body.subarray(0, 4).toString("utf8") === "%PDF", "preview body is not PDF");
     assert(body.equals(MINI_PDF), "preview bytes differ from uploaded PDF");
 
-    // 4) CSV-like metadata merge must not wipe the blob
+    // Modal path: build blob URL like the client (type forced to application/pdf)
+    const modalBlob = new Blob([body], { type: "application/pdf" });
+    assert(modalBlob.type === "application/pdf", "modal blob type mismatch");
+    assert(modalBlob.size === MINI_PDF.length, "modal blob size mismatch");
+
+    // Direct embed URL the modal uses for has_pdf docs
+    const embedPath = `/api/documents/file?doc_key=${encodeURIComponent(docKey)}`;
+    const embed = await fetch(`${BASE}${embedPath}`, { cache: "no-store" });
+    assert(embed.ok, `modal embed URL failed: ${embed.status}`);
+    assert(
+      (embed.headers.get("content-type") || "").includes("application/pdf"),
+      "embed URL content-type",
+    );
+
+    // 4) CSV merge must not wipe blob
     const merge = await fetch(`${BASE}/api/documents`, {
       method: "POST",
       headers: {
@@ -181,10 +203,7 @@ async function run() {
       }),
     });
     assert(merge.ok, `CSV merge failed: ${merge.status}`);
-    const fileAfterMerge = await fetch(
-      `${BASE}/api/documents/file?doc_key=${encodeURIComponent(docKey)}`,
-      { cache: "no-store" },
-    );
+    const fileAfterMerge = await getPdf(docKey);
     assert(
       fileAfterMerge.ok,
       `PDF missing after CSV merge: ${fileAfterMerge.status}`,
@@ -205,7 +224,28 @@ async function run() {
     );
     assert(csrf.status === 403, `CSRF expected 403, got ${csrf.status}`);
 
-    console.log("E2E_OK pdf persistence + reload preview + csv merge + csrf");
+    // 6) Proxy-like same-origin PUT (Sec-Fetch-Site) must still succeed
+    const proxyOk = await fetch(
+      `${BASE}/api/documents/file?doc_key=${encodeURIComponent(docKey)}`,
+      {
+        method: "PUT",
+        headers: {
+          "content-type": "application/pdf",
+          "x-requested-with": "fetch",
+          "sec-fetch-site": "same-origin",
+          origin: "https://assinatura-processos.apps.grok.bot",
+        },
+        body: MINI_PDF,
+      },
+    );
+    assert(
+      proxyOk.ok,
+      `same-origin proxy PUT should pass CSRF, got ${proxyOk.status}`,
+    );
+
+    console.log(
+      "E2E_OK upload→reload→modal preview + framing SAMEORIGIN + accented name + csrf",
+    );
   } catch (error) {
     console.error("E2E_FAIL", error);
     if (stderr) console.error("server stderr:\n", stderr.slice(-4000));

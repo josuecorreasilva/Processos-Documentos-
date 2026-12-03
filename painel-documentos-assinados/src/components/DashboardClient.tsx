@@ -24,7 +24,8 @@ import type {
 } from "@/lib/types";
 import { MAX_PDF_BYTES } from "@/lib/validation";
 import { BarChart, PieChart } from "./Charts";
-import { DocumentModal, safeBlobUrl } from "./DocumentModal";
+import { safePdfPreviewUrl } from "@/lib/pdf-url";
+import { DocumentModal } from "./DocumentModal";
 
 const MESES = [
   "Jan",
@@ -200,6 +201,8 @@ async function uploadPdfBlobToServer(
   docKey: string,
   bytes: ArrayBuffer,
 ): Promise<void> {
+  // doc_key only in the query string — avoids non-ASCII header ByteString errors
+  // on filenames with accents (common in PT-BR) behind the apps.grok.bot proxy.
   const res = await fetch(
     `/api/documents/file?doc_key=${encodeURIComponent(docKey)}`,
     {
@@ -207,7 +210,6 @@ async function uploadPdfBlobToServer(
       headers: {
         "content-type": "application/pdf",
         "x-requested-with": "fetch",
-        "x-doc-key": docKey,
       },
       body: bytes,
     },
@@ -223,6 +225,16 @@ async function uploadPdfBlobToServer(
   }
 }
 
+function pdfBytesToBlobUrl(bytes: ArrayBuffer | Blob | Uint8Array): string {
+  const blob =
+    bytes instanceof Blob
+      ? bytes.type === "application/pdf"
+        ? bytes
+        : new Blob([bytes], { type: "application/pdf" })
+      : new Blob([bytes as BlobPart], { type: "application/pdf" });
+  return URL.createObjectURL(blob);
+}
+
 async function fetchPdfBlobUrl(docKey: string): Promise<string> {
   const res = await fetch(
     `/api/documents/file?doc_key=${encodeURIComponent(docKey)}`,
@@ -231,8 +243,13 @@ async function fetchPdfBlobUrl(docKey: string): Promise<string> {
   if (!res.ok) {
     throw new Error(`HTTP ${res.status}`);
   }
-  const blob = await res.blob();
-  return URL.createObjectURL(blob);
+  const buf = await res.arrayBuffer();
+  const head = new Uint8Array(buf, 0, Math.min(4, buf.byteLength));
+  const magic = String.fromCharCode(...head);
+  if (magic !== "%PDF") {
+    throw new Error("Resposta da API não é um PDF válido.");
+  }
+  return pdfBytesToBlobUrl(buf);
 }
 
 export function DashboardClient() {
@@ -574,9 +591,10 @@ export function DashboardClient() {
           text: `Guardando PDF ${i + 1} de ${entries.length} no banco privado...`,
           tone: "info",
         });
+        // Local preview immediately (same session), even if remote PUT fails.
+        rememberPdfUrl(docKey, pdfBytesToBlobUrl(bytes));
         try {
           await uploadPdfBlobToServer(docKey, bytes);
-          rememberPdfUrl(docKey, URL.createObjectURL(new Blob([bytes], { type: "application/pdf" })));
           uploaded++;
         } catch {
           uploadFailed++;
@@ -1298,7 +1316,9 @@ export function DashboardClient() {
           selectedDoc?.sha256 ? dupShaMap[selectedDoc.sha256] ?? 0 : 0
         }
         pdfBlobUrl={
-          selectedDoc ? safeBlobUrl(pdfUrls[selectedDoc.doc_key]) : ""
+          selectedDoc
+            ? safePdfPreviewUrl(pdfUrls[selectedDoc.doc_key])
+            : ""
         }
         pdfLoading={Boolean(
           selectedDoc && pdfLoadingKey === selectedDoc.doc_key,

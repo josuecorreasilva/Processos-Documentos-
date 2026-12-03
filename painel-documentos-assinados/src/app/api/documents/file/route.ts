@@ -91,6 +91,8 @@ export async function GET(request: Request): Promise<Response> {
       ? row.pdf_content_type
       : "application/pdf";
 
+  // SAMEORIGIN / frame-ancestors self: modal embeds this URL in iframe/object.
+  // (Global DENY on other routes still blocks clickjacking of the app shell.)
   return new Response(new Uint8Array(blob), {
     status: 200,
     headers: {
@@ -99,6 +101,8 @@ export async function GET(request: Request): Promise<Response> {
       "content-length": String(blob.length),
       "content-disposition": `inline; filename="${filename}"`,
       "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "content-security-policy": "frame-ancestors 'self'",
     },
   });
 }

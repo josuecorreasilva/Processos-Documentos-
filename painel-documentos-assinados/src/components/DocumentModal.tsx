@@ -1,18 +1,21 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useMemo } from "react";
+import { pdfFileApiPath, safePdfPreviewUrl } from "@/lib/pdf-url";
 import { findMatchSnippet } from "@/lib/search";
 import type { SignedDocument } from "@/lib/types";
 
 interface DocumentModalProps {
   doc: SignedDocument | null;
   duplicateCount: number;
+  /** Optional local blob: URL (same session after selecting files). */
   pdfBlobUrl: string;
   pdfLoading?: boolean;
   activeQuery: string;
   onClose: () => void;
 }
 
+/** @deprecated use safePdfPreviewUrl — kept for existing imports */
 export function safeBlobUrl(url: string | undefined): string {
   return typeof url === "string" && url.startsWith("blob:") ? url : "";
 }
@@ -34,9 +37,21 @@ export function DocumentModal({
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [doc, onClose]);
 
+  const apiUrl = useMemo(
+    () => (doc?.has_pdf ? pdfFileApiPath(doc.doc_key) : ""),
+    [doc],
+  );
+
+  const previewUrl = useMemo(() => {
+    const local = safePdfPreviewUrl(pdfBlobUrl);
+    if (local) return local;
+    return safePdfPreviewUrl(apiUrl);
+  }, [pdfBlobUrl, apiUrl]);
+
+  const openUrl = apiUrl || previewUrl;
+
   if (!doc) return null;
 
-  const safeUrl = safeBlobUrl(pdfBlobUrl);
   const contentSnippet = activeQuery
     ? findMatchSnippet(doc.content_text, activeQuery, 140) ||
       findMatchSnippet(doc.detalhes, activeQuery, 140) ||
@@ -82,6 +97,12 @@ export function DocumentModal({
         ? `Indexado (${doc.content_text.length.toLocaleString("pt-BR")} caracteres)`
         : "Não indexado (selecione o PDF/pasta para indexar)",
     },
+    {
+      label: "Arquivo PDF",
+      value: doc.has_pdf
+        ? "Guardado no banco privado (pré-visualização remota)"
+        : "Ainda não guardado no banco privado",
+    },
     { label: "Detalhes", value: doc.detalhes || "—" },
   ];
 
@@ -104,6 +125,17 @@ export function DocumentModal({
             Detalhe do documento
           </h2>
           <span className="bar">
+            {openUrl ? (
+              <a
+                className="btn sec"
+                href={openUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ textDecoration: "none" }}
+              >
+                Abrir PDF
+              </a>
+            ) : null}
             <button
               type="button"
               className="sec"
@@ -157,17 +189,24 @@ export function DocumentModal({
           </details>
         )}
 
-        {safeUrl ? (
+        {previewUrl ? (
           <>
-            <iframe
+            <object
               className="pdf-frame noprint"
-              src={safeUrl}
-              title="Pré-visualização do PDF"
-            />
-            <p className="noprint" style={{ marginBottom: 0 }}>
+              data={previewUrl}
+              type="application/pdf"
+              aria-label="Pré-visualização do PDF"
+            >
+              <iframe
+                className="pdf-frame noprint"
+                src={previewUrl}
+                title="Pré-visualização do PDF"
+              />
+            </object>
+            <p className="noprint pdf-open-row">
               <a
                 className="modal-link"
-                href={safeUrl}
+                href={openUrl || previewUrl}
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -175,9 +214,17 @@ export function DocumentModal({
               </a>
               {doc.has_pdf ? (
                 <span className="muted" style={{ marginLeft: 10, fontSize: 12 }}>
-                  Arquivo salvo no banco privado
+                  Arquivo no banco privado · mesma conta em qualquer dispositivo
                 </span>
-              ) : null}
+              ) : (
+                <span className="muted" style={{ marginLeft: 10, fontSize: 12 }}>
+                  Pré-visualização local desta sessão
+                </span>
+              )}
+            </p>
+            <p className="muted noprint pdf-mobile-hint">
+              No celular, se a prévia ficar em branco, use{" "}
+              <b>Abrir PDF</b> / <b>Abrir PDF em nova aba</b>.
             </p>
           </>
         ) : pdfLoading ? (
@@ -186,7 +233,16 @@ export function DocumentModal({
           </p>
         ) : doc.has_pdf ? (
           <p className="muted noprint" style={{ marginBottom: 0, fontSize: 12.5 }}>
-            Não foi possível carregar o PDF salvo no banco privado.
+            Não foi possível montar a pré-visualização. Tente{" "}
+            <a
+              className="modal-link"
+              href={pdfFileApiPath(doc.doc_key)}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              abrir o PDF diretamente
+            </a>
+            .
           </p>
         ) : (
           <p className="muted noprint" style={{ marginBottom: 0, fontSize: 12.5 }}>

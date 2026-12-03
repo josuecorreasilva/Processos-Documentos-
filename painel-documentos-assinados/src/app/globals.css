@@ -553,6 +553,23 @@ mark {
   border-radius: 8px;
   margin-top: 12px;
   background: #fff;
+  display: block;
+}
+
+.pdf-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.pdf-open-row {
+  margin: 8px 0 0;
+}
+
+.pdf-mobile-hint {
+  display: none;
+  margin: 6px 0 0;
+  font-size: 12.5px;
 }
 
 .modal-link {
@@ -654,6 +671,10 @@ mark {
 
   .pdf-frame {
     height: 60vh;
+  }
+
+  .pdf-mobile-hint {
+    display: block;
   }
 }
 
